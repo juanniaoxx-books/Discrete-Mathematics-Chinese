@@ -4,7 +4,7 @@
 
 基线来自原书第 8 版：data/structure.json 是节/小节/例题/图/表计数，
 data/numbered_figures.json 是 301 张带编号插图，data/unnumbered_figures.json
-是 51 张无编号插图，data/portraits.json 是 82 张人物肖像，
+是 175 张无编号插图，data/portraits.json 是 82 张人物肖像，
 data/exercise_counts.json 是由原书逐节核对后固化的题号计数。
 
 运行：python scripts/check_content.py
@@ -26,6 +26,10 @@ DOCS = ROOT / "docs"
 
 # 行首的题号允许原书难度星号被译为 Markdown/LaTeX 形式。
 ITEM_RE = re.compile(r"^(?:[$\\*∗]|ast)*(\d+)\.(?:\s|$)")
+EXERCISE_MARKER_RE = re.compile(
+    r"<!--\s*图形题号[:：]\s*([0-9]+(?:\s*[–—−-]\s*[0-9]+)?"
+    r"(?:\s*[,，]\s*[0-9]+(?:\s*[–—−-]\s*[0-9]+)?)*)\s*-->"
+)
 EXAMPLE_RE = re.compile(r"\*\*例\s*(\d+)\*\*")
 TABLE_CAPTION_RE = re.compile(r"(?m)^\*表\s*\d+")
 MD_TABLE_RULE_RE = re.compile(r"^[ \t]*\|?[\s:|-]*-{3,}[\s:|-]*$")
@@ -48,8 +52,17 @@ def blocks(text):
 
 
 def item_numbers(body):
-    return [int(m.group(1)) for line in body.splitlines()
+    nums = [int(m.group(1)) for line in body.splitlines()
             if (m := ITEM_RE.match(line))]
+    # 纯图形题组的题号保留在裁图中，以隐藏标记补充校核用的题号。
+    for group in EXERCISE_MARKER_RE.findall(body):
+        for token in re.split(r"[,，]", group):
+            m = re.fullmatch(r"\s*(\d+)\s*(?:[–—−-]\s*(\d+))?\s*", token)
+            if m:
+                a = int(m.group(1))
+                b = int(m.group(2)) if m.group(2) else a
+                nums.extend(range(a, b + 1))
+    return sorted(nums)
 
 
 def cjk_count(text):
@@ -79,8 +92,8 @@ def main():
 
     if len(numbered) != 301:
         bad(f"编号图清单应为 301 张，实际 {len(numbered)}")
-    if len(unnumbered) != 51:
-        bad(f"无编号图清单应为 51 张，实际 {len(unnumbered)}")
+    if len(unnumbered) != 175:
+        bad(f"无编号图清单应为 175 张，实际 {len(unnumbered)}")
     if len(portraits) != 82:
         bad(f"肖像清单应为 82 张，实际 {len(portraits)}")
 
@@ -283,9 +296,9 @@ def main():
         "subsections": 364,
         "examples": 884,
         "tables": 82,
-        "md_tables": 133,
+        "md_tables": 118,
         "numbered": 301,
-        "unnumbered": 51,
+        "unnumbered": 175,
         "portraits": 82,
         "sec_exercises": 3533,
         "end_exercises": 1297,
@@ -351,7 +364,7 @@ def main():
         "1. 从原书第 8 版的目录、印刷页与图题补齐结构基线；`structure.json` 保存每节的 PDF/印刷页区间。",
         "2. 逐个二级标题核对 72 组编号节与 72 组习题标题，逐个编号三级标题核对 364 个小节。",
         "3. 逐节读取题号，要求每节与章末各板块均为 1–N 的连续序列；`exercise_counts.json` 的每个 N 都在抽译前/校订后与原书印刷页对照。",
-        "4. 图清单由原书 301 个 FIGURE 图题、82 张人物肖像及 51 张习题/正文无编号插图组成。逐个比对正文引用、所属章与磁盘文件。",
+        "4. 图清单由原书 301 个 FIGURE 图题、82 张人物肖像及 175 张习题/正文无编号插图组成。逐个比对正文引用、所属章与磁盘文件。",
         "5. 例题号按节检查 1–N 连续，表题按章检查总数；再运行 `scripts/build_site.py`、`mkdocs build --strict` 与 `scripts/check_links.py` 检查站点构建、链接和锚点。",
         "",
         "> 译文仅供学习交流；原书文字、插图与商标的权利归原作者与出版方所有。",

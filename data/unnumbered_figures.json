@@ -1,6 +1,6 @@
 {
   "description": "原书中没有编号的插图、肖像与门电路图；编号图另见基础结构文件与正文引用。",
-  "count": 51,
+  "count": 175,
   "figures": [
     {
       "id": "fig-11-u806",
@@ -409,6 +409,998 @@
       "location": "习题 9.6 第 27 题",
       "description": "第 27 题的哈斯图",
       "file": "images/ch09/fig-09-u27b.png"
+    },
+    {
+      "id": "fig-10-u683-e3-9",
+      "chapter": 10,
+      "source_page": 683,
+      "location": "习题 10.1 第 3–9 题",
+      "description": "七个图（a–d 等顶点标签齐全），用于判断图是有向/无向、是否含多重边或环",
+      "file": "images/ch10/fig-10-u683-e3-9.png"
+    },
+    {
+      "id": "fig-10-u699-e1-3",
+      "chapter": 10,
+      "source_page": 699,
+      "location": "习题 10.2 第 1–3 题",
+      "description": "三个无向图，求顶点数、边数及度数",
+      "file": "images/ch10/fig-10-u699-e1-3.png"
+    },
+    {
+      "id": "fig-10-u699-e7-9",
+      "chapter": 10,
+      "source_page": 699,
+      "location": "习题 10.2 第 7–9 题",
+      "description": "三个有向多重图，求入度与出度",
+      "file": "images/ch10/fig-10-u699-e7-9.png"
+    },
+    {
+      "id": "fig-10-u700-e21-22",
+      "chapter": 10,
+      "source_page": 700,
+      "location": "习题 10.2 第 21–22 题",
+      "description": "两个图，用于判断是否为二部图",
+      "file": "images/ch10/fig-10-u700-e21-22.png"
+    },
+    {
+      "id": "fig-10-u700-e23",
+      "chapter": 10,
+      "source_page": 700,
+      "location": "习题 10.2 第 23 题",
+      "description": "第 23 题的图，用于判断是否为二部图",
+      "file": "images/ch10/fig-10-u700-e23.png"
+    },
+    {
+      "id": "fig-10-u700-e24",
+      "chapter": 10,
+      "source_page": 700,
+      "location": "习题 10.2 第 24 题",
+      "description": "第 24 题的图，用于判断是否为二部图",
+      "file": "images/ch10/fig-10-u700-e24.png"
+    },
+    {
+      "id": "fig-10-u700-e25",
+      "chapter": 10,
+      "source_page": 700,
+      "location": "习题 10.2 第 25 题",
+      "description": "第 25 题的图，用于判断是否为二部图",
+      "file": "images/ch10/fig-10-u700-e25.png"
+    },
+    {
+      "id": "fig-10-u702-e53",
+      "chapter": 10,
+      "source_page": 702,
+      "location": "习题 10.2 第 53 题",
+      "description": "题 53 的四顶点图（a,b,c,d），用于画所有子图",
+      "file": "images/ch10/fig-10-u702-e53.png"
+    },
+    {
+      "id": "fig-10-u702-e58-60",
+      "chapter": 10,
+      "source_page": 702,
+      "location": "习题 10.2 第 58–60 题",
+      "description": "三对简单图，用于求每对图的并",
+      "file": "images/ch10/fig-10-u702-e58-60.png"
+    },
+    {
+      "id": "fig-10-u710-e1-4",
+      "chapter": 10,
+      "source_page": 710,
+      "location": "习题 10.3 第 1–4 题",
+      "description": "四个图，用邻接表表示",
+      "file": "images/ch10/fig-10-u710-e1-4.png"
+    },
+    {
+      "id": "fig-10-u710-e13-15",
+      "chapter": 10,
+      "source_page": 710,
+      "location": "习题 10.3 第 13–15 题",
+      "description": "三个图，用邻接矩阵表示",
+      "file": "images/ch10/fig-10-u710-e13-15.png"
+    },
+    {
+      "id": "fig-10-u711-e19-21",
+      "chapter": 10,
+      "source_page": 711,
+      "location": "习题 10.3 第 19–21 题",
+      "description": "三个有向多重图，求邻接矩阵",
+      "file": "images/ch10/fig-10-u711-e19-21.png"
+    },
+    {
+      "id": "fig-10-u711-e38-40",
+      "chapter": 10,
+      "source_page": 711,
+      "location": "习题 10.3 第 38–40 题",
+      "description": "三对图，用于判断是否同构",
+      "file": "images/ch10/fig-10-u711-e38-40.png"
+    },
+    {
+      "id": "fig-10-u712-e41-45",
+      "chapter": 10,
+      "source_page": 712,
+      "location": "习题 10.3 第 41–45 题",
+      "description": "五对图，用于判断是否同构",
+      "file": "images/ch10/fig-10-u712-e41-45.png"
+    },
+    {
+      "id": "fig-10-u712-e46-48",
+      "chapter": 10,
+      "source_page": 712,
+      "location": "习题 10.3 第 46–48 题",
+      "description": "三对图，用于判断是否同构",
+      "file": "images/ch10/fig-10-u712-e46-48.png"
+    },
+    {
+      "id": "fig-10-u713-e54",
+      "chapter": 10,
+      "source_page": 713,
+      "location": "习题 10.3 第 54 题",
+      "description": "题 54 的四顶点自补图（a,b,c,d）",
+      "file": "images/ch10/fig-10-u713-e54.png"
+    },
+    {
+      "id": "fig-10-u713-e67-70",
+      "chapter": 10,
+      "source_page": 713,
+      "location": "习题 10.3 第 67–70 题",
+      "description": "四对图，用于判断有向图是否同构",
+      "file": "images/ch10/fig-10-u713-e67-70.png"
+    },
+    {
+      "id": "fig-13-p902-ex2a",
+      "chapter": 13,
+      "source_page": 902,
+      "location": "习题 13.2 第 2(a) 题",
+      "description": "Mealy 状态图(a)：四状态 s0–s3，转移标注输入/输出",
+      "file": "images/ch13/fig-13-p902-ex2a.png"
+    },
+    {
+      "id": "fig-13-p902-ex2b",
+      "chapter": 13,
+      "source_page": 902,
+      "location": "习题 13.2 第 2(b) 题",
+      "description": "Mealy 状态图(b)：三状态 s0–s2，转移标注输入/输出",
+      "file": "images/ch13/fig-13-p902-ex2b.png"
+    },
+    {
+      "id": "fig-13-p902-ex2c",
+      "chapter": 13,
+      "source_page": 902,
+      "location": "习题 13.2 第 2(c) 题",
+      "description": "Mealy 状态图(c)：四状态 s0–s3，转移标注输入/输出",
+      "file": "images/ch13/fig-13-p902-ex2c.png"
+    },
+    {
+      "id": "fig-13-p903-ex21",
+      "chapter": 13,
+      "source_page": 903,
+      "location": "习题 13.2 第 21 题",
+      "description": "Moore 机状态图：三状态 s0–s2，状态旁标输出、转移旁标输入",
+      "file": "images/ch13/fig-13-p903-ex21.png"
+    },
+    {
+      "id": "fig-13-p926-ex15",
+      "chapter": 13,
+      "source_page": 926,
+      "location": "习题 13.4 第 15 题",
+      "description": "确定型有限状态自动机 15：三状态 s0–s2，s1 为接受状态",
+      "file": "images/ch13/fig-13-p926-ex15.png"
+    },
+    {
+      "id": "fig-13-p926-ex16",
+      "chapter": 13,
+      "source_page": 926,
+      "location": "习题 13.4 第 16 题",
+      "description": "确定型有限状态自动机 16：三状态 s0–s2，s0 与 s1 为接受状态",
+      "file": "images/ch13/fig-13-p926-ex16.png"
+    },
+    {
+      "id": "fig-13-p926-ex17",
+      "chapter": 13,
+      "source_page": 926,
+      "location": "习题 13.4 第 17 题",
+      "description": "确定型有限状态自动机 17：四状态 s0–s3，s1 与 s2 为接受状态",
+      "file": "images/ch13/fig-13-p926-ex17.png"
+    },
+    {
+      "id": "fig-13-p939-rev7",
+      "chapter": 13,
+      "source_page": 939,
+      "location": "复习题 第 7 题",
+      "description": "确定型有限状态自动机：s0–s3，s0 与 s2 为接受状态",
+      "file": "images/ch13/fig-13-p939-rev7.png"
+    },
+    {
+      "id": "fig-13-p940-supp16",
+      "chapter": 13,
+      "source_page": 940,
+      "location": "补充习题 第 16 题",
+      "description": "七状态 s0–s6 的有限状态机转移图，Start→s0，边标 0/1",
+      "file": "images/ch13/fig-13-p940-supp16.png"
+    },
+    {
+      "id": "fig-13-p940-supp19",
+      "chapter": 13,
+      "source_page": 940,
+      "location": "补充习题 第 19 题",
+      "description": "四状态 s0–s3 的非确定型有限状态自动机状态图，含自环",
+      "file": "images/ch13/fig-13-p940-supp19.png"
+    },
+    {
+      "id": "fig-12-p864-nand-nor",
+      "chapter": 12,
+      "source_page": 864,
+      "location": "正文 NAND/NOR 门符号说明",
+      "description": "NAND 与 NOR 门符号及输入 x、y 与输出标注",
+      "file": "images/ch12/fig-12-p864-nand-nor.png"
+    },
+    {
+      "id": "fig-12-p877-ex2a",
+      "chapter": 12,
+      "source_page": 877,
+      "location": "习题 12.4 第 2(a) 题",
+      "description": "两变量卡诺图(a)，含行列变量标签",
+      "file": "images/ch12/fig-12-p877-ex2a.png"
+    },
+    {
+      "id": "fig-12-p877-ex2b",
+      "chapter": 12,
+      "source_page": 877,
+      "location": "习题 12.4 第 2(b) 题",
+      "description": "两变量卡诺图(b)，含行列变量标签",
+      "file": "images/ch12/fig-12-p877-ex2b.png"
+    },
+    {
+      "id": "fig-12-p877-ex2c",
+      "chapter": 12,
+      "source_page": 877,
+      "location": "习题 12.4 第 2(c) 题",
+      "description": "两变量卡诺图(c)，含行列变量标签",
+      "file": "images/ch12/fig-12-p877-ex2c.png"
+    },
+    {
+      "id": "fig-12-p877-ex6a",
+      "chapter": 12,
+      "source_page": 877,
+      "location": "习题 12.4 第 6(a) 题",
+      "description": "组合逻辑电路 6(a)：与门、反相器与或门，含输入输出标注",
+      "file": "images/ch12/fig-12-p877-ex6a.png"
+    },
+    {
+      "id": "fig-12-p877-ex6b",
+      "chapter": 12,
+      "source_page": 877,
+      "location": "习题 12.4 第 6(b) 题",
+      "description": "组合逻辑电路 6(b)：四条乘积支路接入或门，含输入输出标注",
+      "file": "images/ch12/fig-12-p877-ex6b.png"
+    },
+    {
+      "id": "fig-12-p878-ex6c",
+      "chapter": 12,
+      "source_page": 878,
+      "location": "习题 12.4 第 6(c) 题",
+      "description": "组合逻辑电路 6(c)：反相器、与门、或门级联，含输入输出标注",
+      "file": "images/ch12/fig-12-p878-ex6c.png"
+    },
+    {
+      "id": "fig-10-u746-e1-2",
+      "chapter": 10,
+      "source_page": 724,
+      "location": "习题 10.4 第 1–2 题",
+      "description": "第 1、2 题共用的一幅图，顶点为 a–e",
+      "file": "images/ch10/fig-10-u746-e1-2.png"
+    },
+    {
+      "id": "fig-10-u746-e3-4",
+      "chapter": 10,
+      "source_page": 724,
+      "location": "习题 10.4 第 3–4 题",
+      "description": "第 3、4 题的连通性图，含子图字母 a)、b) 与顶点标签",
+      "file": "images/ch10/fig-10-u746-e3-4.png"
+    },
+    {
+      "id": "fig-10-u747-e5",
+      "chapter": 10,
+      "source_page": 725,
+      "location": "习题 10.4 第 5 题",
+      "description": "第 5 题的五角星形图",
+      "file": "images/ch10/fig-10-u747-e5.png"
+    },
+    {
+      "id": "fig-10-u747-e11",
+      "chapter": 10,
+      "source_page": 725,
+      "location": "习题 10.4 第 11 题",
+      "description": "第 11 题(a)–(c)的三个有向图",
+      "file": "images/ch10/fig-10-u747-e11.png"
+    },
+    {
+      "id": "fig-10-u747-e12a",
+      "chapter": 10,
+      "source_page": 725,
+      "location": "习题 10.4 第 12(a) 题",
+      "description": "第 12(a) 题的有向图",
+      "file": "images/ch10/fig-10-u747-e12a.png"
+    },
+    {
+      "id": "fig-10-u747-e12bc",
+      "chapter": 10,
+      "source_page": 725,
+      "location": "习题 10.4 第 12(b)–(c) 题",
+      "description": "第 12(b)(c) 题的两个有向图",
+      "file": "images/ch10/fig-10-u747-e12bc.png"
+    },
+    {
+      "id": "fig-10-u747-e14",
+      "chapter": 10,
+      "source_page": 725,
+      "location": "习题 10.4 第 14 题",
+      "description": "第 14 题(a)–(c)的三个有向图",
+      "file": "images/ch10/fig-10-u747-e14.png"
+    },
+    {
+      "id": "fig-10-u747-e15",
+      "chapter": 10,
+      "source_page": 725,
+      "location": "习题 10.4 第 15 题",
+      "description": "第 15 题(a)–(c)的三个有向图",
+      "file": "images/ch10/fig-10-u747-e15.png"
+    },
+    {
+      "id": "fig-10-u748-e20",
+      "chapter": 10,
+      "source_page": 726,
+      "location": "习题 10.4 第 20 题",
+      "description": "第 20 题的两幅图 G 与 H，含 u_i、v_i 顶点标签",
+      "file": "images/ch10/fig-10-u748-e20.png"
+    },
+    {
+      "id": "fig-10-u748-e21",
+      "chapter": 10,
+      "source_page": 726,
+      "location": "习题 10.4 第 21 题",
+      "description": "第 21 题的两幅图 G 与 H，含 u_i、v_i 顶点标签",
+      "file": "images/ch10/fig-10-u748-e21.png"
+    },
+    {
+      "id": "fig-10-u748-e22",
+      "chapter": 10,
+      "source_page": 726,
+      "location": "习题 10.4 第 22 题",
+      "description": "第 22 题的两幅图 G 与 H，含 u_i、v_i 顶点标签",
+      "file": "images/ch10/fig-10-u748-e22.png"
+    },
+    {
+      "id": "fig-10-u748-e23",
+      "chapter": 10,
+      "source_page": 726,
+      "location": "习题 10.4 第 23 题",
+      "description": "第 23 题的两幅图 G 与 H，含 u_i、v_i 顶点标签",
+      "file": "images/ch10/fig-10-u748-e23.png"
+    },
+    {
+      "id": "fig-10-u748-e31-33",
+      "chapter": 10,
+      "source_page": 726,
+      "location": "习题 10.4 第 31–33 题",
+      "description": "三幅图，用于找出所有割点",
+      "file": "images/ch10/fig-10-u748-e31-33.png"
+    },
+    {
+      "id": "fig-10-u749-e39",
+      "chapter": 10,
+      "source_page": 727,
+      "location": "习题 10.4 第 39 题",
+      "description": "(a)(b)两幅通信网络图，含城市名称",
+      "file": "images/ch10/fig-10-u749-e39.png"
+    },
+    {
+      "id": "fig-10-u749-e50",
+      "chapter": 10,
+      "source_page": 727,
+      "location": "习题 10.4 第 50 题",
+      "description": "题 50 的四个图(a)–(d)，含顶点标签",
+      "file": "images/ch10/fig-10-u749-e50.png"
+    },
+    {
+      "id": "fig-10-u761-e1-6",
+      "chapter": 10,
+      "source_page": 739,
+      "location": "习题 10.5 第 1–6 题",
+      "description": "六幅图，用于判断欧拉回路与欧拉路径",
+      "file": "images/ch10/fig-10-u761-e1-6.png"
+    },
+    {
+      "id": "fig-10-u761-e7-8",
+      "chapter": 10,
+      "source_page": 739,
+      "location": "习题 10.5 第 7–8 题",
+      "description": "两幅图，用于判断欧拉回路与欧拉路径",
+      "file": "images/ch10/fig-10-u761-e7-8.png"
+    },
+    {
+      "id": "fig-10-u761-e10",
+      "chapter": 10,
+      "source_page": 739,
+      "location": "习题 10.5 第 10 题",
+      "description": "题 10 的桥梁地图",
+      "file": "images/ch10/fig-10-u761-e10.png"
+    },
+    {
+      "id": "fig-10-u761-e13-14",
+      "chapter": 10,
+      "source_page": 739,
+      "location": "习题 10.5 第 13–14 题",
+      "description": "第 13、14 题的两幅可一笔画图",
+      "file": "images/ch10/fig-10-u761-e13-14.png"
+    },
+    {
+      "id": "fig-10-u762-e15",
+      "chapter": 10,
+      "source_page": 740,
+      "location": "习题 10.5 第 15 题",
+      "description": "第 15 题的一笔画图",
+      "file": "images/ch10/fig-10-u762-e15.png"
+    },
+    {
+      "id": "fig-10-u762-e18-22",
+      "chapter": 10,
+      "source_page": 740,
+      "location": "习题 10.5 第 18–22 题",
+      "description": "五个有向图，用于判断欧拉回路与欧拉路径",
+      "file": "images/ch10/fig-10-u762-e18-22.png"
+    },
+    {
+      "id": "fig-10-u762-e23",
+      "chapter": 10,
+      "source_page": 740,
+      "location": "习题 10.5 第 23 题",
+      "description": "第 23 题的有向图，含 a–l 顶点标签",
+      "file": "images/ch10/fig-10-u762-e23.png"
+    },
+    {
+      "id": "fig-10-u762-e30-33",
+      "chapter": 10,
+      "source_page": 740,
+      "location": "习题 10.5 第 30–33 题",
+      "description": "第 30–33 题的四幅图",
+      "file": "images/ch10/fig-10-u762-e30-33.png"
+    },
+    {
+      "id": "fig-10-u763-e34-36",
+      "chapter": 10,
+      "source_page": 741,
+      "location": "习题 10.5 第 34–36 题",
+      "description": "第 34–36 题的三幅图，含顶点标签",
+      "file": "images/ch10/fig-10-u763-e34-36.png"
+    },
+    {
+      "id": "fig-10-u763-e46",
+      "chapter": 10,
+      "source_page": 741,
+      "location": "习题 10.5 第 46 题",
+      "description": "彼得森图，含 a–j 顶点标签",
+      "file": "images/ch10/fig-10-u763-e46.png"
+    },
+    {
+      "id": "fig-10-u763-e47",
+      "chapter": 10,
+      "source_page": 741,
+      "location": "习题 10.5 第 47 题",
+      "description": "题 47 的四个图(a)–(d)",
+      "file": "images/ch10/fig-10-u763-e47.png"
+    },
+    {
+      "id": "fig-10-u765-e67",
+      "chapter": 10,
+      "source_page": 743,
+      "location": "习题 10.5 第 67 题",
+      "description": "题 67 的非哈密顿图，含 a–l 顶点标签",
+      "file": "images/ch10/fig-10-u765-e67.png"
+    },
+    {
+      "id": "fig-10-u773-e2-4",
+      "chapter": 10,
+      "source_page": 751,
+      "location": "习题 10.6 第 2–4 题",
+      "description": "三幅带权图，求 a 与 z 间最短路径长度",
+      "file": "images/ch10/fig-10-u773-e2-4.png"
+    },
+    {
+      "id": "fig-10-u774-e17",
+      "chapter": 10,
+      "source_page": 752,
+      "location": "习题 10.6 第 17 题",
+      "description": "(a)(b)两幅新泽西州道路图，含城市与距离/通行费标注",
+      "file": "images/ch10/fig-10-u774-e17.png"
+    },
+    {
+      "id": "fig-10-u774-e25",
+      "chapter": 10,
+      "source_page": 752,
+      "location": "习题 10.6 第 25 题",
+      "description": "题 25 的四顶点带权完全图",
+      "file": "images/ch10/fig-10-u774-e25.png"
+    },
+    {
+      "id": "fig-10-u775-e26",
+      "chapter": 10,
+      "source_page": 753,
+      "location": "习题 10.6 第 26 题",
+      "description": "题 26 的五顶点带权图",
+      "file": "images/ch10/fig-10-u775-e26.png"
+    },
+    {
+      "id": "fig-10-u775-e27",
+      "chapter": 10,
+      "source_page": 753,
+      "location": "习题 10.6 第 27 题",
+      "description": "题 27 的航线费用图，含城市与票价标签",
+      "file": "images/ch10/fig-10-u775-e27.png"
+    },
+    {
+      "id": "fig-10-u775-e28",
+      "chapter": 10,
+      "source_page": 753,
+      "location": "习题 10.6 第 28 题",
+      "description": "题 28 的四城市航线费用图，含票价标签",
+      "file": "images/ch10/fig-10-u775-e28.png"
+    },
+    {
+      "id": "fig-11-p791-ex1",
+      "chapter": 11,
+      "source_page": 791,
+      "location": "习题 11.1 第 1 题",
+      "description": "第1题六个无标号图(a)–(f)",
+      "file": "images/ch11/fig-11-p791-ex1.png"
+    },
+    {
+      "id": "fig-11-p791-ex2",
+      "chapter": 11,
+      "source_page": 791,
+      "location": "习题 11.1 第 2 题",
+      "description": "第2题六个无标号图(a)–(f)",
+      "file": "images/ch11/fig-11-p791-ex2.png"
+    },
+    {
+      "id": "fig-11-p791-ex3",
+      "chapter": 11,
+      "source_page": 791,
+      "location": "习题 11.1 第 3 题",
+      "description": "第3题的有根树（根 a，顶点 a–u）",
+      "file": "images/ch11/fig-11-p791-ex3.png"
+    },
+    {
+      "id": "fig-11-p791-ex4",
+      "chapter": 11,
+      "source_page": 791,
+      "location": "习题 11.1 第 4 题",
+      "description": "第4题的有根树（根 a，顶点 a–s）",
+      "file": "images/ch11/fig-11-p791-ex4.png"
+    },
+    {
+      "id": "fig-11-p806-ex21",
+      "chapter": 11,
+      "source_page": 806,
+      "location": "习题 11.2 第 21 题",
+      "description": "前缀码的二叉树（叶 a,e,i,k,o,p,u）",
+      "file": "images/ch11/fig-11-p806-ex21.png"
+    },
+    {
+      "id": "fig-11-p807-ex37",
+      "chapter": 11,
+      "source_page": 807,
+      "location": "习题 11.2 第 37 题",
+      "description": "题37的四盘井字棋局面(a)–(d)",
+      "file": "images/ch11/fig-11-p807-ex37.png"
+    },
+    {
+      "id": "fig-11-p807-ex38",
+      "chapter": 11,
+      "source_page": 807,
+      "location": "习题 11.2 第 38 题",
+      "description": "题38的四盘井字棋局面(a)–(d)",
+      "file": "images/ch11/fig-11-p807-ex38.png"
+    },
+    {
+      "id": "fig-11-p819-ex1",
+      "chapter": 11,
+      "source_page": 819,
+      "location": "习题 11.3 第 1–3 题",
+      "description": "第1题无标号有序有根树（含题号）",
+      "file": "images/ch11/fig-11-p819-ex1.png"
+    },
+    {
+      "id": "fig-11-p819-ex2",
+      "chapter": 11,
+      "source_page": 819,
+      "location": "习题 11.3 第 1–3 题",
+      "description": "第2题无标号有序有根树（含题号）",
+      "file": "images/ch11/fig-11-p819-ex2.png"
+    },
+    {
+      "id": "fig-11-p819-ex3",
+      "chapter": 11,
+      "source_page": 819,
+      "location": "习题 11.3 第 1–3 题",
+      "description": "第3题无标号有序有根树（含题号）",
+      "file": "images/ch11/fig-11-p819-ex3.png"
+    },
+    {
+      "id": "fig-11-p820-ex7",
+      "chapter": 11,
+      "source_page": 820,
+      "location": "习题 11.3 第 7–9 题",
+      "description": "第7题有标号树（根 a）",
+      "file": "images/ch11/fig-11-p820-ex7.png"
+    },
+    {
+      "id": "fig-11-p820-ex8",
+      "chapter": 11,
+      "source_page": 820,
+      "location": "习题 11.3 第 7–9 题",
+      "description": "第8题有标号树（根 a）",
+      "file": "images/ch11/fig-11-p820-ex8.png"
+    },
+    {
+      "id": "fig-11-p820-ex9",
+      "chapter": 11,
+      "source_page": 820,
+      "location": "习题 11.3 第 7–9 题",
+      "description": "第9题有标号树（根 a）",
+      "file": "images/ch11/fig-11-p820-ex9.png"
+    },
+    {
+      "id": "fig-11-p821-ex28",
+      "chapter": 11,
+      "source_page": 821,
+      "location": "习题 11.3 第 28 题",
+      "description": "前序遍历相同的两棵有序有根树",
+      "file": "images/ch11/fig-11-p821-ex28.png"
+    },
+    {
+      "id": "fig-11-p821-ex29",
+      "chapter": 11,
+      "source_page": 821,
+      "location": "习题 11.3 第 29 题",
+      "description": "后序遍历相同的两棵有序有根树",
+      "file": "images/ch11/fig-11-p821-ex29.png"
+    },
+    {
+      "id": "fig-11-p832-ex2",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 2–6 题",
+      "description": "第2题的5顶点图(a–e)",
+      "file": "images/ch11/fig-11-p832-ex2.png"
+    },
+    {
+      "id": "fig-11-p832-ex3",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 2–6 题",
+      "description": "第3题的7顶点图(a–g)",
+      "file": "images/ch11/fig-11-p832-ex3.png"
+    },
+    {
+      "id": "fig-11-p832-ex4",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 2–6 题",
+      "description": "第4题的10顶点图(a–j)",
+      "file": "images/ch11/fig-11-p832-ex4.png"
+    },
+    {
+      "id": "fig-11-p832-ex5",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 2–6 题",
+      "description": "第5题的12顶点图(a–l)",
+      "file": "images/ch11/fig-11-p832-ex5.png"
+    },
+    {
+      "id": "fig-11-p832-ex6",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 2–6 题",
+      "description": "第6题的12顶点图(a–l)",
+      "file": "images/ch11/fig-11-p832-ex6.png"
+    },
+    {
+      "id": "fig-11-p832-ex8",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 8–10 题",
+      "description": "第8题的三角形 abc",
+      "file": "images/ch11/fig-11-p832-ex8.png"
+    },
+    {
+      "id": "fig-11-p832-ex9",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 8–10 题",
+      "description": "第9题的两个四边形",
+      "file": "images/ch11/fig-11-p832-ex9.png"
+    },
+    {
+      "id": "fig-11-p832-ex10",
+      "chapter": 11,
+      "source_page": 832,
+      "location": "习题 11.4 第 8–10 题",
+      "description": "第10题的6顶点图(a–f)",
+      "file": "images/ch11/fig-11-p832-ex10.png"
+    },
+    {
+      "id": "fig-11-p833-ex13",
+      "chapter": 11,
+      "source_page": 833,
+      "location": "习题 11.4 第 13–15 题",
+      "description": "第13题的10顶点图(a–j)",
+      "file": "images/ch11/fig-11-p833-ex13.png"
+    },
+    {
+      "id": "fig-11-p833-ex14",
+      "chapter": 11,
+      "source_page": 833,
+      "location": "习题 11.4 第 13–15 题",
+      "description": "第14题的14顶点图(a–n)",
+      "file": "images/ch11/fig-11-p833-ex14.png"
+    },
+    {
+      "id": "fig-11-p833-ex15",
+      "chapter": 11,
+      "source_page": 833,
+      "location": "习题 11.4 第 13–15 题",
+      "description": "第15题的20顶点图(a–t)",
+      "file": "images/ch11/fig-11-p833-ex15.png"
+    },
+    {
+      "id": "fig-11-p833-ex23",
+      "chapter": 11,
+      "source_page": 833,
+      "location": "习题 11.4 第 23 题",
+      "description": "14城市航线图",
+      "file": "images/ch11/fig-11-p833-ex23.png"
+    },
+    {
+      "id": "fig-11-p833-ex30",
+      "chapter": 11,
+      "source_page": 833,
+      "location": "习题 11.4 第 30(b) 题",
+      "description": "点阵迷宫（含 X 与 Exit）",
+      "file": "images/ch11/fig-11-p833-ex30.png"
+    },
+    {
+      "id": "fig-11-p839-ex1",
+      "chapter": 11,
+      "source_page": 839,
+      "location": "习题 11.5 第 1 题",
+      "description": "内华达州道路带权网络",
+      "file": "images/ch11/fig-11-p839-ex1.png"
+    },
+    {
+      "id": "fig-11-p839-ex2",
+      "chapter": 11,
+      "source_page": 839,
+      "location": "习题 11.5 第 2–4 题",
+      "description": "第2题的5顶点带权图(a–e)",
+      "file": "images/ch11/fig-11-p839-ex2.png"
+    },
+    {
+      "id": "fig-11-p839-ex3",
+      "chapter": 11,
+      "source_page": 839,
+      "location": "习题 11.5 第 2–4 题",
+      "description": "第3题的9顶点带权图(a–i)",
+      "file": "images/ch11/fig-11-p839-ex3.png"
+    },
+    {
+      "id": "fig-11-p839-ex4",
+      "chapter": 11,
+      "source_page": 839,
+      "location": "习题 11.5 第 2–4 题",
+      "description": "第4题的16顶点带权图(a–p)",
+      "file": "images/ch11/fig-11-p839-ex4.png"
+    },
+    {
+      "id": "fig-11-p844-supp27",
+      "chapter": 11,
+      "source_page": 844,
+      "location": "补充习题 第 27 题",
+      "description": "三棵候选仙人掌图(a)–(c)",
+      "file": "images/ch11/fig-11-p844-supp27.png"
+    },
+    {
+      "id": "fig-11-p844-supp31",
+      "chapter": 11,
+      "source_page": 844,
+      "location": "补充习题 第 31–33 题",
+      "description": "第31题的圆形图(a–f)",
+      "file": "images/ch11/fig-11-p844-supp31.png"
+    },
+    {
+      "id": "fig-11-p844-supp32",
+      "chapter": 11,
+      "source_page": 844,
+      "location": "补充习题 第 31–33 题",
+      "description": "第32题的星形图（中心 i）",
+      "file": "images/ch11/fig-11-p844-supp32.png"
+    },
+    {
+      "id": "fig-11-p844-supp33",
+      "chapter": 11,
+      "source_page": 844,
+      "location": "补充习题 第 31–33 题",
+      "description": "第33题的方形图(a–i)",
+      "file": "images/ch11/fig-11-p844-supp33.png"
+    },
+    {
+      "id": "fig-11-p844-supp35",
+      "chapter": 11,
+      "source_page": 844,
+      "location": "补充习题 第 35 题",
+      "description": "四棵优美树候选(a)–(d)",
+      "file": "images/ch11/fig-11-p844-supp35.png"
+    },
+    {
+      "id": "fig-11-p845-supp44",
+      "chapter": 11,
+      "source_page": 845,
+      "location": "补充习题 第 44 题",
+      "description": "两幅带权图(a)(b)",
+      "file": "images/ch11/fig-11-p845-supp44.png"
+    },
+    {
+      "id": "fig-10-u782-e2-4",
+      "chapter": 10,
+      "source_page": 760,
+      "location": "习题 10.7 第 2–4 题",
+      "description": "第2–4题的三幅平面图，含题号与顶点标签",
+      "file": "images/ch10/fig-10-u782-e2-4.png"
+    },
+    {
+      "id": "fig-10-u782-e5-8",
+      "chapter": 10,
+      "source_page": 760,
+      "location": "习题 10.7 第 5–9 题",
+      "description": "第5–8题的四幅图，用于判断平面性",
+      "file": "images/ch10/fig-10-u782-e5-8.png"
+    },
+    {
+      "id": "fig-10-u783-e9",
+      "chapter": 10,
+      "source_page": 761,
+      "location": "习题 10.7 第 5–9 题",
+      "description": "第9题的图，用于判断平面性",
+      "file": "images/ch10/fig-10-u783-e9.png"
+    },
+    {
+      "id": "fig-10-u783-e20-21",
+      "chapter": 10,
+      "source_page": 761,
+      "location": "习题 10.7 第 20–22 题",
+      "description": "第20–21题的两幅图，用于判断是否与K3,3同胚",
+      "file": "images/ch10/fig-10-u783-e20-21.png"
+    },
+    {
+      "id": "fig-10-u783-e22",
+      "chapter": 10,
+      "source_page": 761,
+      "location": "习题 10.7 第 20–22 题",
+      "description": "第22题的图，用于判断是否与K3,3同胚",
+      "file": "images/ch10/fig-10-u783-e22.png"
+    },
+    {
+      "id": "fig-10-u783-e23-25",
+      "chapter": 10,
+      "source_page": 761,
+      "location": "习题 10.7 第 23–25 题",
+      "description": "第23–25题的三幅图，用于库拉托夫斯基定理",
+      "file": "images/ch10/fig-10-u783-e23-25.png"
+    },
+    {
+      "id": "fig-10-u790-e1-4",
+      "chapter": 10,
+      "source_page": 768,
+      "location": "习题 10.8 第 1–4 题",
+      "description": "第1–4题的四幅地图，用于构造对偶图与求色数",
+      "file": "images/ch10/fig-10-u790-e1-4.png"
+    },
+    {
+      "id": "fig-10-u790-e5-8",
+      "chapter": 10,
+      "source_page": 768,
+      "location": "习题 10.8 第 5–11 题",
+      "description": "第5–8题的四幅图，求色数",
+      "file": "images/ch10/fig-10-u790-e5-8.png"
+    },
+    {
+      "id": "fig-10-u790-e9-11",
+      "chapter": 10,
+      "source_page": 768,
+      "location": "习题 10.8 第 5–11 题",
+      "description": "第9–11题的三幅图，求色数",
+      "file": "images/ch10/fig-10-u790-e9-11.png"
+    },
+    {
+      "id": "fig-10-u795-e3",
+      "chapter": 10,
+      "source_page": 773,
+      "location": "补充习题 第 3–5 题",
+      "description": "补充习题3的两个图（u_i、v_i标签）",
+      "file": "images/ch10/fig-10-u795-e3.png"
+    },
+    {
+      "id": "fig-10-u795-e4",
+      "chapter": 10,
+      "source_page": 773,
+      "location": "补充习题 第 3–5 题",
+      "description": "补充习题4的两个图（u_i、v_i标签）",
+      "file": "images/ch10/fig-10-u795-e4.png"
+    },
+    {
+      "id": "fig-10-u796-e5",
+      "chapter": 10,
+      "source_page": 774,
+      "location": "补充习题 第 3–5 题",
+      "description": "补充习题5的两个图（u_i、v_i标签）",
+      "file": "images/ch10/fig-10-u796-e5.png"
+    },
+    {
+      "id": "fig-10-u796-e19",
+      "chapter": 10,
+      "source_page": 774,
+      "location": "补充习题 第 19–21 题",
+      "description": "补充习题19的图（a–g标签）",
+      "file": "images/ch10/fig-10-u796-e19.png"
+    },
+    {
+      "id": "fig-10-u796-e20",
+      "chapter": 10,
+      "source_page": 774,
+      "location": "补充习题 第 19–21 题",
+      "description": "补充习题20的图（a–i标签）",
+      "file": "images/ch10/fig-10-u796-e20.png"
+    },
+    {
+      "id": "fig-10-u797-e21",
+      "chapter": 10,
+      "source_page": 775,
+      "location": "补充习题 第 19–21 题",
+      "description": "补充习题21的图（a–k标签）",
+      "file": "images/ch10/fig-10-u797-e21.png"
+    },
+    {
+      "id": "fig-10-u797-e22-24",
+      "chapter": 10,
+      "source_page": 775,
+      "location": "补充习题 第 22–24 题",
+      "description": "补充习题22–24的三幅图，求最小支配集",
+      "file": "images/ch10/fig-10-u797-e22-24.png"
+    },
+    {
+      "id": "fig-10-u797-queen-control",
+      "chapter": 10,
+      "source_page": 775,
+      "location": "补充习题 第 说明段插图（位于题25前） 题",
+      "description": "皇后控制的方格示意图（棋盘与控制线）",
+      "file": "images/ch10/fig-10-u797-queen-control.png"
+    },
+    {
+      "id": "fig-10-u797-e33",
+      "chapter": 10,
+      "source_page": 775,
+      "location": "补充习题 第 33 题",
+      "description": "补充习题33的(a)(b)两幅有向图",
+      "file": "images/ch10/fig-10-u797-e33.png"
+    },
+    {
+      "id": "fig-10-u798-e35-37",
+      "chapter": 10,
+      "source_page": 776,
+      "location": "补充习题 第 35–37 题",
+      "description": "补充习题35–37的三幅图，判断可定向性",
+      "file": "images/ch10/fig-10-u798-e35-37.png"
     }
   ]
 }
