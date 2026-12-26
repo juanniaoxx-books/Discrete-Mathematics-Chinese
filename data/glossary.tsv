@@ -1,0 +1,298 @@
+en	zh	note	chapter
+atomic proposition	原子命题	不能由更简单命题构成的命题	1
+biconditional	双条件	“当且仅当”	1
+bound variable	约束变量		1
+compound proposition	复合命题		1
+conditional statement	条件语句	“若……则……”	1
+conjunction	合取	“且”	1
+constructive existence proof	构造性存在证明		1
+contingency	偶然式		1
+contradiction	矛盾式	恒为假的命题	1
+contrapositive	逆否命题		1
+converse	逆命题		1
+De Morgan’s laws	德摩根律		1
+direct proof	直接证明		1
+disjunction	析取	“或”	1
+domain	论域		1
+exclusive or	异或		1
+existence proof	存在性证明		1
+existential quantifier	存在量词		1
+fallacy	谬误		1
+free variable	自由变量		1
+indirect proof	间接证明		1
+inverse	否命题		1
+logic	逻辑	推理与证明的形式基础	1
+logically equivalent	逻辑等价		1
+modus ponens	假言推理		1
+modus tollens	否定后件式		1
+negation	否定		1
+nonconstructive existence proof	非构造性存在证明		1
+predicate	谓词		1
+proof	证明		1
+proof by cases	分情况证明		1
+proof by contradiction	反证法		1
+proof by contraposition	逆否证明		1
+proposition	命题	非真即假的陈述句	1
+propositional variable	命题变量		1
+quantifier	量词		1
+resolution	消解		1
+rule of inference	推理规则		1
+satisfiable	可满足的		1
+scope	辖域		1
+tautology	重言式	恒为真的命题	1
+trivial proof	平凡证明		1
+truth table	真值表		1
+truth value	真值	真或假	1
+uniqueness proof	唯一性证明		1
+universal quantifier	全称量词		1
+vacuous proof	空证明		1
+arithmetic progression	等差数列		2
+bijection	双射		2
+Boolean product	布尔积		2
+Cantor diagonal argument	康托尔对角线法		2
+cardinality	基数		2
+Cartesian product	笛卡儿积		2
+codomain	陪域		2
+complement	补集		2
+composition	复合		2
+countable set	可数集		2
+disjoint	不相交		2
+empty set	空集		2
+function	函数		2
+geometric progression	等比数列		2
+identity matrix	单位矩阵		2
+injective	单射的		2
+intersection	交集		2
+inverse function	反函数		2
+matrix	矩阵		2
+membership table	隶属表		2
+one-to-one function	单射函数		2
+onto function	满射函数		2
+power set	幂集		2
+proper subset	真子集		2
+range	值域		2
+recurrence relation	递推关系		2
+roster method	列举法		2
+sequence	序列		2
+set	集合		2
+set-builder notation	集合构造式		2
+subset	子集		2
+summation	求和		2
+surjective	满射的		2
+symmetric difference	对称差		2
+symmetric matrix	对称矩阵		2
+transpose	转置		2
+uncountable set	不可数集		2
+union	并集		2
+zero-one matrix	零一矩阵		2
+algorithm	算法		3
+big-O notation	大 O 记号		3
+big-Omega notation	大 Ω 记号		3
+big-Theta notation	大 Θ 记号		3
+binary search	二分搜索		3
+brute-force algorithm	蛮力算法		3
+bubble sort	冒泡排序		3
+greedy algorithm	贪心算法		3
+growth of functions	函数的增长		3
+insertion sort	插入排序		3
+linear search	线性搜索		3
+pseudocode	伪代码		3
+sorting	排序		3
+space complexity	空间复杂度		3
+time complexity	时间复杂度		3
+tractable	可处理的		3
+unsolvable	不可解的		3
+base expansion	进制展开		4
+binary representation	二进制表示		4
+Caesar cipher	凯撒密码		4
+Chinese remainder theorem	中国剩余定理		4
+composite	合数		4
+congruent	同余的		4
+decryption	解密		4
+divisibility	整除性		4
+encryption	加密		4
+Euclidean algorithm	欧几里得算法		4
+Fermat’s little theorem	费马小定理		4
+fundamental theorem of arithmetic	算术基本定理		4
+greatest common divisor	最大公约数		4
+hexadecimal	十六进制		4
+least common multiple	最小公倍数		4
+linear congruence	线性同余		4
+modular arithmetic	模运算		4
+modular inverse	模逆元		4
+modulus	模数		4
+octal	八进制		4
+prime	素数		4
+public-key cryptosystem	公钥密码系统		4
+quotient	商		4
+relatively prime	互素		4
+remainder	余数		4
+RSA cryptosystem	RSA 密码系统		4
+basis step	归纳基础		5
+inductive step	归纳步骤		5
+loop invariant	循环不变量		5
+mathematical induction	数学归纳法		5
+merge sort	归并排序		5
+postcondition	后置条件		5
+precondition	前置条件		5
+program correctness	程序正确性		5
+recursion	递归		5
+recursive algorithm	递归算法		5
+recursive definition	递归定义		5
+strong induction	强归纳法		5
+structural induction	结构归纳法		5
+well-ordering principle	良序原理		5
+binomial coefficient	二项式系数		6
+binomial theorem	二项式定理		6
+combination	组合		6
+inclusion–exclusion	容斥		6
+lexicographic order	字典序		6
+Pascal’s identity	帕斯卡恒等式		6
+permutation	排列		6
+pigeonhole principle	鸽巢原理		6
+product rule	乘法原理		6
+r-combination	r-组合		6
+r-permutation	r-排列		6
+sum rule	加法原理		6
+Vandermonde’s identity	范德蒙德恒等式		6
+Bayes’ theorem	贝叶斯定理		7
+Bernoulli trial	伯努利试验		7
+binomial distribution	二项分布		7
+conditional probability	条件概率		7
+event	事件		7
+expected value	期望值		7
+geometric distribution	几何分布		7
+independence	独立性		7
+probabilistic algorithm	概率算法		7
+probability	概率		7
+probability distribution	概率分布		7
+random variable	随机变量		7
+sample space	样本空间		7
+standard deviation	标准差		7
+variance	方差		7
+Catalan number	卡特兰数		8
+characteristic equation	特征方程		8
+derangement	错排		8
+divide-and-conquer	分治		8
+dynamic programming	动态规划		8
+generating function	生成函数		8
+inclusion–exclusion principle	容斥原理		8
+linear homogeneous recurrence relation	线性齐次递推关系		8
+antichain	反链		9
+antisymmetric	反对称的		9
+asymmetric	非对称的		9
+binary relation	二元关系		9
+chain	链		9
+comparable	可比的		9
+composite key	复合键		9
+equivalence class	等价类		9
+equivalence relation	等价关系		9
+greatest element	最大元		9
+irreflexive	非自反的		9
+join	连接		9
+lattice	格		9
+least element	最小元		9
+maximal element	极大元		9
+minimal element	极小元		9
+n-ary relation	n 元关系		9
+partial ordering	偏序		9
+partially ordered set	偏序集		9
+partition	划分		9
+primary key	主键		9
+projection	投影		9
+reflexive	自反的		9
+relation	关系		9
+relational database	关系数据库		9
+selection	选择		9
+symmetric	对称的		9
+topological sorting	拓扑排序		9
+transitive	传递的		9
+bipartite graph	二分图		10
+bridge	桥		10
+chromatic number	色数		10
+circuit	回路		10
+complete graph	完全图		10
+connected	连通的		10
+cut vertex	割点		10
+cycle graph	环图		10
+degree	度		10
+Dijkstra’s algorithm	迪杰斯特拉算法		10
+Euler circuit	欧拉回路		10
+graph	图		10
+graph coloring	图着色		10
+Hamilton path	哈密顿路径		10
+handshaking theorem	握手定理		10
+matching	匹配		10
+multigraph	多重图		10
+n-cube	n 立方体图		10
+path	路径		10
+planar graph	平面图		10
+pseudograph	伪图		10
+shortest-path problem	最短路径问题		10
+simple graph	简单图		10
+strongly connected	强连通的		10
+weighted graph	加权图		10
+wheel graph	轮图		10
+binary search tree	二叉搜索树		11
+breadth-first search	广度优先搜索		11
+depth-first search	深度优先搜索		11
+full binary tree	满二叉树		11
+Huffman coding	赫夫曼编码		11
+inorder traversal	中序遍历		11
+internal vertex	内部顶点		11
+Kruskal’s algorithm	克鲁斯卡尔算法		11
+leaf	叶		11
+m-ary tree	m 叉树		11
+minimum spanning tree	最小生成树		11
+postorder traversal	后序遍历		11
+prefix code	前缀码		11
+preorder traversal	前序遍历		11
+Prim’s algorithm	普里姆算法		11
+root	根		11
+rooted tree	有根树		11
+spanning tree	生成树		11
+tree	树		11
+Boolean function	布尔函数		12
+Boolean sum	布尔和		12
+conjunctive normal form	合取范式		12
+disjunctive normal form	析取范式		12
+don’t care condition	无关条件		12
+full adder	全加器		12
+half adder	半加器		12
+implicant	蕴涵项		12
+Karnaugh map	卡诺图		12
+literal	文字		12
+logic gate	逻辑门		12
+maxterm	最大项		12
+minterm	最小项		12
+prime implicant	素蕴涵项		12
+Quine–McCluskey method	奎因—麦克拉斯基方法		12
+class NP	NP 类		13
+class P	P 类		13
+computable	可计算的		13
+context-free grammar	上下文无关文法		13
+context-sensitive grammar	上下文有关文法		13
+decidable	可判定的		13
+derivable	可推导的		13
+deterministic	确定性的		13
+finite-state automaton	有限状态自动机		13
+finite-state machine	有限状态机		13
+grammar	文法		13
+halting problem	停机问题		13
+Mealy machine	米利机		13
+Moore machine	摩尔机		13
+nondeterministic	非确定性的		13
+NP-complete	NP 完全		13
+phrase-structure grammar	短语结构文法		13
+production	产生式		13
+pumping lemma	泵引理		13
+regular expression	正则表达式		13
+regular grammar	正则文法		13
+regular language	正则语言		13
+start symbol	开始符号		13
+state diagram	状态图		13
+state table	状态表		13
+terminal symbol	终结符		13
+transition function	转移函数		13
+Turing machine	图灵机		13
+undecidable	不可判定的		13

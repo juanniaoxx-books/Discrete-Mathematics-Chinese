@@ -1,0 +1,30 @@
+book:
+  title: 离散数学及其应用
+  en_title: Discrete Mathematics and Its Applications
+  edition: 第 8 版
+  authors: Kenneth H. Rosen
+  publisher: McGraw-Hill Education, 2019
+  site_url: https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/
+  repo: https://github.com/juanniaoxx-books/Discrete-Mathematics-Chinese
+
+volumes:
+  - {"no": 第一卷, zh: "逻辑、集合与算法", en: "Logic, Sets, and Algorithms"}
+  - {"no": 第二卷, zh: "数论与归纳", en: "Number Theory and Induction"}
+  - {"no": 第三卷, zh: "计数、概率与递推", en: "Counting, Probability, and Recurrence"}
+  - {"no": 第四卷, zh: "关系与图论", en: "Relations and Graph Theory"}
+  - {"no": 第五卷, zh: "树、布尔代数与自动机", en: "Trees, Boolean Algebra, and Automata"}
+
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: "逻辑与证明基础", en: "The Foundations: Logic and Proofs"}
+  - {num: 2, src: c2.md, vol: 0, zh: "基本结构：集合、函数、序列、求和与矩阵", en: "Basic Structures: Sets, Functions, Sequences, Sums, and Matrices"}
+  - {num: 3, src: c3.md, vol: 0, zh: "算法", en: "Algorithms"}
+  - {num: 4, src: c4.md, vol: 1, zh: "数论与密码学", en: "Number Theory and Cryptography"}
+  - {num: 5, src: c5.md, vol: 1, zh: "归纳与递归", en: "Induction and Recursion"}
+  - {num: 6, src: c6.md, vol: 2, zh: "计数", en: "Counting"}
+  - {num: 7, src: c7.md, vol: 2, zh: "离散概率", en: "Discrete Probability"}
+  - {num: 8, src: c8.md, vol: 2, zh: "高级计数技术", en: "Advanced Counting Techniques"}
+  - {num: 9, src: c9.md, vol: 3, zh: "关系", en: "Relations"}
+  - {num: 10, src: c10.md, vol: 3, zh: "图", en: "Graphs"}
+  - {num: 11, src: c11.md, vol: 4, zh: "树", en: "Trees"}
+  - {num: 12, src: c12.md, vol: 4, zh: "布尔代数", en: "Boolean Algebra"}
+  - {num: 13, src: c13.md, vol: 4, zh: "计算建模", en: "Modeling Computation"}

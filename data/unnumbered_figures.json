@@ -1,0 +1,182 @@
+{
+  "description": "原书中没有编号的插图、肖像与门电路图；编号图另见基础结构文件与正文引用。",
+  "count": 22,
+  "figures": [
+    {
+      "id": "fig-11-u806",
+      "chapter": 11,
+      "source_page": 806,
+      "location": "11.2 第 12 题后、第 13 题前",
+      "description": "锦标赛排序示意图：对 22, 8, 14, 17, 3, 9, 27, 11 的两阶段树（a、b）",
+      "file": "images/ch11/fig-11-u806.png"
+    },
+    {
+      "id": "fig-12-xor",
+      "chapter": 12,
+      "source_page": 881,
+      "location": "补充练习 18 前",
+      "description": "异或门的逻辑符号，输入 x、y，输出 x⊕y",
+      "file": "images/ch12/fig-12-xor.png"
+    },
+    {
+      "id": "fig-12-u18a",
+      "chapter": 12,
+      "source_page": 881,
+      "location": "补充练习 18(a)",
+      "description": "由与门、或门、非门组成的待求输出电路",
+      "file": "images/ch12/fig-12-u18a.png"
+    },
+    {
+      "id": "fig-12-u18b",
+      "chapter": 12,
+      "source_page": 881,
+      "location": "补充练习 18(b)",
+      "description": "由多级与门、或门、非门组成的待求输出电路",
+      "file": "images/ch12/fig-12-u18b.png"
+    },
+    {
+      "id": "fig-12-threshold",
+      "chapter": 12,
+      "source_page": 881,
+      "location": "阈值门定义后",
+      "description": "一般阈值门：输入 x1,…,xn、权值 w1,…,wn 与阈值 T",
+      "file": "images/ch12/fig-12-threshold.png"
+    },
+    {
+      "id": "fig-12-u21",
+      "chapter": 12,
+      "source_page": 881,
+      "location": "补充练习 21",
+      "description": "带具体权值与阈值的阈值门",
+      "file": "images/ch12/fig-12-u21.png"
+    },
+    {
+      "id": "fig-13-u16",
+      "chapter": 13,
+      "source_page": 914,
+      "location": "习题 13.3 第 16 题",
+      "description": "第 16 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u16.png"
+    },
+    {
+      "id": "fig-13-u17",
+      "chapter": 13,
+      "source_page": 914,
+      "location": "习题 13.3 第 17 题",
+      "description": "第 17 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u17.png"
+    },
+    {
+      "id": "fig-13-u18",
+      "chapter": 13,
+      "source_page": 914,
+      "location": "习题 13.3 第 18 题",
+      "description": "第 18 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u18.png"
+    },
+    {
+      "id": "fig-13-u19",
+      "chapter": 13,
+      "source_page": 914,
+      "location": "习题 13.3 第 19 题",
+      "description": "第 19 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u19.png"
+    },
+    {
+      "id": "fig-13-u20",
+      "chapter": 13,
+      "source_page": 915,
+      "location": "习题 13.3 第 20 题",
+      "description": "第 20 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u20.png"
+    },
+    {
+      "id": "fig-13-u21",
+      "chapter": 13,
+      "source_page": 915,
+      "location": "习题 13.3 第 21 题",
+      "description": "第 21 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u21.png"
+    },
+    {
+      "id": "fig-13-u22",
+      "chapter": 13,
+      "source_page": 915,
+      "location": "习题 13.3 第 22 题",
+      "description": "第 22 题的确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u22.png"
+    },
+    {
+      "id": "fig-13-u43",
+      "chapter": 13,
+      "source_page": 915,
+      "location": "习题 13.3 第 43 题",
+      "description": "第 43 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u43.png"
+    },
+    {
+      "id": "fig-13-u44",
+      "chapter": 13,
+      "source_page": 915,
+      "location": "习题 13.3 第 44 题",
+      "description": "第 44 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u44.png"
+    },
+    {
+      "id": "fig-13-u45",
+      "chapter": 13,
+      "source_page": 916,
+      "location": "习题 13.3 第 45 题",
+      "description": "第 45 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u45.png"
+    },
+    {
+      "id": "fig-13-u46",
+      "chapter": 13,
+      "source_page": 916,
+      "location": "习题 13.3 第 46 题",
+      "description": "第 46 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u46.png"
+    },
+    {
+      "id": "fig-13-u47",
+      "chapter": 13,
+      "source_page": 916,
+      "location": "习题 13.3 第 47 题",
+      "description": "第 47 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u47.png"
+    },
+    {
+      "id": "fig-13-u48",
+      "chapter": 13,
+      "source_page": 916,
+      "location": "习题 13.3 第 48 题",
+      "description": "第 48 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u48.png"
+    },
+    {
+      "id": "fig-13-u49",
+      "chapter": 13,
+      "source_page": 916,
+      "location": "习题 13.3 第 49 题",
+      "description": "第 49 题的非确定性有限状态自动机",
+      "file": "images/ch13/fig-13-u49.png"
+    },
+    {
+      "id": "fig-13-p895-ex22",
+      "chapter": 13,
+      "source_page": 895,
+      "location": "习题 13.1 第 22 题",
+      "description": "两棵待还原句子的推导树",
+      "file": "images/ch13/fig-13-p895-ex22.png"
+    },
+    {
+      "id": "fig-13-p917-ex62",
+      "chapter": 13,
+      "source_page": 917,
+      "location": "习题 13.3 第 62 题",
+      "description": "用于求 k-等价类、∗-等价类及商自动机的有限状态自动机 M",
+      "file": "images/ch13/fig-13-p917-ex62.png"
+    }
+  ]
+}

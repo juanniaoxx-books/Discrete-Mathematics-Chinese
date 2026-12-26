@@ -1,0 +1,4220 @@
+{
+  "description": "原书带 FIGURE 编号的插图清单（301 张），源书页码为印刷页码。",
+  "count": 301,
+  "figures": [
+    {
+      "id": "fig-01-001",
+      "chapter": 1,
+      "page": 22,
+      "number": 1,
+      "caption": "FIGURE 1 Basic logic gates.",
+      "file": "images/ch01/fig-01-001.png",
+      "bbox": [
+        142.2,
+        338.65,
+        481.17,
+        388.85
+      ]
+    },
+    {
+      "id": "fig-01-002",
+      "chapter": 1,
+      "page": 22,
+      "number": 2,
+      "caption": "FIGURE 2 A combinatorial circuit.",
+      "file": "images/ch01/fig-01-002.png",
+      "bbox": [
+        142.2,
+        631.48,
+        387.18,
+        686.96
+      ]
+    },
+    {
+      "id": "fig-01-003",
+      "chapter": 1,
+      "page": 23,
+      "number": 3,
+      "caption": "FIGURE 3 The circuit for (p ∨¬r) ∧(¬p ∨(q ∨¬r)).",
+      "file": "images/ch01/fig-01-003.png",
+      "bbox": [
+        164.35,
+        63.55,
+        534.26,
+        155.67
+      ]
+    },
+    {
+      "id": "fig-01-004",
+      "chapter": 1,
+      "page": 34,
+      "number": 1,
+      "caption": "FIGURE 1",
+      "file": "images/ch01/fig-01-004.png",
+      "bbox": [
+        141.85,
+        63.41,
+        256.05,
+        179.21
+      ]
+    },
+    {
+      "id": "fig-01-005",
+      "chapter": 1,
+      "page": 35,
+      "number": 2,
+      "caption": "FIGURE 2 A 9 × 9 Sudoku puzzle.",
+      "file": "images/ch01/fig-01-005.png",
+      "bbox": [
+        164.25,
+        559.86,
+        288.69,
+        684.3
+      ]
+    },
+    {
+      "id": "fig-01-006",
+      "chapter": 1,
+      "page": 103,
+      "number": 1,
+      "caption": "FIGURE 1 (a) Chomp (top left cookie poisoned). (b) Three possible moves.",
+      "file": "images/ch01/fig-01-006.png",
+      "bbox": [
+        68.11,
+        65.01,
+        477.52,
+        223.02
+      ]
+    },
+    {
+      "id": "fig-01-007",
+      "chapter": 1,
+      "page": 108,
+      "number": 2,
+      "caption": "FIGURE 2 The standard checkerboard.",
+      "file": "images/ch01/fig-01-007.png",
+      "bbox": [
+        141.85,
+        63.59,
+        333.18,
+        255.01
+      ]
+    },
+    {
+      "id": "fig-01-008",
+      "chapter": 1,
+      "page": 108,
+      "number": 3,
+      "caption": "FIGURE 3 Two dominoes.",
+      "file": "images/ch01/fig-01-008.png",
+      "bbox": [
+        433.99,
+        154.71,
+        486.24,
+        241.42
+      ]
+    },
+    {
+      "id": "fig-01-009",
+      "chapter": 1,
+      "page": 109,
+      "number": 4,
+      "caption": "FIGURE 4 Tiling the standard checkerboard.",
+      "file": "images/ch01/fig-01-009.png",
+      "bbox": [
+        68.57,
+        66.23,
+        250.28,
+        257.64
+      ]
+    },
+    {
+      "id": "fig-01-010",
+      "chapter": 1,
+      "page": 109,
+      "number": 5,
+      "caption": "FIGURE 5 The standard checkerboard with the upper left and lower right squares removed.",
+      "file": "images/ch01/fig-01-010.png",
+      "bbox": [
+        367.24,
+        63.35,
+        558.25,
+        257.01
+      ]
+    },
+    {
+      "id": "fig-01-011",
+      "chapter": 1,
+      "page": 110,
+      "number": 6,
+      "caption": "FIGURE 6 A right triomino and a straight triomino.",
+      "file": "images/ch01/fig-01-011.png",
+      "bbox": [
+        46.45,
+        158.57,
+        120.83,
+        245.94
+      ]
+    },
+    {
+      "id": "fig-01-012",
+      "chapter": 1,
+      "page": 111,
+      "number": 7,
+      "caption": "FIGURE 7 Coloring the squares of the standard checkerboard with three colors.",
+      "file": "images/ch01/fig-01-012.png",
+      "bbox": [
+        164.0,
+        63.35,
+        353.01,
+        255.01
+      ]
+    },
+    {
+      "id": "fig-02-001",
+      "chapter": 2,
+      "page": 125,
+      "number": 1,
+      "caption": "FIGURE 1 Venn diagram for the set of vowels.",
+      "file": "images/ch02/fig-02-001.png",
+      "bbox": [
+        164.0,
+        62.01,
+        338.0,
+        166.01
+      ]
+    },
+    {
+      "id": "fig-02-002",
+      "chapter": 2,
+      "page": 127,
+      "number": 2,
+      "caption": "FIGURE 2 Venn diagram showing that A is a subset of B.",
+      "file": "images/ch02/fig-02-002.png",
+      "bbox": [
+        164.0,
+        62.01,
+        338.0,
+        166.01
+      ]
+    },
+    {
+      "id": "fig-02-003",
+      "chapter": 2,
+      "page": 134,
+      "number": 1,
+      "caption": "FIGURE 1 Venn diagram of the union of A and B.",
+      "file": "images/ch02/fig-02-003.png",
+      "bbox": [
+        141.85,
+        64.36,
+        317.85,
+        172.46
+      ]
+    },
+    {
+      "id": "fig-02-004",
+      "chapter": 2,
+      "page": 134,
+      "number": 2,
+      "caption": "FIGURE 2 Venn diagram of the intersection of A and B.",
+      "file": "images/ch02/fig-02-004.png",
+      "bbox": [
+        352.05,
+        64.36,
+        528.05,
+        172.46
+      ]
+    },
+    {
+      "id": "fig-02-005",
+      "chapter": 2,
+      "page": 136,
+      "number": 3,
+      "caption": "FIGURE 3 Venn diagram for the diﬀerence of A and B.",
+      "file": "images/ch02/fig-02-005.png",
+      "bbox": [
+        141.85,
+        64.36,
+        299.85,
+        172.46
+      ]
+    },
+    {
+      "id": "fig-02-006",
+      "chapter": 2,
+      "page": 136,
+      "number": 4,
+      "caption": "FIGURE 4 Venn diagram for the complement of the set A.",
+      "file": "images/ch02/fig-02-006.png",
+      "bbox": [
+        385.36,
+        64.13,
+        543.26,
+        172.46
+      ]
+    },
+    {
+      "id": "fig-02-007",
+      "chapter": 2,
+      "page": 140,
+      "number": 5,
+      "caption": "FIGURE 5 The union and intersection of A, B, and C.",
+      "file": "images/ch02/fig-02-007.png",
+      "bbox": [
+        141.85,
+        63.79,
+        489.85,
+        210.47
+      ]
+    },
+    {
+      "id": "fig-02-008",
+      "chapter": 2,
+      "page": 147,
+      "number": 1,
+      "caption": "FIGURE 1 Assignment of grades in a discrete mathematics class.",
+      "file": "images/ch02/fig-02-008.png",
+      "bbox": [
+        163.75,
+        593.3,
+        330.35,
+        689.55
+      ]
+    },
+    {
+      "id": "fig-02-009",
+      "chapter": 2,
+      "page": 148,
+      "number": 2,
+      "caption": "FIGURE 2 The function f maps A to B.",
+      "file": "images/ch02/fig-02-009.png",
+      "bbox": [
+        141.85,
+        64.18,
+        362.85,
+        147.17
+      ]
+    },
+    {
+      "id": "fig-02-010",
+      "chapter": 2,
+      "page": 150,
+      "number": 3,
+      "caption": "FIGURE 3 A one-to-one function.",
+      "file": "images/ch02/fig-02-010.png",
+      "bbox": [
+        141.6,
+        594.27,
+        269.79,
+        689.54
+      ]
+    },
+    {
+      "id": "fig-02-011",
+      "chapter": 2,
+      "page": 152,
+      "number": 4,
+      "caption": "FIGURE 4 An onto function.",
+      "file": "images/ch02/fig-02-011.png",
+      "bbox": [
+        141.6,
+        64.03,
+        239.28,
+        139.49
+      ]
+    },
+    {
+      "id": "fig-02-012",
+      "chapter": 2,
+      "page": 153,
+      "number": 5,
+      "caption": "FIGURE 5 Examples of diﬀerent types of correspondences.",
+      "file": "images/ch02/fig-02-012.png",
+      "bbox": [
+        68.11,
+        63.72,
+        512.24,
+        161.46
+      ]
+    },
+    {
+      "id": "fig-02-013",
+      "chapter": 2,
+      "page": 154,
+      "number": 6,
+      "caption": "FIGURE 6 The function f −1 is the inverse of function f.",
+      "file": "images/ch02/fig-02-013.png",
+      "bbox": [
+        141.85,
+        63.41,
+        369.81,
+        177.18
+      ]
+    },
+    {
+      "id": "fig-02-014",
+      "chapter": 2,
+      "page": 155,
+      "number": 7,
+      "caption": "FIGURE 7 The composition of the functions f and g.",
+      "file": "images/ch02/fig-02-014.png",
+      "bbox": [
+        164.0,
+        531.46,
+        514.03,
+        689.46
+      ]
+    },
+    {
+      "id": "fig-02-015",
+      "chapter": 2,
+      "page": 157,
+      "number": 8,
+      "caption": "FIGURE 8 The graph of f(n) = 2n + 1 from Z to Z.",
+      "file": "images/ch02/fig-02-015.png",
+      "bbox": [
+        173.59,
+        531.23,
+        309.91,
+        667.55
+      ]
+    },
+    {
+      "id": "fig-02-016",
+      "chapter": 2,
+      "page": 157,
+      "number": 9,
+      "caption": "FIGURE 9 The graph of f(x) = x2",
+      "file": "images/ch02/fig-02-016.png",
+      "bbox": [
+        394.4,
+        528.02,
+        565.87,
+        672.61
+      ]
+    },
+    {
+      "id": "fig-02-017",
+      "chapter": 2,
+      "page": 158,
+      "number": 10,
+      "caption": "FIGURE 10 Graphs of the (a) ﬂoor and (b) ceiling functions.",
+      "file": "images/ch02/fig-02-017.png",
+      "bbox": [
+        143.59,
+        65.98,
+        485.98,
+        219.47
+      ]
+    },
+    {
+      "id": "fig-02-018",
+      "chapter": 2,
+      "page": 181,
+      "number": 1,
+      "caption": "FIGURE 1 A One-to-One Correspondence Between Z+ and the Set of Odd Positive Integers.",
+      "file": "images/ch02/fig-02-018.png",
+      "bbox": [
+        163.75,
+        63.72,
+        396.75,
+        124.22
+      ]
+    },
+    {
+      "id": "fig-02-019",
+      "chapter": 2,
+      "page": 182,
+      "number": 2,
+      "caption": "FIGURE 2 A new guest arrives at Hilbert’s Grand Hotel.",
+      "file": "images/ch02/fig-02-019.png",
+      "bbox": [
+        141.6,
+        63.48,
+        475.1,
+        235.45
+      ]
+    },
+    {
+      "id": "fig-02-020",
+      "chapter": 2,
+      "page": 183,
+      "number": 3,
+      "caption": "FIGURE 3 The positive rational numbers are countable.",
+      "file": "images/ch02/fig-02-020.png",
+      "bbox": [
+        163.75,
+        62.99,
+        387.0,
+        220.46
+      ]
+    },
+    {
+      "id": "fig-02-021",
+      "chapter": 2,
+      "page": 189,
+      "number": 1,
+      "caption": "FIGURE 1 The product of A = [aij] and B = [bij].",
+      "file": "images/ch02/fig-02-021.png",
+      "bbox": [
+        90.04,
+        466.38,
+        505.97,
+        683.31
+      ]
+    },
+    {
+      "id": "fig-02-022",
+      "chapter": 2,
+      "page": 191,
+      "number": 2,
+      "caption": "FIGURE 2 A symmetric matrix.",
+      "file": "images/ch02/fig-02-022.png",
+      "bbox": [
+        68.61,
+        413.8,
+        136.61,
+        471.15
+      ]
+    },
+    {
+      "id": "fig-03-001",
+      "chapter": 3,
+      "page": 207,
+      "number": 1,
+      "caption": "FIGURE 1 The steps of a bubble sort.",
+      "file": "images/ch03/fig-03-001.png",
+      "bbox": [
+        163.74,
+        550.33,
+        524.49,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-03-002",
+      "chapter": 3,
+      "page": 209,
+      "number": 2,
+      "caption": "FIGURE 2 The steps of the naive string matcher with P = eye in T = eceyeye. Matches are identiﬁed with a solid line and mismatches with a jagged line. The algorithm ﬁnds two valid shifts, s = 2 and s = 4.",
+      "file": "images/ch03/fig-03-002.png",
+      "bbox": [
+        163.75,
+        471.01,
+        538.07,
+        677.41
+      ]
+    },
+    {
+      "id": "fig-03-003",
+      "chapter": 3,
+      "page": 213,
+      "number": 3,
+      "caption": "FIGURE 3 Showing that the halting problem is unsolvable.",
+      "file": "images/ch03/fig-03-003.png",
+      "bbox": [
+        163.75,
+        62.16,
+        501.35,
+        139.43
+      ]
+    },
+    {
+      "id": "fig-03-004",
+      "chapter": 3,
+      "page": 218,
+      "number": 1,
+      "caption": "FIGURE 1 The function x2 + 2x + 1 is O(x2).",
+      "file": "images/ch03/fig-03-004.png",
+      "bbox": [
+        141.6,
+        470.42,
+        486.34,
+        688.71
+      ]
+    },
+    {
+      "id": "fig-03-005",
+      "chapter": 3,
+      "page": 220,
+      "number": 2,
+      "caption": "FIGURE 2 The function f(x) is O(g(x)).",
+      "file": "images/ch03/fig-03-005.png",
+      "bbox": [
+        142.08,
+        64.26,
+        417.66,
+        219.18
+      ]
+    },
+    {
+      "id": "fig-03-006",
+      "chapter": 3,
+      "page": 223,
+      "number": 3,
+      "caption": "FIGURE 3 A display of the growth of functions commonly used in big-O estimates.",
+      "file": "images/ch03/fig-03-006.png",
+      "bbox": [
+        163.75,
+        469.38,
+        379.75,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-04-001",
+      "chapter": 4,
+      "page": 252,
+      "number": 1,
+      "caption": "FIGURE 1 Integers divisible by the positive integer d.",
+      "file": "images/ch04/fig-04-001.png",
+      "bbox": [
+        141.6,
+        663.01,
+        424.85,
+        689.74
+      ]
+    },
+    {
+      "id": "fig-04-002",
+      "chapter": 4,
+      "page": 265,
+      "number": 1,
+      "caption": "FIGURE 1 Adding (1110)2 and (1011)2.",
+      "file": "images/ch04/fig-04-002.png",
+      "bbox": [
+        86.05,
+        125.05,
+        133.76,
+        143.51
+      ]
+    },
+    {
+      "id": "fig-04-003",
+      "chapter": 4,
+      "page": 266,
+      "number": 2,
+      "caption": "FIGURE 2 Multiplying (110)2 and (101)2.",
+      "file": "images/ch04/fig-04-003.png",
+      "bbox": [
+        63.88,
+        358.14,
+        161.0,
+        441.56
+      ]
+    },
+    {
+      "id": "fig-05-001",
+      "chapter": 5,
+      "page": 332,
+      "number": 1,
+      "caption": "FIGURE 1 Climbing an inﬁnite ladder.",
+      "file": "images/ch05/fig-05-001.png",
+      "bbox": [
+        141.59,
+        54.38,
+        313.82,
+        355.15
+      ]
+    },
+    {
+      "id": "fig-05-002",
+      "chapter": 5,
+      "page": 334,
+      "number": 2,
+      "caption": "FIGURE 2 Illustrating how mathematical induction works using dominoes.",
+      "file": "images/ch05/fig-05-002.png",
+      "bbox": [
+        140.75,
+        64.16,
+        318.95,
+        258.26
+      ]
+    },
+    {
+      "id": "fig-05-003",
+      "chapter": 5,
+      "page": 345,
+      "number": 3,
+      "caption": "FIGURE 3 Generating subsets of a set with k + 1 elements. Here T = S ∪{a}.",
+      "file": "images/ch05/fig-05-003.png",
+      "bbox": [
+        164.0,
+        64.28,
+        423.26,
+        240.01
+      ]
+    },
+    {
+      "id": "fig-05-004",
+      "chapter": 5,
+      "page": 348,
+      "number": 4,
+      "caption": "FIGURE 4 A right triomino.",
+      "file": "images/ch05/fig-05-004.png",
+      "bbox": [
+        45.95,
+        313.31,
+        117.95,
+        385.31
+      ]
+    },
+    {
+      "id": "fig-05-005",
+      "chapter": 5,
+      "page": 348,
+      "number": 5,
+      "caption": "FIGURE 5 Tiling 2 × 2 checkerboards with one square removed.",
+      "file": "images/ch05/fig-05-005.png",
+      "bbox": [
+        141.85,
+        426.41,
+        495.85,
+        498.41
+      ]
+    },
+    {
+      "id": "fig-05-006",
+      "chapter": 5,
+      "page": 349,
+      "number": 6,
+      "caption": "FIGURE 6 Dividing a 2k+1 × 2k+1 checkerboard into four 2k × 2k checkerboards.",
+      "file": "images/ch05/fig-05-006.png",
+      "bbox": [
+        164.0,
+        64.01,
+        292.0,
+        192.01
+      ]
+    },
+    {
+      "id": "fig-05-007",
+      "chapter": 5,
+      "page": 349,
+      "number": 7,
+      "caption": "FIGURE 7 Tiling the 2k+1 × 2k+1 checkerboard with one square removed.",
+      "file": "images/ch05/fig-05-007.png",
+      "bbox": [
+        437.52,
+        64.01,
+        565.52,
+        192.01
+      ]
+    },
+    {
+      "id": "fig-05-008",
+      "chapter": 5,
+      "page": 359,
+      "number": 1,
+      "caption": "FIGURE 1 Convex and nonconvex polygons.",
+      "file": "images/ch05/fig-05-008.png",
+      "bbox": [
+        163.75,
+        597.42,
+        561.23,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-05-009",
+      "chapter": 5,
+      "page": 360,
+      "number": 2,
+      "caption": "FIGURE 2 Triangulations of a polygon.",
+      "file": "images/ch05/fig-05-009.png",
+      "bbox": [
+        141.91,
+        64.49,
+        524.15,
+        177.95
+      ]
+    },
+    {
+      "id": "fig-05-010",
+      "chapter": 5,
+      "page": 361,
+      "number": 3,
+      "caption": "FIGURE 3 Constructing an interior diagonal of a simple polygon.",
+      "file": "images/ch05/fig-05-010.png",
+      "bbox": [
+        163.75,
+        60.63,
+        480.95,
+        189.19
+      ]
+    },
+    {
+      "id": "fig-05-011",
+      "chapter": 5,
+      "page": 366,
+      "number": 1,
+      "caption": "FIGURE 1 A recursively deﬁned picture.",
+      "file": "images/ch05/fig-05-011.png",
+      "bbox": [
+        141.85,
+        63.01,
+        491.85,
+        323.01
+      ]
+    },
+    {
+      "id": "fig-05-012",
+      "chapter": 5,
+      "page": 372,
+      "number": 2,
+      "caption": "FIGURE 2 Building up rooted trees.",
+      "file": "images/ch05/fig-05-012.png",
+      "bbox": [
+        45.95,
+        527.71,
+        505.47,
+        679.98
+      ]
+    },
+    {
+      "id": "fig-05-013",
+      "chapter": 5,
+      "page": 373,
+      "number": 3,
+      "caption": "FIGURE 3 Building up extended binary trees.",
+      "file": "images/ch05/fig-05-013.png",
+      "bbox": [
+        68.11,
+        63.94,
+        487.13,
+        316.85
+      ]
+    },
+    {
+      "id": "fig-05-014",
+      "chapter": 5,
+      "page": 374,
+      "number": 4,
+      "caption": "FIGURE 4 Building up full binary trees.",
+      "file": "images/ch05/fig-05-014.png",
+      "bbox": [
+        45.95,
+        63.89,
+        331.24,
+        214.77
+      ]
+    },
+    {
+      "id": "fig-05-015",
+      "chapter": 5,
+      "page": 387,
+      "number": 1,
+      "caption": "FIGURE 1 Evaluating f4 recursively.",
+      "file": "images/ch05/fig-05-015.png",
+      "bbox": [
+        163.75,
+        64.47,
+        301.76,
+        194.69
+      ]
+    },
+    {
+      "id": "fig-05-016",
+      "chapter": 5,
+      "page": 388,
+      "number": 2,
+      "caption": "FIGURE 2 The merge sort of 8, 2, 4, 6, 9, 7, 10, 1, 5, 3.",
+      "file": "images/ch05/fig-05-016.png",
+      "bbox": [
+        151.6,
+        63.59,
+        404.35,
+        350.47
+      ]
+    },
+    {
+      "id": "fig-06-001",
+      "chapter": 6,
+      "page": 412,
+      "number": 1,
+      "caption": "FIGURE 1 Internet addresses (IPv4).",
+      "file": "images/ch06/fig-06-001.png",
+      "bbox": [
+        141.85,
+        63.61,
+        497.85,
+        167.01
+      ]
+    },
+    {
+      "id": "fig-06-002",
+      "chapter": 6,
+      "page": 413,
+      "number": 2,
+      "caption": "FIGURE 2 8-Bit strings starting with 1 or ending with 00.",
+      "file": "images/ch06/fig-06-002.png",
+      "bbox": [
+        68.35,
+        403.77,
+        160.46,
+        572.08
+      ]
+    },
+    {
+      "id": "fig-06-003",
+      "chapter": 6,
+      "page": 414,
+      "number": 3,
+      "caption": "FIGURE 3 Applicants who majored in neither computer science nor business.",
+      "file": "images/ch06/fig-06-003.png",
+      "bbox": [
+        141.6,
+        64.16,
+        411.65,
+        165.27
+      ]
+    },
+    {
+      "id": "fig-06-004",
+      "chapter": 6,
+      "page": 415,
+      "number": 4,
+      "caption": "FIGURE 4 Bit strings of length four without consecutive 1s.",
+      "file": "images/ch06/fig-06-004.png",
+      "bbox": [
+        68.12,
+        388.72,
+        161.0,
+        496.65
+      ]
+    },
+    {
+      "id": "fig-06-005",
+      "chapter": 6,
+      "page": 416,
+      "number": 5,
+      "caption": "FIGURE 5 Best three games out of ﬁve playoﬀs.",
+      "file": "images/ch06/fig-06-005.png",
+      "bbox": [
+        47.13,
+        62.77,
+        464.22,
+        286.26
+      ]
+    },
+    {
+      "id": "fig-06-006",
+      "chapter": 6,
+      "page": 416,
+      "number": 6,
+      "caption": "FIGURE 6 Counting varieties of T-shirts.",
+      "file": "images/ch06/fig-06-006.png",
+      "bbox": [
+        141.59,
+        450.22,
+        381.75,
+        546.9
+      ]
+    },
+    {
+      "id": "fig-06-007",
+      "chapter": 6,
+      "page": 420,
+      "number": 1,
+      "caption": "FIGURE 1 There are more pigeons than pigeonholes.",
+      "file": "images/ch06/fig-06-007.png",
+      "bbox": [
+        46.2,
+        537.7,
+        486.2,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-06-008",
+      "chapter": 6,
+      "page": 441,
+      "number": 1,
+      "caption": "FIGURE 1 Pascal’s triangle.",
+      "file": "images/ch06/fig-06-008.png",
+      "bbox": [
+        68.11,
+        61.71,
+        496.03,
+        330.32
+      ]
+    },
+    {
+      "id": "fig-06-009",
+      "chapter": 6,
+      "page": 447,
+      "number": 1,
+      "caption": "FIGURE 1 Cash box with seven types of bills.",
+      "file": "images/ch06/fig-06-009.png",
+      "bbox": [
+        164.0,
+        64.24,
+        427.0,
+        159.73
+      ]
+    },
+    {
+      "id": "fig-06-010",
+      "chapter": 6,
+      "page": 447,
+      "number": 2,
+      "caption": "FIGURE 2 Examples of ways to select ﬁve bills.",
+      "file": "images/ch06/fig-06-010.png",
+      "bbox": [
+        164.0,
+        475.09,
+        503.01,
+        691.09
+      ]
+    },
+    {
+      "id": "fig-08-001",
+      "chapter": 8,
+      "page": 528,
+      "number": 1,
+      "caption": "FIGURE 1 Rabbits on an island.",
+      "file": "images/ch08/fig-08-001.png",
+      "bbox": [
+        46.98,
+        473.07,
+        516.33,
+        691.34
+      ]
+    },
+    {
+      "id": "fig-08-002",
+      "chapter": 8,
+      "page": 529,
+      "number": 2,
+      "caption": "FIGURE 2 The initial position in the Tower of Hanoi.",
+      "file": "images/ch08/fig-08-002.png",
+      "bbox": [
+        164.0,
+        547.88,
+        435.33,
+        687.82
+      ]
+    },
+    {
+      "id": "fig-08-003",
+      "chapter": 8,
+      "page": 530,
+      "number": 3,
+      "caption": "FIGURE 3 An intermediate position in the Tower of Hanoi.",
+      "file": "images/ch08/fig-08-003.png",
+      "bbox": [
+        141.85,
+        63.79,
+        445.36,
+        203.73
+      ]
+    },
+    {
+      "id": "fig-08-004",
+      "chapter": 8,
+      "page": 531,
+      "number": 4,
+      "caption": "FIGURE 4 Counting bit strings of length n with no two consecutive 0s.",
+      "file": "images/ch08/fig-08-004.png",
+      "bbox": [
+        360.38,
+        159.48,
+        459.47,
+        177.74
+      ]
+    },
+    {
+      "id": "fig-08-005",
+      "chapter": 8,
+      "page": 535,
+      "number": 5,
+      "caption": "FIGURE 5 A schedule of lectures with the values of p(n) shown.",
+      "file": "images/ch08/fig-08-005.png",
+      "bbox": [
+        163.75,
+        63.07,
+        446.27,
+        211.67
+      ]
+    },
+    {
+      "id": "fig-08-006",
+      "chapter": 8,
+      "page": 560,
+      "number": 1,
+      "caption": "FIGURE 1 The recursive step of the algorithm for solving the closest-pair problem.",
+      "file": "images/ch08/fig-08-006.png",
+      "bbox": [
+        141.6,
+        63.64,
+        424.71,
+        248.18
+      ]
+    },
+    {
+      "id": "fig-08-007",
+      "chapter": 8,
+      "page": 561,
+      "number": 2,
+      "caption": "FIGURE 2 Showing that there are at most seven other points to consider for each point in the strip.",
+      "file": "images/ch08/fig-08-007.png",
+      "bbox": [
+        163.76,
+        63.36,
+        530.53,
+        233.96
+      ]
+    },
+    {
+      "id": "fig-08-008",
+      "chapter": 8,
+      "page": 580,
+      "number": 1,
+      "caption": "FIGURE 1 The set of students in a discrete mathematics class.",
+      "file": "images/ch08/fig-08-008.png",
+      "bbox": [
+        48.13,
+        48.0,
+        283.0,
+        202.6
+      ]
+    },
+    {
+      "id": "fig-08-009",
+      "chapter": 8,
+      "page": 580,
+      "number": 2,
+      "caption": "FIGURE 2 The set of positive integers not exceeding 1000 divisible by either 7 or 11.",
+      "file": "images/ch08/fig-08-009.png",
+      "bbox": [
+        308.03,
+        48.0,
+        540.24,
+        202.6
+      ]
+    },
+    {
+      "id": "fig-08-010",
+      "chapter": 8,
+      "page": 581,
+      "number": 3,
+      "caption": "FIGURE 3 Finding a formula for the number of elements in the union of three sets.",
+      "file": "images/ch08/fig-08-010.png",
+      "bbox": [
+        1,
+        48.0,
+        530.3,
+        248.6
+      ]
+    },
+    {
+      "id": "fig-08-011",
+      "chapter": 8,
+      "page": 582,
+      "number": 4,
+      "caption": "FIGURE 4 The set of students who have taken courses in Spanish, French, and Russian.",
+      "file": "images/ch08/fig-08-011.png",
+      "bbox": [
+        141.6,
+        62.14,
+        412.88,
+        296.6
+      ]
+    },
+    {
+      "id": "fig-09-001",
+      "chapter": 9,
+      "page": 600,
+      "number": 1,
+      "caption": "FIGURE 1 Displaying the ordered pairs in the relation R from Example 3.",
+      "file": "images/ch09/fig-09-001.png",
+      "bbox": [
+        141.6,
+        491.45,
+        329.22,
+        604.45
+      ]
+    },
+    {
+      "id": "fig-09-002",
+      "chapter": 9,
+      "page": 601,
+      "number": 2,
+      "caption": "FIGURE 2 Displaying the ordered pairs in the relation R from Example 4.",
+      "file": "images/ch09/fig-09-002.png",
+      "bbox": [
+        163.75,
+        574.6,
+        350.63,
+        677.6
+      ]
+    },
+    {
+      "id": "fig-09-003",
+      "chapter": 9,
+      "page": 607,
+      "number": 3,
+      "caption": "FIGURE 3 Constructing S ◦R. ◂",
+      "file": "images/ch09/fig-09-003.png",
+      "bbox": [
+        163.76,
+        285.71,
+        372.68,
+        409.95
+      ]
+    },
+    {
+      "id": "fig-09-004",
+      "chapter": 9,
+      "page": 622,
+      "number": 1,
+      "caption": "FIGURE 1 The zero–one matrix for a reﬂexive relation. (Oﬀ diagonal ele- ments can be 0 or 1.) The relation R is symmetric if (a, b) ∈R implies that (b, a) ∈R. Consequently, the relation R on the set A = {a1, a2, … , an} is symmetric if and only if (aj, ai) ∈R whenever (ai, aj) ∈R. In terms of the entries of MR, R is symmetric if and only if mji = 1 whenever mij = 1. This also means mji = 0 whenever mij = 0. Consequently, R is symmetric if and only if mij = mji, for all pairs of integers i and j with i = 1, 2, … , n and j = 1, 2, … , n. Recalling the deﬁnition of the transpose of a matrix from Section 2.6, we see that R is symmetric if and only if",
+      "file": "images/ch09/fig-09-004.png",
+      "bbox": [
+        46.2,
+        340.38,
+        544.61,
+        457.86
+      ]
+    },
+    {
+      "id": "fig-09-005",
+      "chapter": 9,
+      "page": 623,
+      "number": 2,
+      "caption": "FIGURE 2 The zero–one matrices for symmetric and antisymmetric relations.",
+      "file": "images/ch09/fig-09-005.png",
+      "bbox": [
+        164.0,
+        62.0,
+        324.0,
+        146.47
+      ]
+    },
+    {
+      "id": "fig-09-006",
+      "chapter": 9,
+      "page": 625,
+      "number": 3,
+      "caption": "FIGURE 3 A directed graph.",
+      "file": "images/ch09/fig-09-006.png",
+      "bbox": [
+        68.11,
+        184.38,
+        152.75,
+        279.56
+      ]
+    },
+    {
+      "id": "fig-09-007",
+      "chapter": 9,
+      "page": 626,
+      "number": 4,
+      "caption": "FIGURE 4 The directed graph of the relation R1.",
+      "file": "images/ch09/fig-09-007.png",
+      "bbox": [
+        46.2,
+        82.03,
+        133.48,
+        177.46
+      ]
+    },
+    {
+      "id": "fig-09-008",
+      "chapter": 9,
+      "page": 626,
+      "number": 5,
+      "caption": "FIGURE 5 The directed graph of the relation R2.",
+      "file": "images/ch09/fig-09-008.png",
+      "bbox": [
+        187.53,
+        86.72,
+        273.58,
+        178.18
+      ]
+    },
+    {
+      "id": "fig-09-009",
+      "chapter": 9,
+      "page": 626,
+      "number": 6,
+      "caption": "FIGURE 6 The directed graphs of the relations S1 and S2.",
+      "file": "images/ch09/fig-09-009.png",
+      "bbox": [
+        327.28,
+        64.01,
+        543.53,
+        177.07
+      ]
+    },
+    {
+      "id": "fig-09-010",
+      "chapter": 9,
+      "page": 630,
+      "number": 1,
+      "caption": "FIGURE 1 A directed graph.",
+      "file": "images/ch09/fig-09-010.png",
+      "bbox": [
+        141.71,
+        55.76,
+        281.61,
+        160.43
+      ]
+    },
+    {
+      "id": "fig-09-011",
+      "chapter": 9,
+      "page": 632,
+      "number": 2,
+      "caption": "FIGURE 2 Producing a path with length not exceeding n.",
+      "file": "images/ch09/fig-09-011.png",
+      "bbox": [
+        141.6,
+        601.43,
+        383.21,
+        689.55
+      ]
+    },
+    {
+      "id": "fig-09-012",
+      "chapter": 9,
+      "page": 635,
+      "number": 3,
+      "caption": "FIGURE 3 The directed graph of the relation R.",
+      "file": "images/ch09/fig-09-012.png",
+      "bbox": [
+        68.11,
+        162.21,
+        137.12,
+        236.82
+      ]
+    },
+    {
+      "id": "fig-09-013",
+      "chapter": 9,
+      "page": 636,
+      "number": 4,
+      "caption": "FIGURE 4 Adding vk to the set of allowable interior vertices.",
+      "file": "images/ch09/fig-09-013.png",
+      "bbox": [
+        141.6,
+        62.35,
+        315.59,
+        230.27
+      ]
+    },
+    {
+      "id": "fig-09-014",
+      "chapter": 9,
+      "page": 644,
+      "number": 1,
+      "caption": "FIGURE 1 A partition of a set.",
+      "file": "images/ch09/fig-09-014.png",
+      "bbox": [
+        141.85,
+        63.66,
+        305.76,
+        171.01
+      ]
+    },
+    {
+      "id": "fig-09-015",
+      "chapter": 9,
+      "page": 653,
+      "number": 1,
+      "caption": "FIGURE 1 The ordered pairs less than (3, 4) in lexicographic order.",
+      "file": "images/ch09/fig-09-015.png",
+      "bbox": [
+        164.0,
+        64.21,
+        372.92,
+        275.47
+      ]
+    },
+    {
+      "id": "fig-09-016",
+      "chapter": 9,
+      "page": 654,
+      "number": 2,
+      "caption": "FIGURE 2 Constructing the Hasse diagram for ({1, 2, 3, 4}, ≤).",
+      "file": "images/ch09/fig-09-016.png",
+      "bbox": [
+        132.17,
+        537.15,
+        325.61,
+        677.86
+      ]
+    },
+    {
+      "id": "fig-09-017",
+      "chapter": 9,
+      "page": 655,
+      "number": 3,
+      "caption": "FIGURE 3 Constructing the Hasse diagram of ({1, 2, 3, 4, 6, 8, 12}, |).",
+      "file": "images/ch09/fig-09-017.png",
+      "bbox": [
+        153.41,
+        64.03,
+        561.66,
+        259.46
+      ]
+    },
+    {
+      "id": "fig-09-018",
+      "chapter": 9,
+      "page": 656,
+      "number": 4,
+      "caption": "FIGURE 4 The Hasse diagram of (P({a, b, c}), ⊆).",
+      "file": "images/ch09/fig-09-018.png",
+      "bbox": [
+        141.34,
+        548.11,
+        263.34,
+        677.6
+      ]
+    },
+    {
+      "id": "fig-09-019",
+      "chapter": 9,
+      "page": 656,
+      "number": 5,
+      "caption": "FIGURE 5 The Hasse diagram of a poset.",
+      "file": "images/ch09/fig-09-019.png",
+      "bbox": [
+        400.11,
+        158.22,
+        544.11,
+        677.59
+      ]
+    },
+    {
+      "id": "fig-09-020",
+      "chapter": 9,
+      "page": 657,
+      "number": 6,
+      "caption": "FIGURE 6 Hasse diagrams of four posets.",
+      "file": "images/ch09/fig-09-020.png",
+      "bbox": [
+        163.75,
+        63.84,
+        468.38,
+        164.46
+      ]
+    },
+    {
+      "id": "fig-09-021",
+      "chapter": 9,
+      "page": 657,
+      "number": 7,
+      "caption": "FIGURE 7 The Hasse diagram of a poset.",
+      "file": "images/ch09/fig-09-021.png",
+      "bbox": [
+        68.11,
+        509.98,
+        161.0,
+        640.6
+      ]
+    },
+    {
+      "id": "fig-09-022",
+      "chapter": 9,
+      "page": 658,
+      "number": 8,
+      "caption": "FIGURE 8 Hasse diagrams of three posets.",
+      "file": "images/ch09/fig-09-022.png",
+      "bbox": [
+        141.6,
+        566.88,
+        370.06,
+        689.55
+      ]
+    },
+    {
+      "id": "fig-09-023",
+      "chapter": 9,
+      "page": 661,
+      "number": 9,
+      "caption": "FIGURE 9 A topological sort of ({1, 2, 4, 5, 12, 20}, |).",
+      "file": "images/ch09/fig-09-023.png",
+      "bbox": [
+        164.0,
+        63.01,
+        524.38,
+        211.01
+      ]
+    },
+    {
+      "id": "fig-09-024",
+      "chapter": 9,
+      "page": 661,
+      "number": 10,
+      "caption": "FIGURE 10 The Hasse diagram for seven tasks.",
+      "file": "images/ch09/fig-09-024.png",
+      "bbox": [
+        68.52,
+        458.28,
+        161.0,
+        557.78
+      ]
+    },
+    {
+      "id": "fig-09-025",
+      "chapter": 9,
+      "page": 661,
+      "number": 11,
+      "caption": "FIGURE 11 A topological sort of the tasks.",
+      "file": "images/ch09/fig-09-025.png",
+      "bbox": [
+        168.88,
+        604.08,
+        555.33,
+        685.98
+      ]
+    },
+    {
+      "id": "fig-10-001",
+      "chapter": 10,
+      "page": 674,
+      "number": 1,
+      "caption": "FIGURE 1 A computer network.",
+      "file": "images/ch10/fig-10-001.png",
+      "bbox": [
+        141.6,
+        63.98,
+        420.78,
+        142.73
+      ]
+    },
+    {
+      "id": "fig-10-002",
+      "chapter": 10,
+      "page": 674,
+      "number": 2,
+      "caption": "FIGURE 2 A computer network with multiple links between data centers.",
+      "file": "images/ch10/fig-10-002.png",
+      "bbox": [
+        141.6,
+        428.25,
+        399.0,
+        506.93
+      ]
+    },
+    {
+      "id": "fig-10-003",
+      "chapter": 10,
+      "page": 674,
+      "number": 3,
+      "caption": "FIGURE 3 A computer network with diagnostic links.",
+      "file": "images/ch10/fig-10-003.png",
+      "bbox": [
+        141.6,
+        589.76,
+        399.0,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-10-004",
+      "chapter": 10,
+      "page": 675,
+      "number": 4,
+      "caption": "FIGURE 4 A communications network with one-way communications links.",
+      "file": "images/ch10/fig-10-004.png",
+      "bbox": [
+        163.75,
+        64.04,
+        421.16,
+        144.73
+      ]
+    },
+    {
+      "id": "fig-10-005",
+      "chapter": 10,
+      "page": 675,
+      "number": 5,
+      "caption": "FIGURE 5 A computer network with multiple one-way links.",
+      "file": "images/ch10/fig-10-005.png",
+      "bbox": [
+        163.75,
+        609.13,
+        421.16,
+        689.82
+      ]
+    },
+    {
+      "id": "fig-10-006",
+      "chapter": 10,
+      "page": 677,
+      "number": 6,
+      "caption": "FIGURE 6 An acquaintanceship graph.",
+      "file": "images/ch10/fig-10-006.png",
+      "bbox": [
+        109.96,
+        63.57,
+        351.77,
+        201.94
+      ]
+    },
+    {
+      "id": "fig-10-007",
+      "chapter": 10,
+      "page": 677,
+      "number": 7,
+      "caption": "FIGURE 7 An inﬂuence graph.",
+      "file": "images/ch10/fig-10-007.png",
+      "bbox": [
+        402.86,
+        122.93,
+        535.79,
+        201.93
+      ]
+    },
+    {
+      "id": "fig-10-008",
+      "chapter": 10,
+      "page": 678,
+      "number": 8,
+      "caption": "FIGURE 8 A call graph.",
+      "file": "images/ch10/fig-10-008.png",
+      "bbox": [
+        45.95,
+        550.75,
+        161.0,
+        689.91
+      ]
+    },
+    {
+      "id": "fig-10-009",
+      "chapter": 10,
+      "page": 679,
+      "number": 9,
+      "caption": "FIGURE 9 A module dependency graph.",
+      "file": "images/ch10/fig-10-009.png",
+      "bbox": [
+        163.75,
+        563.28,
+        369.33,
+        685.52
+      ]
+    },
+    {
+      "id": "fig-10-010",
+      "chapter": 10,
+      "page": 679,
+      "number": 10,
+      "caption": "FIGURE 10 A precedence graph.",
+      "file": "images/ch10/fig-10-010.png",
+      "bbox": [
+        399.87,
+        555.13,
+        545.49,
+        685.8
+      ]
+    },
+    {
+      "id": "fig-10-011",
+      "chapter": 10,
+      "page": 681,
+      "number": 11,
+      "caption": "FIGURE 11 A niche overlap graph.",
+      "file": "images/ch10/fig-10-011.png",
+      "bbox": [
+        68.11,
+        70.21,
+        249.37,
+        213.21
+      ]
+    },
+    {
+      "id": "fig-10-012",
+      "chapter": 10,
+      "page": 681,
+      "number": 12,
+      "caption": "FIGURE 12 A module of a protein interaction graph.",
+      "file": "images/ch10/fig-10-012.png",
+      "bbox": [
+        307.57,
+        63.41,
+        482.06,
+        211.94
+      ]
+    },
+    {
+      "id": "fig-10-013",
+      "chapter": 10,
+      "page": 681,
+      "number": 13,
+      "caption": "FIGURE 13 A semantic network of nouns with similar meaning centered of the word mouse.",
+      "file": "images/ch10/fig-10-013.png",
+      "bbox": [
+        163.76,
+        476.72,
+        418.17,
+        673.33
+      ]
+    },
+    {
+      "id": "fig-10-014",
+      "chapter": 10,
+      "page": 682,
+      "number": 14,
+      "caption": "FIGURE 14 A graph model of a round-robin tournament.",
+      "file": "images/ch10/fig-10-014.png",
+      "bbox": [
+        45.95,
+        323.11,
+        160.16,
+        437.48
+      ]
+    },
+    {
+      "id": "fig-10-015",
+      "chapter": 10,
+      "page": 682,
+      "number": 15,
+      "caption": "FIGURE 15 A single-elimination tournament.",
+      "file": "images/ch10/fig-10-015.png",
+      "bbox": [
+        180.07,
+        293.29,
+        526.65,
+        437.49
+      ]
+    },
+    {
+      "id": "fig-10-016",
+      "chapter": 10,
+      "page": 685,
+      "number": 1,
+      "caption": "FIGURE 1 The undirected graphs G and H.",
+      "file": "images/ch10/fig-10-016.png",
+      "bbox": [
+        163.76,
+        589.05,
+        474.88,
+        691.26
+      ]
+    },
+    {
+      "id": "fig-10-017",
+      "chapter": 10,
+      "page": 687,
+      "number": 2,
+      "caption": "FIGURE 2 The directed graph G.",
+      "file": "images/ch10/fig-10-017.png",
+      "bbox": [
+        164.0,
+        593.54,
+        307.76,
+        691.05
+      ]
+    },
+    {
+      "id": "fig-10-018",
+      "chapter": 10,
+      "page": 688,
+      "number": 3,
+      "caption": "FIGURE 3 The graphs Kn for 1 ≤n ≤6.",
+      "file": "images/ch10/fig-10-018.png",
+      "bbox": [
+        45.95,
+        438.91,
+        471.92,
+        526.86
+      ]
+    },
+    {
+      "id": "fig-10-019",
+      "chapter": 10,
+      "page": 688,
+      "number": 4,
+      "caption": "FIGURE 4 The cycles C3, C4, C5, and C6.",
+      "file": "images/ch10/fig-10-019.png",
+      "bbox": [
+        141.6,
+        614.12,
+        408.84,
+        690.63
+      ]
+    },
+    {
+      "id": "fig-10-020",
+      "chapter": 10,
+      "page": 689,
+      "number": 5,
+      "caption": "FIGURE 5 The wheels W3, W4, W5, and W6.",
+      "file": "images/ch10/fig-10-020.png",
+      "bbox": [
+        163.75,
+        119.46,
+        427.72,
+        197.93
+      ]
+    },
+    {
+      "id": "fig-10-021",
+      "chapter": 10,
+      "page": 689,
+      "number": 6,
+      "caption": "FIGURE 6 The n-cube Qn, n = 1, 2, 3.",
+      "file": "images/ch10/fig-10-021.png",
+      "bbox": [
+        163.75,
+        274.8,
+        413.38,
+        381.96
+      ]
+    },
+    {
+      "id": "fig-10-022",
+      "chapter": 10,
+      "page": 690,
+      "number": 7,
+      "caption": "FIGURE 7 Showing that C6 is bipartite.",
+      "file": "images/ch10/fig-10-022.png",
+      "bbox": [
+        46.2,
+        281.89,
+        183.2,
+        343.89
+      ]
+    },
+    {
+      "id": "fig-10-023",
+      "chapter": 10,
+      "page": 690,
+      "number": 8,
+      "caption": "FIGURE 8 The undirected graphs G and H.",
+      "file": "images/ch10/fig-10-023.png",
+      "bbox": [
+        305.4,
+        250.66,
+        543.87,
+        343.91
+      ]
+    },
+    {
+      "id": "fig-10-024",
+      "chapter": 10,
+      "page": 691,
+      "number": 9,
+      "caption": "FIGURE 9 Some complete bipartite graphs.",
+      "file": "images/ch10/fig-10-024.png",
+      "bbox": [
+        163.75,
+        540.23,
+        504.82,
+        690.63
+      ]
+    },
+    {
+      "id": "fig-10-025",
+      "chapter": 10,
+      "page": 692,
+      "number": 10,
+      "caption": "FIGURE 10 Modeling the jobs for which employees have been trained.",
+      "file": "images/ch10/fig-10-025.png",
+      "bbox": [
+        141.6,
+        322.29,
+        517.64,
+        416.45
+      ]
+    },
+    {
+      "id": "fig-10-026",
+      "chapter": 10,
+      "page": 695,
+      "number": 11,
+      "caption": "FIGURE 11 Star, ring, and hybrid topologies for local area networks.",
+      "file": "images/ch10/fig-10-026.png",
+      "bbox": [
+        163.56,
+        147.68,
+        395.71,
+        227.5
+      ]
+    },
+    {
+      "id": "fig-10-027",
+      "chapter": 10,
+      "page": 696,
+      "number": 12,
+      "caption": "FIGURE 12 A linear array for six processors.",
+      "file": "images/ch10/fig-10-027.png",
+      "bbox": [
+        141.6,
+        149.86,
+        267.77,
+        172.26
+      ]
+    },
+    {
+      "id": "fig-10-028",
+      "chapter": 10,
+      "page": 696,
+      "number": 13,
+      "caption": "FIGURE 13 A mesh network for 16 processors.",
+      "file": "images/ch10/fig-10-028.png",
+      "bbox": [
+        380.7,
+        64.11,
+        503.04,
+        172.26
+      ]
+    },
+    {
+      "id": "fig-10-029",
+      "chapter": 10,
+      "page": 697,
+      "number": 14,
+      "caption": "FIGURE 14 A hypercube network for eight processors.",
+      "file": "images/ch10/fig-10-029.png",
+      "bbox": [
+        68.11,
+        104.17,
+        293.14,
+        150.01
+      ]
+    },
+    {
+      "id": "fig-10-030",
+      "chapter": 10,
+      "page": 697,
+      "number": 15,
+      "caption": "FIGURE 15 A subgraph of K5.",
+      "file": "images/ch10/fig-10-030.png",
+      "bbox": [
+        382.28,
+        63.78,
+        565.8,
+        150.18
+      ]
+    },
+    {
+      "id": "fig-10-031",
+      "chapter": 10,
+      "page": 698,
+      "number": 16,
+      "caption": "FIGURE 16 The graph G and four graphs resulting from diﬀerent operations on G.",
+      "file": "images/ch10/fig-10-031.png",
+      "bbox": [
+        141.6,
+        492.8,
+        490.84,
+        689.55
+      ]
+    },
+    {
+      "id": "fig-10-032",
+      "chapter": 10,
+      "page": 699,
+      "number": 17,
+      "caption": "FIGURE 17 (a) The simple graphs G1 and G2. (b) Their union G1 ∪G2.",
+      "file": "images/ch10/fig-10-032.png",
+      "bbox": [
+        163.76,
+        62.41,
+        502.39,
+        173.74
+      ]
+    },
+    {
+      "id": "fig-10-033",
+      "chapter": 10,
+      "page": 703,
+      "number": 1,
+      "caption": "FIGURE 1 A simple graph.",
+      "file": "images/ch10/fig-10-033.png",
+      "bbox": [
+        163.75,
+        371.69,
+        272.26,
+        473.19
+      ]
+    },
+    {
+      "id": "fig-10-034",
+      "chapter": 10,
+      "page": 703,
+      "number": 2,
+      "caption": "FIGURE 2 A directed graph.",
+      "file": "images/ch10/fig-10-034.png",
+      "bbox": [
+        163.76,
+        585.66,
+        286.63,
+        691.26
+      ]
+    },
+    {
+      "id": "fig-10-035",
+      "chapter": 10,
+      "page": 704,
+      "number": 3,
+      "caption": "FIGURE 3 A simple graph.",
+      "file": "images/ch10/fig-10-035.png",
+      "bbox": [
+        45.95,
+        272.69,
+        106.46,
+        351.69
+      ]
+    },
+    {
+      "id": "fig-10-036",
+      "chapter": 10,
+      "page": 704,
+      "number": 4,
+      "caption": "FIGURE 4 A graph with the given adjacency matrix.",
+      "file": "images/ch10/fig-10-036.png",
+      "bbox": [
+        45.95,
+        437.36,
+        106.46,
+        516.36
+      ]
+    },
+    {
+      "id": "fig-10-037",
+      "chapter": 10,
+      "page": 705,
+      "number": 5,
+      "caption": "FIGURE 5 A pseudograph.",
+      "file": "images/ch10/fig-10-037.png",
+      "bbox": [
+        68.36,
+        83.21,
+        149.54,
+        167.73
+      ]
+    },
+    {
+      "id": "fig-10-038",
+      "chapter": 10,
+      "page": 706,
+      "number": 6,
+      "caption": "FIGURE 6 An undirected graph.",
+      "file": "images/ch10/fig-10-038.png",
+      "bbox": [
+        45.95,
+        111.44,
+        145.34,
+        184.74
+      ]
+    },
+    {
+      "id": "fig-10-039",
+      "chapter": 10,
+      "page": 706,
+      "number": 7,
+      "caption": "FIGURE 7 A pseudograph.",
+      "file": "images/ch10/fig-10-039.png",
+      "bbox": [
+        46.2,
+        334.8,
+        143.84,
+        402.53
+      ]
+    },
+    {
+      "id": "fig-10-040",
+      "chapter": 10,
+      "page": 707,
+      "number": 8,
+      "caption": "FIGURE 8 The graphs G and H.",
+      "file": "images/ch10/fig-10-040.png",
+      "bbox": [
+        68.11,
+        92.87,
+        148.66,
+        266.71
+      ]
+    },
+    {
+      "id": "fig-10-041",
+      "chapter": 10,
+      "page": 707,
+      "number": 9,
+      "caption": "FIGURE 9 The graphs G and H.",
+      "file": "images/ch10/fig-10-041.png",
+      "bbox": [
+        68.11,
+        576.24,
+        223.24,
+        691.27
+      ]
+    },
+    {
+      "id": "fig-10-042",
+      "chapter": 10,
+      "page": 707,
+      "number": 10,
+      "caption": "FIGURE 10 The graphs G and H.",
+      "file": "images/ch10/fig-10-042.png",
+      "bbox": [
+        327.27,
+        596.39,
+        565.78,
+        691.26
+      ]
+    },
+    {
+      "id": "fig-10-043",
+      "chapter": 10,
+      "page": 708,
+      "number": 11,
+      "caption": "FIGURE 11 The subgraphs of G and H made up of vertices of degree three and the edges con- necting them.",
+      "file": "images/ch10/fig-10-043.png",
+      "bbox": [
+        45.95,
+        64.0,
+        114.64,
+        228.01
+      ]
+    },
+    {
+      "id": "fig-10-044",
+      "chapter": 10,
+      "page": 708,
+      "number": 12,
+      "caption": "FIGURE 12 Graphs G and H.",
+      "file": "images/ch10/fig-10-044.png",
+      "bbox": [
+        141.6,
+        458.64,
+        343.56,
+        549.22
+      ]
+    },
+    {
+      "id": "fig-10-045",
+      "chapter": 10,
+      "page": 715,
+      "number": 1,
+      "caption": "FIGURE 1 A simple graph.",
+      "file": "images/ch10/fig-10-045.png",
+      "bbox": [
+        163.75,
+        62.88,
+        271.76,
+        140.38
+      ]
+    },
+    {
+      "id": "fig-10-046",
+      "chapter": 10,
+      "page": 717,
+      "number": 2,
+      "caption": "FIGURE 2 The graphs G1 and G2.",
+      "file": "images/ch10/fig-10-046.png",
+      "bbox": [
+        164.94,
+        555.81,
+        329.7,
+        678.68
+      ]
+    },
+    {
+      "id": "fig-10-047",
+      "chapter": 10,
+      "page": 717,
+      "number": 3,
+      "caption": "FIGURE 3 The graph H and its connected components H1, H2, and H3.",
+      "file": "images/ch10/fig-10-047.png",
+      "bbox": [
+        374.52,
+        568.27,
+        565.96,
+        679.57
+      ]
+    },
+    {
+      "id": "fig-10-048",
+      "chapter": 10,
+      "page": 719,
+      "number": 4,
+      "caption": "FIGURE 4 Some connected graphs.",
+      "file": "images/ch10/fig-10-048.png",
+      "bbox": [
+        163.75,
+        62.39,
+        519.87,
+        398.12
+      ]
+    },
+    {
+      "id": "fig-10-049",
+      "chapter": 10,
+      "page": 721,
+      "number": 5,
+      "caption": "FIGURE 5 The directed graphs G and H.",
+      "file": "images/ch10/fig-10-049.png",
+      "bbox": [
+        163.75,
+        599.82,
+        339.03,
+        691.26
+      ]
+    },
+    {
+      "id": "fig-10-050",
+      "chapter": 10,
+      "page": 723,
+      "number": 6,
+      "caption": "FIGURE 6 The graphs G and H.",
+      "file": "images/ch10/fig-10-050.png",
+      "bbox": [
+        163.75,
+        59.82,
+        334.95,
+        183.19
+      ]
+    },
+    {
+      "id": "fig-10-051",
+      "chapter": 10,
+      "page": 723,
+      "number": 7,
+      "caption": "FIGURE 7 The graphs G and H.",
+      "file": "images/ch10/fig-10-051.png",
+      "bbox": [
+        392.27,
+        98.57,
+        565.6,
+        183.19
+      ]
+    },
+    {
+      "id": "fig-10-052",
+      "chapter": 10,
+      "page": 724,
+      "number": 8,
+      "caption": "FIGURE 8 The graph G.",
+      "file": "images/ch10/fig-10-052.png",
+      "bbox": [
+        45.95,
+        163.23,
+        105.08,
+        239.61
+      ]
+    },
+    {
+      "id": "fig-10-053",
+      "chapter": 10,
+      "page": 729,
+      "number": 1,
+      "caption": "FIGURE 1 The seven bridges of K¨onigsberg.",
+      "file": "images/ch10/fig-10-053.png",
+      "bbox": [
+        68.11,
+        63.75,
+        347.9,
+        204.06
+      ]
+    },
+    {
+      "id": "fig-10-054",
+      "chapter": 10,
+      "page": 729,
+      "number": 2,
+      "caption": "FIGURE 2 Multigraph model of the town of K¨onigsberg.",
+      "file": "images/ch10/fig-10-054.png",
+      "bbox": [
+        415.22,
+        83.68,
+        488.48,
+        204.18
+      ]
+    },
+    {
+      "id": "fig-10-055",
+      "chapter": 10,
+      "page": 729,
+      "number": 3,
+      "caption": "FIGURE 3 The undirected graphs G1, G2, and G3.",
+      "file": "images/ch10/fig-10-055.png",
+      "bbox": [
+        68.11,
+        609.32,
+        274.44,
+        690.63
+      ]
+    },
+    {
+      "id": "fig-10-056",
+      "chapter": 10,
+      "page": 729,
+      "number": 4,
+      "caption": "FIGURE 4 The directed graphs H1, H2, and H3.",
+      "file": "images/ch10/fig-10-056.png",
+      "bbox": [
+        332.32,
+        599.33,
+        534.85,
+        690.63
+      ]
+    },
+    {
+      "id": "fig-10-057",
+      "chapter": 10,
+      "page": 731,
+      "number": 5,
+      "caption": "FIGURE 5 Constructing an Euler circuit in G.",
+      "file": "images/ch10/fig-10-057.png",
+      "bbox": [
+        163.75,
+        64.32,
+        358.61,
+        184.17
+      ]
+    },
+    {
+      "id": "fig-10-058",
+      "chapter": 10,
+      "page": 732,
+      "number": 6,
+      "caption": "FIGURE 6 Mohammed’s scimitars.",
+      "file": "images/ch10/fig-10-058.png",
+      "bbox": [
+        141.59,
+        603.7,
+        277.87,
+        691.23
+      ]
+    },
+    {
+      "id": "fig-10-059",
+      "chapter": 10,
+      "page": 733,
+      "number": 7,
+      "caption": "FIGURE 7 Three undirected graphs.",
+      "file": "images/ch10/fig-10-059.png",
+      "bbox": [
+        163.75,
+        62.07,
+        495.16,
+        153.12
+      ]
+    },
+    {
+      "id": "fig-10-060",
+      "chapter": 10,
+      "page": 734,
+      "number": 8,
+      "caption": "FIGURE 8 Hamilton’s “A Voyage Round the World” puzzle.",
+      "file": "images/ch10/fig-10-060.png",
+      "bbox": [
+        141.86,
+        469.95,
+        358.64,
+        575.77
+      ]
+    },
+    {
+      "id": "fig-10-061",
+      "chapter": 10,
+      "page": 734,
+      "number": 9,
+      "caption": "FIGURE 9 A solution to the “A Voyage Round the World” puzzle.",
+      "file": "images/ch10/fig-10-061.png",
+      "bbox": [
+        416.69,
+        469.84,
+        515.24,
+        564.16
+      ]
+    },
+    {
+      "id": "fig-10-062",
+      "chapter": 10,
+      "page": 735,
+      "number": 10,
+      "caption": "FIGURE 10 Three simple graphs.",
+      "file": "images/ch10/fig-10-062.png",
+      "bbox": [
+        163.75,
+        61.75,
+        485.31,
+        164.19
+      ]
+    },
+    {
+      "id": "fig-10-063",
+      "chapter": 10,
+      "page": 736,
+      "number": 11,
+      "caption": "FIGURE 11 Two graphs that do not have a Hamilton circuit.",
+      "file": "images/ch10/fig-10-063.png",
+      "bbox": [
+        141.6,
+        62.24,
+        319.6,
+        141.18
+      ]
+    },
+    {
+      "id": "fig-10-064",
+      "chapter": 10,
+      "page": 738,
+      "number": 12,
+      "caption": "FIGURE 12 Converting the position of a pointer into digital form.",
+      "file": "images/ch10/fig-10-064.png",
+      "bbox": [
+        141.6,
+        63.23,
+        373.5,
+        162.22
+      ]
+    },
+    {
+      "id": "fig-10-065",
+      "chapter": 10,
+      "page": 738,
+      "number": 13,
+      "caption": "FIGURE 13 The digital representation of the position of the pointer.",
+      "file": "images/ch10/fig-10-065.png",
+      "bbox": [
+        97.76,
+        385.41,
+        341.96,
+        673.74
+      ]
+    },
+    {
+      "id": "fig-10-066",
+      "chapter": 10,
+      "page": 738,
+      "number": 14,
+      "caption": "FIGURE 14 A Hamilton circuit for Q3.",
+      "file": "images/ch10/fig-10-066.png",
+      "bbox": [
+        413.94,
+        568.49,
+        529.19,
+        673.75
+      ]
+    },
+    {
+      "id": "fig-10-067",
+      "chapter": 10,
+      "page": 744,
+      "number": 1,
+      "caption": "FIGURE 1 Weighted graphs modeling an airline system.",
+      "file": "images/ch10/fig-10-067.png",
+      "bbox": [
+        141.6,
+        59.11,
+        452.27,
+        506.73
+      ]
+    },
+    {
+      "id": "fig-10-068",
+      "chapter": 10,
+      "page": 745,
+      "number": 2,
+      "caption": "FIGURE 2 Weighted graphs modeling a computer network.",
+      "file": "images/ch10/fig-10-068.png",
+      "bbox": [
+        163.76,
+        64.73,
+        444.05,
+        421.73
+      ]
+    },
+    {
+      "id": "fig-10-069",
+      "chapter": 10,
+      "page": 745,
+      "number": 3,
+      "caption": "FIGURE 3 A weighted simple graph.",
+      "file": "images/ch10/fig-10-069.png",
+      "bbox": [
+        163.75,
+        462.01,
+        314.31,
+        555.01
+      ]
+    },
+    {
+      "id": "fig-10-070",
+      "chapter": 10,
+      "page": 748,
+      "number": 4,
+      "caption": "FIGURE 4 Using Dijkstra’s algorithm to ﬁnd a shortest path from a to z.",
+      "file": "images/ch10/fig-10-070.png",
+      "bbox": [
+        46.2,
+        63.51,
+        491.08,
+        365.01
+      ]
+    },
+    {
+      "id": "fig-10-071",
+      "chapter": 10,
+      "page": 749,
+      "number": 5,
+      "caption": "FIGURE 5 The graph showing the distances between ﬁve cities.",
+      "file": "images/ch10/fig-10-071.png",
+      "bbox": [
+        163.76,
+        493.81,
+        451.48,
+        690.81
+      ]
+    },
+    {
+      "id": "fig-10-072",
+      "chapter": 10,
+      "page": 753,
+      "number": 1,
+      "caption": "FIGURE 1 Three houses and three utilities.",
+      "file": "images/ch10/fig-10-072.png",
+      "bbox": [
+        167.04,
+        521.11,
+        379.55,
+        691.06
+      ]
+    },
+    {
+      "id": "fig-10-073",
+      "chapter": 10,
+      "page": 754,
+      "number": 2,
+      "caption": "FIGURE 2 The graph K4.",
+      "file": "images/ch10/fig-10-073.png",
+      "bbox": [
+        45.95,
+        606.77,
+        114.45,
+        675.27
+      ]
+    },
+    {
+      "id": "fig-10-074",
+      "chapter": 10,
+      "page": 754,
+      "number": 3,
+      "caption": "FIGURE 3 K4 drawn with no crossings.",
+      "file": "images/ch10/fig-10-074.png",
+      "bbox": [
+        147.11,
+        308.22,
+        288.43,
+        675.27
+      ]
+    },
+    {
+      "id": "fig-10-075",
+      "chapter": 10,
+      "page": 754,
+      "number": 4,
+      "caption": "FIGURE 4 The graph Q3.",
+      "file": "images/ch10/fig-10-075.png",
+      "bbox": [
+        307.64,
+        591.52,
+        391.39,
+        675.27
+      ]
+    },
+    {
+      "id": "fig-10-076",
+      "chapter": 10,
+      "page": 754,
+      "number": 5,
+      "caption": "FIGURE 5 A planar representation of Q3.",
+      "file": "images/ch10/fig-10-076.png",
+      "bbox": [
+        423.53,
+        591.9,
+        507.04,
+        675.27
+      ]
+    },
+    {
+      "id": "fig-10-077",
+      "chapter": 10,
+      "page": 755,
+      "number": 6,
+      "caption": "FIGURE 6 The graph K3,3.",
+      "file": "images/ch10/fig-10-077.png",
+      "bbox": [
+        133.86,
+        78.89,
+        260.22,
+        166.13
+      ]
+    },
+    {
+      "id": "fig-10-078",
+      "chapter": 10,
+      "page": 755,
+      "number": 7,
+      "caption": "FIGURE 7 Showing that K3,3 is nonplanar.",
+      "file": "images/ch10/fig-10-078.png",
+      "bbox": [
+        355.04,
+        61.35,
+        532.47,
+        165.75
+      ]
+    },
+    {
+      "id": "fig-10-079",
+      "chapter": 10,
+      "page": 755,
+      "number": 8,
+      "caption": "FIGURE 8 The regions of the planar representation of a graph.",
+      "file": "images/ch10/fig-10-079.png",
+      "bbox": [
+        163.75,
+        624.34,
+        300.72,
+        692.34
+      ]
+    },
+    {
+      "id": "fig-10-080",
+      "chapter": 10,
+      "page": 756,
+      "number": 9,
+      "caption": "FIGURE 9 The basis case of the proof of Euler’s formula.",
+      "file": "images/ch10/fig-10-080.png",
+      "bbox": [
+        45.95,
+        129.41,
+        133.45,
+        310.27
+      ]
+    },
+    {
+      "id": "fig-10-081",
+      "chapter": 10,
+      "page": 756,
+      "number": 10,
+      "caption": "FIGURE 10 Adding an edge to Gn to produce Gn+1.",
+      "file": "images/ch10/fig-10-081.png",
+      "bbox": [
+        141.8,
+        544.54,
+        472.18,
+        689.93
+      ]
+    },
+    {
+      "id": "fig-10-082",
+      "chapter": 10,
+      "page": 757,
+      "number": 11,
+      "caption": "FIGURE 11 The degrees of regions.",
+      "file": "images/ch10/fig-10-082.png",
+      "bbox": [
+        163.75,
+        63.89,
+        306.38,
+        206.18
+      ]
+    },
+    {
+      "id": "fig-10-083",
+      "chapter": 10,
+      "page": 759,
+      "number": 12,
+      "caption": "FIGURE 12 Homeomorphic graphs.",
+      "file": "images/ch10/fig-10-083.png",
+      "bbox": [
+        168.79,
+        63.94,
+        532.54,
+        139.6
+      ]
+    },
+    {
+      "id": "fig-10-084",
+      "chapter": 10,
+      "page": 760,
+      "number": 13,
+      "caption": "FIGURE 13 The undirected graph G, a subgraph H homeomorphic to K5, and K5.",
+      "file": "images/ch10/fig-10-084.png",
+      "bbox": [
+        141.59,
+        62.19,
+        494.98,
+        180.12
+      ]
+    },
+    {
+      "id": "fig-10-085",
+      "chapter": 10,
+      "page": 760,
+      "number": 14,
+      "caption": "FIGURE 14 (a) The Petersen graph, (b) a subgraph H homeomorphic to K3,3, and (c) K3,3.",
+      "file": "images/ch10/fig-10-085.png",
+      "bbox": [
+        104.61,
+        202.28,
+        487.95,
+        341.08
+      ]
+    },
+    {
+      "id": "fig-10-086",
+      "chapter": 10,
+      "page": 762,
+      "number": 1,
+      "caption": "FIGURE 1 Two maps.",
+      "file": "images/ch10/fig-10-086.png",
+      "bbox": [
+        145.71,
+        437.93,
+        404.02,
+        530.08
+      ]
+    },
+    {
+      "id": "fig-10-087",
+      "chapter": 10,
+      "page": 763,
+      "number": 2,
+      "caption": "FIGURE 2 Dual graphs of the maps in Figure 1.",
+      "file": "images/ch10/fig-10-087.png",
+      "bbox": [
+        164.16,
+        61.44,
+        438.18,
+        155.18
+      ]
+    },
+    {
+      "id": "fig-10-088",
+      "chapter": 10,
+      "page": 764,
+      "number": 3,
+      "caption": "FIGURE 3 The simple graphs G and H.",
+      "file": "images/ch10/fig-10-088.png",
+      "bbox": [
+        141.59,
+        48.0,
+        478.6,
+        183.18
+      ]
+    },
+    {
+      "id": "fig-10-089",
+      "chapter": 10,
+      "page": 764,
+      "number": 4,
+      "caption": "FIGURE 4 Colorings of the graphs G and H.",
+      "file": "images/ch10/fig-10-089.png",
+      "bbox": [
+        141.59,
+        552.66,
+        493.93,
+        692.27
+      ]
+    },
+    {
+      "id": "fig-10-090",
+      "chapter": 10,
+      "page": 765,
+      "number": 5,
+      "caption": "FIGURE 5 A coloring of K5.",
+      "file": "images/ch10/fig-10-090.png",
+      "bbox": [
+        163.76,
+        63.97,
+        320.18,
+        175.73
+      ]
+    },
+    {
+      "id": "fig-10-091",
+      "chapter": 10,
+      "page": 765,
+      "number": 6,
+      "caption": "FIGURE 6 A coloring of K3,4.",
+      "file": "images/ch10/fig-10-091.png",
+      "bbox": [
+        393.27,
+        100.72,
+        565.72,
+        175.74
+      ]
+    },
+    {
+      "id": "fig-10-092",
+      "chapter": 10,
+      "page": 766,
+      "number": 7,
+      "caption": "FIGURE 7 Colorings of C5 and C6.",
+      "file": "images/ch10/fig-10-092.png",
+      "bbox": [
+        142.77,
+        63.55,
+        336.33,
+        174.11
+      ]
+    },
+    {
+      "id": "fig-10-093",
+      "chapter": 10,
+      "page": 767,
+      "number": 8,
+      "caption": "FIGURE 8 The graph representing the scheduling of ﬁnal exams.",
+      "file": "images/ch10/fig-10-093.png",
+      "bbox": [
+        68.12,
+        72.98,
+        195.37,
+        202.74
+      ]
+    },
+    {
+      "id": "fig-10-094",
+      "chapter": 10,
+      "page": 767,
+      "number": 9,
+      "caption": "FIGURE 9 Using a coloring to schedule ﬁnal exams.",
+      "file": "images/ch10/fig-10-094.png",
+      "bbox": [
+        279.28,
+        64.23,
+        565.55,
+        202.73
+      ]
+    },
+    {
+      "id": "fig-11-001",
+      "chapter": 11,
+      "page": 781,
+      "number": 1,
+      "caption": "FIGURE 1 The Bernoulli family of mathematicians. 781",
+      "file": "images/ch11/fig-11-001.png",
+      "bbox": [
+        163.76,
+        519.8,
+        511.57,
+        689.55
+      ]
+    },
+    {
+      "id": "fig-11-002",
+      "chapter": 11,
+      "page": 782,
+      "number": 2,
+      "caption": "FIGURE 2 Examples of trees and graphs that are not trees.",
+      "file": "images/ch11/fig-11-002.png",
+      "bbox": [
+        141.6,
+        63.59,
+        475.98,
+        221.12
+      ]
+    },
+    {
+      "id": "fig-11-003",
+      "chapter": 11,
+      "page": 782,
+      "number": 3,
+      "caption": "FIGURE 3 Example of a forest.",
+      "file": "images/ch11/fig-11-003.png",
+      "bbox": [
+        141.85,
+        554.09,
+        431.35,
+        691.09
+      ]
+    },
+    {
+      "id": "fig-11-004",
+      "chapter": 11,
+      "page": 783,
+      "number": 4,
+      "caption": "FIGURE 4 A tree and rooted trees formed by designating two diﬀerent roots.",
+      "file": "images/ch11/fig-11-004.png",
+      "bbox": [
+        163.74,
+        584.48,
+        467.55,
+        691.27
+      ]
+    },
+    {
+      "id": "fig-11-005",
+      "chapter": 11,
+      "page": 784,
+      "number": 5,
+      "caption": "FIGURE 5 A rooted tree T.",
+      "file": "images/ch11/fig-11-005.png",
+      "bbox": [
+        142.59,
+        63.9,
+        320.58,
+        227.17
+      ]
+    },
+    {
+      "id": "fig-11-006",
+      "chapter": 11,
+      "page": 784,
+      "number": 6,
+      "caption": "FIGURE 6 The subtree rooted at g.",
+      "file": "images/ch11/fig-11-006.png",
+      "bbox": [
+        450.12,
+        109.98,
+        543.5,
+        228.35
+      ]
+    },
+    {
+      "id": "fig-11-007",
+      "chapter": 11,
+      "page": 784,
+      "number": 7,
+      "caption": "FIGURE 7 Four rooted trees.",
+      "file": "images/ch11/fig-11-007.png",
+      "bbox": [
+        81.72,
+        594.43,
+        544.68,
+        691.31
+      ]
+    },
+    {
+      "id": "fig-11-008",
+      "chapter": 11,
+      "page": 785,
+      "number": 8,
+      "caption": "FIGURE 8 A binary tree T and left and right subtrees of the vertex c.",
+      "file": "images/ch11/fig-11-008.png",
+      "bbox": [
+        164.04,
+        413.65,
+        411.33,
+        551.12
+      ]
+    },
+    {
+      "id": "fig-11-009",
+      "chapter": 11,
+      "page": 786,
+      "number": 9,
+      "caption": "FIGURE 9 The two isomers of butane.",
+      "file": "images/ch11/fig-11-009.png",
+      "bbox": [
+        141.6,
+        64.6,
+        353.57,
+        222.35
+      ]
+    },
+    {
+      "id": "fig-11-010",
+      "chapter": 11,
+      "page": 787,
+      "number": 10,
+      "caption": "FIGURE 10 An organizational tree for a computer company.",
+      "file": "images/ch11/fig-11-010.png",
+      "bbox": [
+        124.46,
+        64.01,
+        566.96,
+        219.01
+      ]
+    },
+    {
+      "id": "fig-11-011",
+      "chapter": 11,
+      "page": 787,
+      "number": 11,
+      "caption": "FIGURE 11 A computer ﬁle system.",
+      "file": "images/ch11/fig-11-011.png",
+      "bbox": [
+        163.76,
+        440.96,
+        449.58,
+        620.02
+      ]
+    },
+    {
+      "id": "fig-11-012",
+      "chapter": 11,
+      "page": 788,
+      "number": 12,
+      "caption": "FIGURE 12 A tree-connected network of seven processors.",
+      "file": "images/ch11/fig-11-012.png",
+      "bbox": [
+        45.95,
+        145.59,
+        137.7,
+        218.55
+      ]
+    },
+    {
+      "id": "fig-11-013",
+      "chapter": 11,
+      "page": 789,
+      "number": 13,
+      "caption": "FIGURE 13 A rooted tree.",
+      "file": "images/ch11/fig-11-013.png",
+      "bbox": [
+        68.12,
+        452.02,
+        161.0,
+        561.84
+      ]
+    },
+    {
+      "id": "fig-11-014",
+      "chapter": 11,
+      "page": 790,
+      "number": 15,
+      "caption": "FIGURE 15 Some rooted trees.",
+      "file": "images/ch11/fig-11-014.png",
+      "bbox": [
+        45.95,
+        108.26,
+        161.0,
+        194.76
+      ]
+    },
+    {
+      "id": "fig-11-015",
+      "chapter": 11,
+      "page": 790,
+      "number": 16,
+      "caption": "FIGURE 16 The inductive step of the proof.",
+      "file": "images/ch11/fig-11-015.png",
+      "bbox": [
+        141.85,
+        580.99,
+        488.35,
+        691.09
+      ]
+    },
+    {
+      "id": "fig-11-016",
+      "chapter": 11,
+      "page": 794,
+      "number": 1,
+      "caption": "FIGURE 1 Constructing a binary search tree.",
+      "file": "images/ch11/fig-11-016.png",
+      "bbox": [
+        107.17,
+        470.51,
+        545.17,
+        694.51
+      ]
+    },
+    {
+      "id": "fig-11-017",
+      "chapter": 11,
+      "page": 796,
+      "number": 2,
+      "caption": "FIGURE 2 Adding unlabeled vertices to make a binary search tree full.",
+      "file": "images/ch11/fig-11-017.png",
+      "bbox": [
+        141.6,
+        63.92,
+        479.13,
+        217.73
+      ]
+    },
+    {
+      "id": "fig-11-018",
+      "chapter": 11,
+      "page": 797,
+      "number": 3,
+      "caption": "FIGURE 3 A decision tree for locating a counterfeit coin. The counterfeit coin is shown in color below each ﬁnal weighing.",
+      "file": "images/ch11/fig-11-018.png",
+      "bbox": [
+        106.53,
+        63.95,
+        565.53,
+        212.95
+      ]
+    },
+    {
+      "id": "fig-11-019",
+      "chapter": 11,
+      "page": 797,
+      "number": 4,
+      "caption": "FIGURE 4 A decision tree for sorting three distinct elements.",
+      "file": "images/ch11/fig-11-019.png",
+      "bbox": [
+        164.0,
+        474.32,
+        402.67,
+        641.17
+      ]
+    },
+    {
+      "id": "fig-11-020",
+      "chapter": 11,
+      "page": 799,
+      "number": 5,
+      "caption": "FIGURE 5 A binary tree with a preﬁx code.",
+      "file": "images/ch11/fig-11-020.png",
+      "bbox": [
+        68.11,
+        63.61,
+        156.99,
+        199.17
+      ]
+    },
+    {
+      "id": "fig-11-021",
+      "chapter": 11,
+      "page": 801,
+      "number": 6,
+      "caption": "FIGURE 6 Huﬀman coding of symbols in Example 4.",
+      "file": "images/ch11/fig-11-021.png",
+      "bbox": [
+        163.75,
+        64.35,
+        526.26,
+        467.74
+      ]
+    },
+    {
+      "id": "fig-11-022",
+      "chapter": 11,
+      "page": 802,
+      "number": 7,
+      "caption": "FIGURE 7 The game tree for a game of nim.",
+      "file": "images/ch11/fig-11-022.png",
+      "bbox": [
+        141.85,
+        63.67,
+        512.13,
+        289.73
+      ]
+    },
+    {
+      "id": "fig-11-023",
+      "chapter": 11,
+      "page": 803,
+      "number": 8,
+      "caption": "FIGURE 8 Some of the game tree for tic-tac-toe.",
+      "file": "images/ch11/fig-11-023.png",
+      "bbox": [
+        68.11,
+        64.64,
+        528.83,
+        330.69
+      ]
+    },
+    {
+      "id": "fig-11-024",
+      "chapter": 11,
+      "page": 804,
+      "number": 9,
+      "caption": "FIGURE 9 Showing the values of vertices in the game of nim.",
+      "file": "images/ch11/fig-11-024.png",
+      "bbox": [
+        141.85,
+        463.76,
+        520.87,
+        689.82
+      ]
+    },
+    {
+      "id": "fig-11-025",
+      "chapter": 11,
+      "page": 809,
+      "number": 1,
+      "caption": "FIGURE 1 The universal address system of an ordered rooted tree.",
+      "file": "images/ch11/fig-11-025.png",
+      "bbox": [
+        163.75,
+        63.98,
+        417.25,
+        303.74
+      ]
+    },
+    {
+      "id": "fig-11-026",
+      "chapter": 11,
+      "page": 810,
+      "number": 2,
+      "caption": "FIGURE 2 Preorder traversal.",
+      "file": "images/ch11/fig-11-026.png",
+      "bbox": [
+        141.6,
+        80.14,
+        346.48,
+        219.55
+      ]
+    },
+    {
+      "id": "fig-11-027",
+      "chapter": 11,
+      "page": 810,
+      "number": 3,
+      "caption": "FIGURE 3 The ordered rooted tree T.",
+      "file": "images/ch11/fig-11-027.png",
+      "bbox": [
+        415.11,
+        64.33,
+        543.61,
+        220.18
+      ]
+    },
+    {
+      "id": "fig-11-028",
+      "chapter": 11,
+      "page": 810,
+      "number": 4,
+      "caption": "FIGURE 4 The preorder traversal of T.",
+      "file": "images/ch11/fig-11-028.png",
+      "bbox": [
+        149.57,
+        263.93,
+        398.76,
+        694.84
+      ]
+    },
+    {
+      "id": "fig-11-029",
+      "chapter": 11,
+      "page": 811,
+      "number": 5,
+      "caption": "FIGURE 5 Inorder traversal.",
+      "file": "images/ch11/fig-11-029.png",
+      "bbox": [
+        163.75,
+        63.82,
+        382.83,
+        196.73
+      ]
+    },
+    {
+      "id": "fig-11-030",
+      "chapter": 11,
+      "page": 812,
+      "number": 6,
+      "caption": "FIGURE 6 The inorder traversal of T.",
+      "file": "images/ch11/fig-11-030.png",
+      "bbox": [
+        149.57,
+        60.9,
+        398.76,
+        492.81
+      ]
+    },
+    {
+      "id": "fig-11-031",
+      "chapter": 11,
+      "page": 813,
+      "number": 7,
+      "caption": "FIGURE 7 Postorder traversal.",
+      "file": "images/ch11/fig-11-031.png",
+      "bbox": [
+        163.75,
+        60.06,
+        382.33,
+        199.08
+      ]
+    },
+    {
+      "id": "fig-11-032",
+      "chapter": 11,
+      "page": 813,
+      "number": 8,
+      "caption": "FIGURE 8 The postorder traversal of T.",
+      "file": "images/ch11/fig-11-032.png",
+      "bbox": [
+        171.73,
+        245.06,
+        420.92,
+        678.97
+      ]
+    },
+    {
+      "id": "fig-11-033",
+      "chapter": 11,
+      "page": 814,
+      "number": 9,
+      "caption": "FIGURE 9 A shortcut for traversing an ordered rooted tree in preorder, inorder, and postorder.",
+      "file": "images/ch11/fig-11-033.png",
+      "bbox": [
+        141.6,
+        339.44,
+        319.69,
+        492.68
+      ]
+    },
+    {
+      "id": "fig-11-034",
+      "chapter": 11,
+      "page": 816,
+      "number": 10,
+      "caption": "FIGURE 10 A binary tree representing ((x + y) ↑2) + ((x −4)∕3).",
+      "file": "images/ch11/fig-11-034.png",
+      "bbox": [
+        141.85,
+        540.01,
+        497.35,
+        690.51
+      ]
+    },
+    {
+      "id": "fig-11-035",
+      "chapter": 11,
+      "page": 817,
+      "number": 11,
+      "caption": "FIGURE 11 Rooted trees representing (x + y)∕(x + 3), (x + (y∕x)) + 3, and x + (y∕(x + 3)).",
+      "file": "images/ch11/fig-11-035.png",
+      "bbox": [
+        163.97,
+        296.59,
+        513.59,
+        404.03
+      ]
+    },
+    {
+      "id": "fig-11-036",
+      "chapter": 11,
+      "page": 818,
+      "number": 12,
+      "caption": "FIGURE 12 Evaluating a preﬁx expression.",
+      "file": "images/ch11/fig-11-036.png",
+      "bbox": [
+        141.6,
+        64.13,
+        326.81,
+        258.73
+      ]
+    },
+    {
+      "id": "fig-11-037",
+      "chapter": 11,
+      "page": 818,
+      "number": 13,
+      "caption": "FIGURE 13 Evaluating a postﬁx expression.",
+      "file": "images/ch11/fig-11-037.png",
+      "bbox": [
+        359.11,
+        64.13,
+        543.54,
+        258.73
+      ]
+    },
+    {
+      "id": "fig-11-038",
+      "chapter": 11,
+      "page": 819,
+      "number": 14,
+      "caption": "FIGURE 14 Constructing the rooted tree for a compound proposition.",
+      "file": "images/ch11/fig-11-038.png",
+      "bbox": [
+        164.0,
+        63.01,
+        510.5,
+        202.01
+      ]
+    },
+    {
+      "id": "fig-11-039",
+      "chapter": 11,
+      "page": 822,
+      "number": 1,
+      "caption": "FIGURE 1 (a) A road system and (b) a set of roads to plow.",
+      "file": "images/ch11/fig-11-039.png",
+      "bbox": [
+        142.59,
+        64.51,
+        358.15,
+        141.73
+      ]
+    },
+    {
+      "id": "fig-11-040",
+      "chapter": 11,
+      "page": 822,
+      "number": 2,
+      "caption": "FIGURE 2 The simple graph G.",
+      "file": "images/ch11/fig-11-040.png",
+      "bbox": [
+        428.11,
+        75.38,
+        543.54,
+        143.01
+      ]
+    },
+    {
+      "id": "fig-11-041",
+      "chapter": 11,
+      "page": 822,
+      "number": 3,
+      "caption": "FIGURE 3 Producing a spanning tree for G by removing edges that form simple circuits.",
+      "file": "images/ch11/fig-11-041.png",
+      "bbox": [
+        141.87,
+        333.31,
+        514.36,
+        431.29
+      ]
+    },
+    {
+      "id": "fig-11-042",
+      "chapter": 11,
+      "page": 822,
+      "number": 4,
+      "caption": "FIGURE 4 Spanning trees of G.",
+      "file": "images/ch11/fig-11-042.png",
+      "bbox": [
+        141.6,
+        467.95,
+        373.48,
+        613.57
+      ]
+    },
+    {
+      "id": "fig-11-043",
+      "chapter": 11,
+      "page": 824,
+      "number": 5,
+      "caption": "FIGURE 5 A multicast spanning tree.",
+      "file": "images/ch11/fig-11-043.png",
+      "bbox": [
+        141.6,
+        64.44,
+        418.42,
+        276.73
+      ]
+    },
+    {
+      "id": "fig-11-044",
+      "chapter": 11,
+      "page": 824,
+      "number": 6,
+      "caption": "FIGURE 6 The graph G.",
+      "file": "images/ch11/fig-11-044.png",
+      "bbox": [
+        45.95,
+        64.44,
+        214.79,
+        691.27
+      ]
+    },
+    {
+      "id": "fig-11-045",
+      "chapter": 11,
+      "page": 824,
+      "number": 7,
+      "caption": "FIGURE 7 Depth-ﬁrst search of G.",
+      "file": "images/ch11/fig-11-045.png",
+      "bbox": [
+        259.11,
+        584.57,
+        543.34,
+        689.82
+      ]
+    },
+    {
+      "id": "fig-11-046",
+      "chapter": 11,
+      "page": 825,
+      "number": 8,
+      "caption": "FIGURE 8 The tree edges and back edges of the depth-ﬁrst search in example 4.",
+      "file": "images/ch11/fig-11-046.png",
+      "bbox": [
+        163.75,
+        210.43,
+        338.71,
+        302.93
+      ]
+    },
+    {
+      "id": "fig-11-047",
+      "chapter": 11,
+      "page": 826,
+      "number": 9,
+      "caption": "FIGURE 9 A graph G.",
+      "file": "images/ch11/fig-11-047.png",
+      "bbox": [
+        141.6,
+        565.27,
+        262.08,
+        691.26
+      ]
+    },
+    {
+      "id": "fig-11-048",
+      "chapter": 11,
+      "page": 827,
+      "number": 10,
+      "caption": "FIGURE 10 Breadth-ﬁrst search of G.",
+      "file": "images/ch11/fig-11-048.png",
+      "bbox": [
+        163.75,
+        64.31,
+        518.6,
+        167.18
+      ]
+    },
+    {
+      "id": "fig-11-049",
+      "chapter": 11,
+      "page": 829,
+      "number": 11,
+      "caption": "FIGURE 11 Coloring a graph using backtracking.",
+      "file": "images/ch11/fig-11-049.png",
+      "bbox": [
+        163.75,
+        61.64,
+        495.48,
+        240.75
+      ]
+    },
+    {
+      "id": "fig-11-050",
+      "chapter": 11,
+      "page": 830,
+      "number": 12,
+      "caption": "FIGURE 12 A backtracking solution of the four-queens problem.",
+      "file": "images/ch11/fig-11-050.png",
+      "bbox": [
+        141.85,
+        62.22,
+        307.0,
+        341.35
+      ]
+    },
+    {
+      "id": "fig-11-051",
+      "chapter": 11,
+      "page": 830,
+      "number": 13,
+      "caption": "FIGURE 13 Find a sum equal to 39 using backtracking.",
+      "file": "images/ch11/fig-11-051.png",
+      "bbox": [
+        141.6,
+        370.03,
+        365.75,
+        528.92
+      ]
+    },
+    {
+      "id": "fig-11-052",
+      "chapter": 11,
+      "page": 831,
+      "number": 14,
+      "caption": "FIGURE 14 Depth-ﬁrst search of a directed graph.",
+      "file": "images/ch11/fig-11-052.png",
+      "bbox": [
+        163.76,
+        62.1,
+        515.39,
+        205.74
+      ]
+    },
+    {
+      "id": "fig-11-053",
+      "chapter": 11,
+      "page": 835,
+      "number": 1,
+      "caption": "FIGURE 1 A weighted graph showing monthly lease costs for lines in a computer network.",
+      "file": "images/ch11/fig-11-053.png",
+      "bbox": [
+        163.76,
+        232.8,
+        442.11,
+        330.44
+      ]
+    },
+    {
+      "id": "fig-11-054",
+      "chapter": 11,
+      "page": 836,
+      "number": 2,
+      "caption": "FIGURE 2 A minimum spanning tree for the weighted graph in Figure 1.",
+      "file": "images/ch11/fig-11-054.png",
+      "bbox": [
+        45.96,
+        509.48,
+        324.31,
+        677.87
+      ]
+    },
+    {
+      "id": "fig-11-055",
+      "chapter": 11,
+      "page": 836,
+      "number": 3,
+      "caption": "FIGURE 3 A weighted graph.",
+      "file": "images/ch11/fig-11-055.png",
+      "bbox": [
+        377.11,
+        554.81,
+        544.01,
+        679.3
+      ]
+    },
+    {
+      "id": "fig-11-056",
+      "chapter": 11,
+      "page": 837,
+      "number": 4,
+      "caption": "FIGURE 4 A minimum spanning tree produced using Prim’s algorithm.",
+      "file": "images/ch11/fig-11-056.png",
+      "bbox": [
+        163.75,
+        64.46,
+        486.3,
+        219.74
+      ]
+    },
+    {
+      "id": "fig-11-057",
+      "chapter": 11,
+      "page": 838,
+      "number": 5,
+      "caption": "FIGURE 5 A minimum spanning tree produced by Kruskal’s algorithm.",
+      "file": "images/ch11/fig-11-057.png",
+      "bbox": [
+        141.59,
+        64.46,
+        464.14,
+        219.74
+      ]
+    },
+    {
+      "id": "fig-12-001",
+      "chapter": 12,
+      "page": 849,
+      "number": 1,
+      "caption": "FIGURE 1",
+      "file": "images/ch12/fig-12-001.png",
+      "bbox": [
+        68.11,
+        483.6,
+        161.0,
+        572.89
+      ]
+    },
+    {
+      "id": "fig-12-002",
+      "chapter": 12,
+      "page": 859,
+      "number": 1,
+      "caption": "FIGURE 1 Basic types of gates.",
+      "file": "images/ch12/fig-12-002.png",
+      "bbox": [
+        163.97,
+        64.26,
+        502.71,
+        114.73
+      ]
+    },
+    {
+      "id": "fig-12-003",
+      "chapter": 12,
+      "page": 859,
+      "number": 2,
+      "caption": "FIGURE 2 Gates with n inputs.",
+      "file": "images/ch12/fig-12-003.png",
+      "bbox": [
+        163.97,
+        432.66,
+        485.32,
+        472.51
+      ]
+    },
+    {
+      "id": "fig-12-004",
+      "chapter": 12,
+      "page": 860,
+      "number": 3,
+      "caption": "FIGURE 3 Two ways to draw the same circuit.",
+      "file": "images/ch12/fig-12-004.png",
+      "bbox": [
+        141.81,
+        64.01,
+        374.64,
+        267.01
+      ]
+    },
+    {
+      "id": "fig-12-005",
+      "chapter": 12,
+      "page": 860,
+      "number": 4,
+      "caption": "FIGURE 4 Circuits that produce the outputs speciﬁed in Example 1.",
+      "file": "images/ch12/fig-12-005.png",
+      "bbox": [
+        141.6,
+        328.24,
+        495.46,
+        690.91
+      ]
+    },
+    {
+      "id": "fig-12-006",
+      "chapter": 12,
+      "page": 861,
+      "number": 5,
+      "caption": "FIGURE 5 A circuit for majority voting.",
+      "file": "images/ch12/fig-12-006.png",
+      "bbox": [
+        163.97,
+        277.68,
+        375.91,
+        364.04
+      ]
+    },
+    {
+      "id": "fig-12-007",
+      "chapter": 12,
+      "page": 861,
+      "number": 6,
+      "caption": "FIGURE 6 A circuit for a light controlled by two switches.",
+      "file": "images/ch12/fig-12-007.png",
+      "bbox": [
+        163.97,
+        593.05,
+        417.03,
+        690.91
+      ]
+    },
+    {
+      "id": "fig-12-008",
+      "chapter": 12,
+      "page": 862,
+      "number": 7,
+      "caption": "FIGURE 7 A circuit for a ﬁxture controlled by three switches.",
+      "file": "images/ch12/fig-12-008.png",
+      "bbox": [
+        141.81,
+        61.19,
+        436.91,
+        304.2
+      ]
+    },
+    {
+      "id": "fig-12-009",
+      "chapter": 12,
+      "page": 863,
+      "number": 8,
+      "caption": "FIGURE 8 The half adder.",
+      "file": "images/ch12/fig-12-009.png",
+      "bbox": [
+        68.33,
+        63.72,
+        264.81,
+        166.59
+      ]
+    },
+    {
+      "id": "fig-12-010",
+      "chapter": 12,
+      "page": 863,
+      "number": 9,
+      "caption": "FIGURE 9 A full adder.",
+      "file": "images/ch12/fig-12-010.png",
+      "bbox": [
+        266.81,
+        78.17,
+        565.95,
+        170.26
+      ]
+    },
+    {
+      "id": "fig-12-011",
+      "chapter": 12,
+      "page": 863,
+      "number": 10,
+      "caption": "FIGURE 10 Adding two three-bit integers with full and half adders.",
+      "file": "images/ch12/fig-12-011.png",
+      "bbox": [
+        73.59,
+        301.81,
+        348.78,
+        415.94
+      ]
+    },
+    {
+      "id": "fig-12-012",
+      "chapter": 12,
+      "page": 865,
+      "number": 1,
+      "caption": "FIGURE 1 Two circuits with the same output.",
+      "file": "images/ch12/fig-12-012.png",
+      "bbox": [
+        163.97,
+        61.58,
+        371.67,
+        218.02
+      ]
+    },
+    {
+      "id": "fig-12-013",
+      "chapter": 12,
+      "page": 866,
+      "number": 2,
+      "caption": "FIGURE 2 K-maps in two variables.",
+      "file": "images/ch12/fig-12-013.png",
+      "bbox": [
+        46.17,
+        228.53,
+        137.54,
+        386.67
+      ]
+    },
+    {
+      "id": "fig-12-014",
+      "chapter": 12,
+      "page": 867,
+      "number": 3,
+      "caption": "FIGURE 3 K-maps for the sum-of-products expansions in Example 1.",
+      "file": "images/ch12/fig-12-014.png",
+      "bbox": [
+        163.97,
+        63.51,
+        426.15,
+        158.74
+      ]
+    },
+    {
+      "id": "fig-12-015",
+      "chapter": 12,
+      "page": 867,
+      "number": 4,
+      "caption": "FIGURE 4 Simplifying the sum-of-products expansions from Example 2.",
+      "file": "images/ch12/fig-12-015.png",
+      "bbox": [
+        163.97,
+        339.4,
+        405.4,
+        434.96
+      ]
+    },
+    {
+      "id": "fig-12-016",
+      "chapter": 12,
+      "page": 867,
+      "number": 5,
+      "caption": "FIGURE 5 K-maps in three variables.",
+      "file": "images/ch12/fig-12-016.png",
+      "bbox": [
+        163.97,
+        555.9,
+        485.12,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-12-017",
+      "chapter": 12,
+      "page": 868,
+      "number": 6,
+      "caption": "FIGURE 6 Blocks in K-maps in three variables.",
+      "file": "images/ch12/fig-12-017.png",
+      "bbox": [
+        104.65,
+        63.8,
+        543.87,
+        288.72
+      ]
+    },
+    {
+      "id": "fig-12-018",
+      "chapter": 12,
+      "page": 869,
+      "number": 7,
+      "caption": "FIGURE 7 Using K-maps in three variables.",
+      "file": "images/ch12/fig-12-018.png",
+      "bbox": [
+        163.97,
+        64.14,
+        441.52,
+        256.72
+      ]
+    },
+    {
+      "id": "fig-12-019",
+      "chapter": 12,
+      "page": 869,
+      "number": 8,
+      "caption": "FIGURE 8 K-maps in four variables.",
+      "file": "images/ch12/fig-12-019.png",
+      "bbox": [
+        163.75,
+        559.84,
+        294.72,
+        691.09
+      ]
+    },
+    {
+      "id": "fig-12-020",
+      "chapter": 12,
+      "page": 870,
+      "number": 9,
+      "caption": "FIGURE 9 Blocks in K-maps in four variables.",
+      "file": "images/ch12/fig-12-020.png",
+      "bbox": [
+        141.6,
+        64.01,
+        426.33,
+        375.73
+      ]
+    },
+    {
+      "id": "fig-12-021",
+      "chapter": 12,
+      "page": 871,
+      "number": 10,
+      "caption": "FIGURE 10 Using K-maps in four variables.",
+      "file": "images/ch12/fig-12-021.png",
+      "bbox": [
+        163.75,
+        63.63,
+        548.84,
+        199.73
+      ]
+    },
+    {
+      "id": "fig-12-022",
+      "chapter": 12,
+      "page": 873,
+      "number": 11,
+      "caption": "FIGURE 11 The K-map for F showing its don’t care positions.",
+      "file": "images/ch12/fig-12-022.png",
+      "bbox": [
+        163.75,
+        64.42,
+        431.77,
+        373.74
+      ]
+    },
+    {
+      "id": "fig-13-001",
+      "chapter": 13,
+      "page": 891,
+      "number": 1,
+      "caption": "FIGURE 1 A derivation tree.",
+      "file": "images/ch13/fig-13-001.png",
+      "bbox": [
+        163.75,
+        62.25,
+        347.63,
+        185.73
+      ]
+    },
+    {
+      "id": "fig-13-002",
+      "chapter": 13,
+      "page": 898,
+      "number": 1,
+      "caption": "FIGURE 1 A vending machine.",
+      "file": "images/ch13/fig-13-002.png",
+      "bbox": [
+        141.6,
+        518.58,
+        527.39,
+        689.57
+      ]
+    },
+    {
+      "id": "fig-13-003",
+      "chapter": 13,
+      "page": 899,
+      "number": 2,
+      "caption": "FIGURE 2 The state diagram for the ﬁnite-state machine shown in Table 2.",
+      "file": "images/ch13/fig-13-003.png",
+      "bbox": [
+        163.75,
+        63.52,
+        548.39,
+        193.35
+      ]
+    },
+    {
+      "id": "fig-13-004",
+      "chapter": 13,
+      "page": 899,
+      "number": 3,
+      "caption": "FIGURE 3 A ﬁnite-state machine.",
+      "file": "images/ch13/fig-13-004.png",
+      "bbox": [
+        68.11,
+        596.61,
+        163.75,
+        665.14
+      ]
+    },
+    {
+      "id": "fig-13-005",
+      "chapter": 13,
+      "page": 901,
+      "number": 4,
+      "caption": "FIGURE 4 A unit-delay machine.",
+      "file": "images/ch13/fig-13-005.png",
+      "bbox": [
+        163.75,
+        68.04,
+        277.08,
+        167.92
+      ]
+    },
+    {
+      "id": "fig-13-006",
+      "chapter": 13,
+      "page": 901,
+      "number": 5,
+      "caption": "FIGURE 5 A ﬁnite-state machine for addition.",
+      "file": "images/ch13/fig-13-006.png",
+      "bbox": [
+        347.45,
+        62.65,
+        552.09,
+        165.74
+      ]
+    },
+    {
+      "id": "fig-13-007",
+      "chapter": 13,
+      "page": 901,
+      "number": 6,
+      "caption": "FIGURE 6 A ﬁnite-state machine that gives an output of 1 if and only if the input string read so far ends with 111.",
+      "file": "images/ch13/fig-13-007.png",
+      "bbox": [
+        164.83,
+        466.89,
+        383.95,
+        566.49
+      ]
+    },
+    {
+      "id": "fig-13-008",
+      "chapter": 13,
+      "page": 906,
+      "number": 1,
+      "caption": "FIGURE 1 The state diagram for a ﬁnite-state automaton.",
+      "file": "images/ch13/fig-13-008.png",
+      "bbox": [
+        148.56,
+        66.44,
+        534.55,
+        167.45
+      ]
+    },
+    {
+      "id": "fig-13-009",
+      "chapter": 13,
+      "page": 907,
+      "number": 2,
+      "caption": "FIGURE 2 Some ﬁnite-state automata.",
+      "file": "images/ch13/fig-13-009.png",
+      "bbox": [
+        169.07,
+        62.51,
+        451.37,
+        380.12
+      ]
+    },
+    {
+      "id": "fig-13-010",
+      "chapter": 13,
+      "page": 908,
+      "number": 3,
+      "caption": "FIGURE 3 Deterministic ﬁnite-state automata recognizing the languages in Example 6.",
+      "file": "images/ch13/fig-13-010.png",
+      "bbox": [
+        45.95,
+        62.0,
+        531.6,
+        297.02
+      ]
+    },
+    {
+      "id": "fig-13-011",
+      "chapter": 13,
+      "page": 909,
+      "number": 4,
+      "caption": "FIGURE 4 A deterministic ﬁnite-state automaton recognizing the set of bit strings containing an odd number of 1s and ending with at least two 0s.",
+      "file": "images/ch13/fig-13-011.png",
+      "bbox": [
+        68.11,
+        340.33,
+        505.15,
+        502.08
+      ]
+    },
+    {
+      "id": "fig-13-012",
+      "chapter": 13,
+      "page": 910,
+      "number": 5,
+      "caption": "FIGURE 5 M0 and M1 are equivalent ﬁnite-state automata.",
+      "file": "images/ch13/fig-13-012.png",
+      "bbox": [
+        142.84,
+        63.19,
+        371.01,
+        282.11
+      ]
+    },
+    {
+      "id": "fig-13-013",
+      "chapter": 13,
+      "page": 912,
+      "number": 6,
+      "caption": "FIGURE 6 The nondeterministic ﬁnite-state automaton with state table given in Table 2.",
+      "file": "images/ch13/fig-13-013.png",
+      "bbox": [
+        148.56,
+        64.6,
+        534.72,
+        198.14
+      ]
+    },
+    {
+      "id": "fig-13-014",
+      "chapter": 13,
+      "page": 912,
+      "number": 7,
+      "caption": "FIGURE 7 A nondeterministic ﬁnite-state automaton.",
+      "file": "images/ch13/fig-13-014.png",
+      "bbox": [
+        141.6,
+        556.89,
+        347.03,
+        679.29
+      ]
+    },
+    {
+      "id": "fig-13-015",
+      "chapter": 13,
+      "page": 913,
+      "number": 8,
+      "caption": "FIGURE 8 A deterministic automaton equivalent to the nondeterministic automaton in Example 10.",
+      "file": "images/ch13/fig-13-015.png",
+      "bbox": [
+        163.75,
+        549.07,
+        414.94,
+        679.14
+      ]
+    },
+    {
+      "id": "fig-13-016",
+      "chapter": 13,
+      "page": 919,
+      "number": 1,
+      "caption": "FIGURE 1 Nondeterministic ﬁnite-state automata that recognize some basic sets.",
+      "file": "images/ch13/fig-13-016.png",
+      "bbox": [
+        163.75,
+        641.97,
+        469.81,
+        689.81
+      ]
+    },
+    {
+      "id": "fig-13-017",
+      "chapter": 13,
+      "page": 920,
+      "number": 2,
+      "caption": "FIGURE 2 Building automata to recognize concatenations, unions, and Kleene closures.",
+      "file": "images/ch13/fig-13-017.png",
+      "bbox": [
+        45.95,
+        277.55,
+        489.83,
+        689.15
+      ]
+    },
+    {
+      "id": "fig-13-018",
+      "chapter": 13,
+      "page": 922,
+      "number": 3,
+      "caption": "FIGURE 3 Nondeterministic ﬁnite-state automata recognizing 1∗∪01.",
+      "file": "images/ch13/fig-13-018.png",
+      "bbox": [
+        141.6,
+        62.52,
+        499.0,
+        592.02
+      ]
+    },
+    {
+      "id": "fig-13-019",
+      "chapter": 13,
+      "page": 923,
+      "number": 4,
+      "caption": "FIGURE 4 A nondeterministic ﬁnite-state automaton recognizing L(G).",
+      "file": "images/ch13/fig-13-019.png",
+      "bbox": [
+        68.11,
+        128.68,
+        161.0,
+        247.39
+      ]
+    },
+    {
+      "id": "fig-13-020",
+      "chapter": 13,
+      "page": 923,
+      "number": 5,
+      "caption": "FIGURE 5 A ﬁnite-state automaton.",
+      "file": "images/ch13/fig-13-020.png",
+      "bbox": [
+        68.11,
+        471.58,
+        161.0,
+        596.11
+      ]
+    },
+    {
+      "id": "fig-13-021",
+      "chapter": 13,
+      "page": 924,
+      "number": 6,
+      "caption": "FIGURE 6 The path produced by 0N1N.",
+      "file": "images/ch13/fig-13-021.png",
+      "bbox": [
+        141.6,
+        64.73,
+        527.53,
+        203.01
+      ]
+    },
+    {
+      "id": "fig-13-022",
+      "chapter": 13,
+      "page": 928,
+      "number": 1,
+      "caption": "FIGURE 1 A representation of a Turing machine.",
+      "file": "images/ch13/fig-13-022.png",
+      "bbox": [
+        141.6,
+        64.26,
+        490.54,
+        166.73
+      ]
+    },
+    {
+      "id": "fig-13-023",
+      "chapter": 13,
+      "page": 929,
+      "number": 2,
+      "caption": "FIGURE 2 The steps produced by running T on the tape in Figure 1.",
+      "file": "images/ch13/fig-13-023.png",
+      "bbox": [
+        163.75,
+        62.46,
+        404.56,
+        470.74
+      ]
+    }
+  ]
+}

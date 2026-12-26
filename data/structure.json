@@ -1,0 +1,923 @@
+{
+  "chapters": {
+    "1": {
+      "en": "The Foundations: Logic and Proofs",
+      "pages": [
+        1,
+        120
+      ],
+      "sections": [
+        {
+          "no": "1.1",
+          "title": "Propositional Logic",
+          "page": 1
+        },
+        {
+          "no": "1.2",
+          "title": "Applications of Propositional Logic",
+          "page": 17
+        },
+        {
+          "no": "1.3",
+          "title": "Propositional Equivalences",
+          "page": 26
+        },
+        {
+          "no": "1.4",
+          "title": "Predicates and Quantiﬁers",
+          "page": 40
+        },
+        {
+          "no": "1.5",
+          "title": "Nested Quantiﬁers",
+          "page": 60
+        },
+        {
+          "no": "1.6",
+          "title": "Rules of Inference",
+          "page": 73
+        },
+        {
+          "no": "1.7",
+          "title": "Introduction to Proofs",
+          "page": 84
+        },
+        {
+          "no": "1.8",
+          "title": "Proof Methods and Strategy",
+          "page": 96
+        }
+      ],
+      "subsections": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.3",
+        "1.1.4",
+        "1.1.5",
+        "1.1.6",
+        "1.2.1",
+        "1.2.2",
+        "1.2.3",
+        "1.2.4",
+        "1.2.5",
+        "1.2.6",
+        "1.3.1",
+        "1.3.2",
+        "1.3.3",
+        "1.3.4",
+        "1.3.5",
+        "1.3.6",
+        "1.3.7",
+        "1.4.1",
+        "1.4.10",
+        "1.4.11",
+        "1.4.12",
+        "1.4.13",
+        "1.4.2",
+        "1.4.3",
+        "1.4.4",
+        "1.4.5",
+        "1.4.6",
+        "1.4.7",
+        "1.4.8",
+        "1.4.9",
+        "1.5.1",
+        "1.5.2",
+        "1.5.3",
+        "1.5.4",
+        "1.5.5",
+        "1.5.6",
+        "1.5.7",
+        "1.6.1",
+        "1.6.2",
+        "1.6.3",
+        "1.6.4",
+        "1.6.5",
+        "1.6.6",
+        "1.6.7",
+        "1.6.8",
+        "1.7.1",
+        "1.7.2",
+        "1.7.3",
+        "1.7.4",
+        "1.7.5",
+        "1.7.6",
+        "1.7.7",
+        "1.7.8",
+        "1.7.9",
+        "1.8.1",
+        "1.8.10",
+        "1.8.2",
+        "1.8.3",
+        "1.8.4",
+        "1.8.5",
+        "1.8.6",
+        "1.8.7",
+        "1.8.8",
+        "1.8.9"
+      ],
+      "examples": 138,
+      "tables": 22,
+      "figures": 12,
+      "photos": 12
+    },
+    "2": {
+      "en": "Basic Structures: Sets, Functions, Sequences, Sums, and Matrices",
+      "pages": [
+        121,
+        200
+      ],
+      "sections": [
+        {
+          "no": "2.1",
+          "title": "Sets",
+          "page": 121
+        },
+        {
+          "no": "2.2",
+          "title": "Set Operations",
+          "page": 133
+        },
+        {
+          "no": "2.3",
+          "title": "Functions",
+          "page": 147
+        },
+        {
+          "no": "2.4",
+          "title": "Sequences and Summations",
+          "page": 165
+        },
+        {
+          "no": "2.5",
+          "title": "Cardinality of Sets",
+          "page": 179
+        },
+        {
+          "no": "2.6",
+          "title": "Matrices",
+          "page": 188
+        }
+      ],
+      "subsections": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.1.4",
+        "2.1.5",
+        "2.1.6",
+        "2.1.7",
+        "2.1.8",
+        "2.2.1",
+        "2.2.2",
+        "2.2.3",
+        "2.2.4",
+        "2.2.5",
+        "2.3.1",
+        "2.3.2",
+        "2.3.3",
+        "2.3.4",
+        "2.3.5",
+        "2.3.6",
+        "2.4.1",
+        "2.4.2",
+        "2.4.3",
+        "2.4.4",
+        "2.4.5",
+        "2.5.1",
+        "2.5.2",
+        "2.5.3",
+        "2.6.1",
+        "2.6.2",
+        "2.6.3",
+        "2.6.4"
+      ],
+      "examples": 118,
+      "tables": 6,
+      "figures": 22,
+      "photos": 7
+    },
+    "3": {
+      "en": "Algorithms",
+      "pages": [
+        201,
+        250
+      ],
+      "sections": [
+        {
+          "no": "3.1",
+          "title": "Algorithms",
+          "page": 201
+        },
+        {
+          "no": "3.2",
+          "title": "The Growth of Functions",
+          "page": 216
+        },
+        {
+          "no": "3.3",
+          "title": "Complexity of Algorithms",
+          "page": 231
+        }
+      ],
+      "subsections": [
+        "3.1.1",
+        "3.1.2",
+        "3.1.3",
+        "3.1.4",
+        "3.1.5",
+        "3.1.6",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3",
+        "3.2.4",
+        "3.2.5",
+        "3.3.1",
+        "3.3.2",
+        "3.3.3",
+        "3.3.4",
+        "3.3.5"
+      ],
+      "examples": 31,
+      "tables": 2,
+      "figures": 6,
+      "photos": 5
+    },
+    "4": {
+      "en": "Number Theory and Cryptography",
+      "pages": [
+        251,
+        330
+      ],
+      "sections": [
+        {
+          "no": "4.1",
+          "title": "Divisibility and Modular Arithmetic",
+          "page": 251
+        },
+        {
+          "no": "4.2",
+          "title": "Integer Representations and Algorithms",
+          "page": 260
+        },
+        {
+          "no": "4.3",
+          "title": "Primes and Greatest Common Divisors",
+          "page": 271
+        },
+        {
+          "no": "4.4",
+          "title": "Solving Congruences",
+          "page": 290
+        },
+        {
+          "no": "4.5",
+          "title": "Applications of Congruences",
+          "page": 303
+        },
+        {
+          "no": "4.6",
+          "title": "Cryptography",
+          "page": 310
+        }
+      ],
+      "subsections": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.1.4",
+        "4.1.5",
+        "4.2.1",
+        "4.2.2",
+        "4.2.3",
+        "4.2.4",
+        "4.3.1",
+        "4.3.2",
+        "4.3.3",
+        "4.3.4",
+        "4.3.5",
+        "4.3.6",
+        "4.3.7",
+        "4.3.8",
+        "4.4.1",
+        "4.4.2",
+        "4.4.3",
+        "4.4.4",
+        "4.4.5",
+        "4.4.6",
+        "4.4.7",
+        "4.5.1",
+        "4.5.2",
+        "4.5.3",
+        "4.6.1",
+        "4.6.2",
+        "4.6.3",
+        "4.6.4",
+        "4.6.5",
+        "4.6.6",
+        "4.6.7",
+        "4.6.8",
+        "4.6.9"
+      ],
+      "examples": 69,
+      "tables": 3,
+      "figures": 3,
+      "photos": 16
+    },
+    "5": {
+      "en": "Induction and Recursion",
+      "pages": [
+        331,
+        404
+      ],
+      "sections": [
+        {
+          "no": "5.1",
+          "title": "Mathematical Induction",
+          "page": 331
+        },
+        {
+          "no": "5.2",
+          "title": "Strong Induction and Well-Ordering",
+          "page": 354
+        },
+        {
+          "no": "5.3",
+          "title": "Recursive Deﬁnitions and Structural Induction",
+          "page": 365
+        },
+        {
+          "no": "5.4",
+          "title": "Recursive Algorithms",
+          "page": 381
+        },
+        {
+          "no": "5.5",
+          "title": "Program Correctness",
+          "page": 393
+        }
+      ],
+      "subsections": [
+        "5.1.1",
+        "5.1.2",
+        "5.1.3",
+        "5.1.4",
+        "5.1.5",
+        "5.1.6",
+        "5.1.7",
+        "5.1.8",
+        "5.2.1",
+        "5.2.2",
+        "5.2.3",
+        "5.2.4",
+        "5.2.5",
+        "5.3.1",
+        "5.3.2",
+        "5.3.3",
+        "5.3.4",
+        "5.3.5",
+        "5.4.1",
+        "5.4.2",
+        "5.4.3",
+        "5.4.4",
+        "5.5.1",
+        "5.5.2",
+        "5.5.3",
+        "5.5.4",
+        "5.5.5"
+      ],
+      "examples": 49,
+      "tables": 1,
+      "figures": 16,
+      "photos": 4
+    },
+    "6": {
+      "en": "Counting",
+      "pages": [
+        405,
+        468
+      ],
+      "sections": [
+        {
+          "no": "6.1",
+          "title": "The Basics of Counting",
+          "page": 405
+        },
+        {
+          "no": "6.2",
+          "title": "The Pigeonhole Principle",
+          "page": 420
+        },
+        {
+          "no": "6.3",
+          "title": "Permutations and Combinations",
+          "page": 428
+        },
+        {
+          "no": "6.4",
+          "title": "Binomial Coeﬃcients and Identities",
+          "page": 437
+        },
+        {
+          "no": "6.5",
+          "title": "Generalized Permutations and Combinations",
+          "page": 445
+        },
+        {
+          "no": "6.6",
+          "title": "Generating Permutations and Combinations",
+          "page": 457
+        }
+      ],
+      "subsections": [
+        "6.1.1",
+        "6.1.2",
+        "6.1.3",
+        "6.1.4",
+        "6.1.5",
+        "6.1.6",
+        "6.2.1",
+        "6.2.2",
+        "6.2.3",
+        "6.3.1",
+        "6.3.2",
+        "6.3.3",
+        "6.4.1",
+        "6.4.2",
+        "6.4.3",
+        "6.5.1",
+        "6.5.2",
+        "6.5.3",
+        "6.5.4",
+        "6.5.5",
+        "6.6.1",
+        "6.6.2",
+        "6.6.3"
+      ],
+      "examples": 72,
+      "tables": 1,
+      "figures": 10,
+      "photos": 3
+    },
+    "7": {
+      "en": "Discrete Probability",
+      "pages": [
+        469,
+        526
+      ],
+      "sections": [
+        {
+          "no": "7.1",
+          "title": "An Introduction to Discrete Probability",
+          "page": 469
+        },
+        {
+          "no": "7.2",
+          "title": "Probability Theory",
+          "page": 477
+        },
+        {
+          "no": "7.3",
+          "title": "Bayes’ Theorem",
+          "page": 494
+        },
+        {
+          "no": "7.4",
+          "title": "Expected Value and Variance",
+          "page": 503
+        }
+      ],
+      "subsections": [
+        "7.1.1",
+        "7.1.2",
+        "7.1.3",
+        "7.1.4",
+        "7.2.1",
+        "7.2.10",
+        "7.2.2",
+        "7.2.3",
+        "7.2.4",
+        "7.2.5",
+        "7.2.6",
+        "7.2.7",
+        "7.2.8",
+        "7.2.9",
+        "7.3.1",
+        "7.3.2",
+        "7.3.3",
+        "7.4.1",
+        "7.4.2",
+        "7.4.3",
+        "7.4.4",
+        "7.4.5",
+        "7.4.6",
+        "7.4.7",
+        "7.4.8"
+      ],
+      "examples": 50,
+      "tables": 0,
+      "figures": 0,
+      "photos": 6
+    },
+    "8": {
+      "en": "Advanced Counting Techniques",
+      "pages": [
+        527,
+        598
+      ],
+      "sections": [
+        {
+          "no": "8.1",
+          "title": "Applications of Recurrence Relations",
+          "page": 527
+        },
+        {
+          "no": "8.2",
+          "title": "Solving Linear Recurrence Relations",
+          "page": 540
+        },
+        {
+          "no": "8.3",
+          "title": "Divide-and-Conquer Algorithms and Recurrence Relations",
+          "page": 553
+        },
+        {
+          "no": "8.4",
+          "title": "Generating Functions",
+          "page": 563
+        },
+        {
+          "no": "8.5",
+          "title": "Inclusion–Exclusion",
+          "page": 579
+        },
+        {
+          "no": "8.6",
+          "title": "Applications of Inclusion–Exclusion",
+          "page": 585
+        }
+      ],
+      "subsections": [
+        "8.1.1",
+        "8.1.2",
+        "8.1.3",
+        "8.2.1",
+        "8.2.2",
+        "8.2.3",
+        "8.3.1",
+        "8.3.2",
+        "8.4.1",
+        "8.4.2",
+        "8.4.3",
+        "8.4.4",
+        "8.4.5",
+        "8.5.1",
+        "8.5.2",
+        "8.6.1",
+        "8.6.2",
+        "8.6.3",
+        "8.6.4",
+        "8.6.5"
+      ],
+      "examples": 59,
+      "tables": 2,
+      "figures": 11,
+      "photos": 2
+    },
+    "9": {
+      "en": "Relations",
+      "pages": [
+        599,
+        672
+      ],
+      "sections": [
+        {
+          "no": "9.1",
+          "title": "Relations and Their Properties",
+          "page": 599
+        },
+        {
+          "no": "9.2",
+          "title": "n-ary Relations and Their Applications",
+          "page": 611
+        },
+        {
+          "no": "9.3",
+          "title": "Representing Relations",
+          "page": 621
+        },
+        {
+          "no": "9.4",
+          "title": "Closures of Relations",
+          "page": 628
+        },
+        {
+          "no": "9.5",
+          "title": "Equivalence Relations",
+          "page": 638
+        },
+        {
+          "no": "9.6",
+          "title": "Partial Orderings",
+          "page": 650
+        }
+      ],
+      "subsections": [
+        "9.1.1",
+        "9.1.2",
+        "9.1.3",
+        "9.1.4",
+        "9.1.5",
+        "9.2.1",
+        "9.2.2",
+        "9.2.3",
+        "9.2.4",
+        "9.2.5",
+        "9.2.6",
+        "9.3.1",
+        "9.3.2",
+        "9.3.3",
+        "9.4.1",
+        "9.4.2",
+        "9.4.3",
+        "9.4.4",
+        "9.4.5",
+        "9.5.1",
+        "9.5.2",
+        "9.5.3",
+        "9.5.4",
+        "9.6.1",
+        "9.6.2",
+        "9.6.3",
+        "9.6.4",
+        "9.6.5",
+        "9.6.6"
+      ],
+      "examples": 97,
+      "tables": 12,
+      "figures": 25,
+      "photos": 3
+    },
+    "10": {
+      "en": "Graphs",
+      "pages": [
+        673,
+        780
+      ],
+      "sections": [
+        {
+          "no": "10.1",
+          "title": "Graphs and Graph Models",
+          "page": 673
+        },
+        {
+          "no": "10.2",
+          "title": "Graph Terminology and Special Types of Graphs",
+          "page": 685
+        },
+        {
+          "no": "10.3",
+          "title": "Representing Graphs and Graph Isomorphism",
+          "page": 703
+        },
+        {
+          "no": "10.4",
+          "title": "Connectivity",
+          "page": 714
+        },
+        {
+          "no": "10.5",
+          "title": "Euler and Hamilton Paths",
+          "page": 728
+        },
+        {
+          "no": "10.6",
+          "title": "Shortest-Path Problems",
+          "page": 743
+        },
+        {
+          "no": "10.7",
+          "title": "Planar Graphs",
+          "page": 753
+        },
+        {
+          "no": "10.8",
+          "title": "Graph Coloring",
+          "page": 762
+        }
+      ],
+      "subsections": [
+        "10.1.1",
+        "10.2.1",
+        "10.2.2",
+        "10.2.3",
+        "10.2.4",
+        "10.2.5",
+        "10.2.6",
+        "10.2.7",
+        "10.3.1",
+        "10.3.2",
+        "10.3.3",
+        "10.3.4",
+        "10.3.5",
+        "10.3.6",
+        "10.4.1",
+        "10.4.2",
+        "10.4.3",
+        "10.4.4",
+        "10.4.5",
+        "10.4.6",
+        "10.4.7",
+        "10.5.1",
+        "10.5.2",
+        "10.5.3",
+        "10.5.4",
+        "10.6.1",
+        "10.6.2",
+        "10.6.3",
+        "10.7.1",
+        "10.7.2",
+        "10.7.3",
+        "10.8.1",
+        "10.8.2"
+      ],
+      "examples": 87,
+      "tables": 5,
+      "figures": 94,
+      "photos": 9
+    },
+    "11": {
+      "en": "Trees",
+      "pages": [
+        781,
+        846
+      ],
+      "sections": [
+        {
+          "no": "11.1",
+          "title": "Introduction to Trees",
+          "page": 781
+        },
+        {
+          "no": "11.2",
+          "title": "Applications of Trees",
+          "page": 793
+        },
+        {
+          "no": "11.3",
+          "title": "Tree Traversal",
+          "page": 808
+        },
+        {
+          "no": "11.4",
+          "title": "Spanning Trees",
+          "page": 821
+        },
+        {
+          "no": "11.5",
+          "title": "Minimum Spanning Trees",
+          "page": 835
+        }
+      ],
+      "subsections": [
+        "11.1.1",
+        "11.1.2",
+        "11.1.3",
+        "11.2.1",
+        "11.2.2",
+        "11.2.3",
+        "11.2.4",
+        "11.2.5",
+        "11.3.1",
+        "11.3.2",
+        "11.3.3",
+        "11.3.4",
+        "11.4.1",
+        "11.4.2",
+        "11.4.3",
+        "11.4.4",
+        "11.4.5",
+        "11.5.1",
+        "11.5.2"
+      ],
+      "examples": 42,
+      "tables": 0,
+      "figures": 57,
+      "photos": 5
+    },
+    "12": {
+      "en": "Boolean Algebra",
+      "pages": [
+        847,
+        884
+      ],
+      "sections": [
+        {
+          "no": "12.1",
+          "title": "Boolean Functions",
+          "page": 847
+        },
+        {
+          "no": "12.2",
+          "title": "Representing Boolean Functions",
+          "page": 855
+        },
+        {
+          "no": "12.3",
+          "title": "Logic Gates",
+          "page": 858
+        },
+        {
+          "no": "12.4",
+          "title": "Minimization of Circuits",
+          "page": 864
+        }
+      ],
+      "subsections": [
+        "12.1.1",
+        "12.1.2",
+        "12.1.3",
+        "12.1.4",
+        "12.1.5",
+        "12.2.1",
+        "12.2.2",
+        "12.3.1",
+        "12.3.2",
+        "12.3.3",
+        "12.3.4",
+        "12.4.1",
+        "12.4.2",
+        "12.4.3",
+        "12.4.4"
+      ],
+      "examples": 28,
+      "tables": 19,
+      "figures": 22,
+      "photos": 4
+    },
+    "13": {
+      "en": "Modeling Computation",
+      "pages": [
+        885,
+        942
+      ],
+      "sections": [
+        {
+          "no": "13.1",
+          "title": "Languages and Grammars",
+          "page": 885
+        },
+        {
+          "no": "13.2",
+          "title": "Finite-State Machines with Output",
+          "page": 897
+        },
+        {
+          "no": "13.3",
+          "title": "Finite-State Machines with No Output",
+          "page": 904
+        },
+        {
+          "no": "13.4",
+          "title": "Language Recognition",
+          "page": 917
+        },
+        {
+          "no": "13.5",
+          "title": "Turing Machines",
+          "page": 927
+        }
+      ],
+      "subsections": [
+        "13.1.1",
+        "13.1.2",
+        "13.1.3",
+        "13.1.4",
+        "13.1.5",
+        "13.2.1",
+        "13.2.2",
+        "13.3.1",
+        "13.3.2",
+        "13.3.3",
+        "13.3.4",
+        "13.3.5",
+        "13.4.1",
+        "13.4.2",
+        "13.4.3",
+        "13.4.4",
+        "13.4.5",
+        "13.5.1",
+        "13.5.2",
+        "13.5.3",
+        "13.5.4",
+        "13.5.5",
+        "13.5.6",
+        "13.5.7"
+      ],
+      "examples": 44,
+      "tables": 9,
+      "figures": 23,
+      "photos": 6
+    }
+  }
+}

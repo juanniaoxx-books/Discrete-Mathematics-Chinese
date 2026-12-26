@@ -1,0 +1,580 @@
+{
+  "description": "原书人物小传旁的肖像（82 张）；对应小传已在正文中；肖像 file 位于 images/chNN/。",
+  "count": 82,
+  "portraits": [
+    {
+      "id": "photo-01-001",
+      "chapter": 1,
+      "page": 2,
+      "name": "ARISTOTLE (384 B.C.E.–322 B.C.E.)",
+      "file": "images/ch01/photo-01-001.png"
+    },
+    {
+      "id": "photo-01-002",
+      "chapter": 1,
+      "page": 5,
+      "name": "GEORGE BOOLE (1815–1864)",
+      "file": "images/ch01/photo-01-002.png"
+    },
+    {
+      "id": "photo-01-003",
+      "chapter": 1,
+      "page": 12,
+      "name": "JOHN WILDER TUKEY (1915–2000)",
+      "file": "images/ch01/photo-01-003.png"
+    },
+    {
+      "id": "photo-01-004",
+      "chapter": 1,
+      "page": 21,
+      "name": "RAYMOND SMULLYAN (1919–2017)",
+      "file": "images/ch01/photo-01-004.png"
+    },
+    {
+      "id": "photo-01-005",
+      "chapter": 1,
+      "page": 31,
+      "name": "AUGUSTUS DE MORGAN (1806–1871)",
+      "file": "images/ch01/photo-01-005.png"
+    },
+    {
+      "id": "photo-01-006",
+      "chapter": 1,
+      "page": 32,
+      "name": "AUGUSTA ADA, COUNTESS OF LOVELACE (1815–1852)",
+      "file": "images/ch01/photo-01-006.png"
+    },
+    {
+      "id": "photo-01-007",
+      "chapter": 1,
+      "page": 37,
+      "name": "HENRY MAURICE SHEFFER (1883–1964)",
+      "file": "images/ch01/photo-01-007.png"
+    },
+    {
+      "id": "photo-01-008",
+      "chapter": 1,
+      "page": 42,
+      "name": "CHARLES SANDERS PEIRCE (1839–1914)",
+      "file": "images/ch01/photo-01-008.png"
+    },
+    {
+      "id": "photo-01-009",
+      "chapter": 1,
+      "page": 54,
+      "name": "CHARLES LUTWIDGE DODGSON (1832–1898)",
+      "file": "images/ch01/photo-01-009.png"
+    },
+    {
+      "id": "photo-01-010",
+      "chapter": 1,
+      "page": 102,
+      "name": "GODFREY HAROLD HARDY (1877–1947)",
+      "file": "images/ch01/photo-01-010.png"
+    },
+    {
+      "id": "photo-01-011",
+      "chapter": 1,
+      "page": 104,
+      "name": "SRINIVASA RAMANUJAN (1887–1920)",
+      "file": "images/ch01/photo-01-011.png"
+    },
+    {
+      "id": "photo-01-012",
+      "chapter": 1,
+      "page": 112,
+      "name": "ANDREW WILES",
+      "file": "images/ch01/photo-01-012.png"
+    },
+    {
+      "id": "photo-02-001",
+      "chapter": 2,
+      "page": 123,
+      "name": "GEORG CANTOR (1845–1918)",
+      "file": "images/ch02/photo-02-001.png"
+    },
+    {
+      "id": "photo-02-002",
+      "chapter": 2,
+      "page": 125,
+      "name": "BERTRAND RUSSELL (1872–1970)",
+      "file": "images/ch02/photo-02-002.png"
+    },
+    {
+      "id": "photo-02-003",
+      "chapter": 2,
+      "page": 126,
+      "name": "JOHN VENN (1834–1923)",
+      "file": "images/ch02/photo-02-003.png"
+    },
+    {
+      "id": "photo-02-004",
+      "chapter": 2,
+      "page": 129,
+      "name": "REN´E DESCARTES (1596–1650)",
+      "file": "images/ch02/photo-02-004.png"
+    },
+    {
+      "id": "photo-02-005",
+      "chapter": 2,
+      "page": 143,
+      "name": "BHASKARACHARYA (1114–1185)",
+      "file": "images/ch02/photo-02-005.png"
+    },
+    {
+      "id": "photo-02-006",
+      "chapter": 2,
+      "page": 171,
+      "name": "NEIL SLOANE",
+      "file": "images/ch02/photo-02-006.png"
+    },
+    {
+      "id": "photo-02-007",
+      "chapter": 2,
+      "page": 181,
+      "name": "DAVID HILBERT (1862–1943)",
+      "file": "images/ch02/photo-02-007.png"
+    },
+    {
+      "id": "photo-03-001",
+      "chapter": 3,
+      "page": 202,
+      "name": "ABU JA‘FAR MOHAMMED IBN MUSA AL-KHOWARIZMI (C. 780 – C. 850)",
+      "file": "images/ch03/photo-03-001.png"
+    },
+    {
+      "id": "photo-03-002",
+      "chapter": 3,
+      "page": 219,
+      "name": "PAUL GUSTAV HEINRICH BACHMANN (1837–1920)",
+      "file": "images/ch03/photo-03-002.png"
+    },
+    {
+      "id": "photo-03-003",
+      "chapter": 3,
+      "page": 219,
+      "name": "EDMUND LANDAU (1877–1938)",
+      "file": "images/ch03/photo-03-003.png"
+    },
+    {
+      "id": "photo-03-004",
+      "chapter": 3,
+      "page": 220,
+      "name": "DONALD E. KNUTH",
+      "file": "images/ch03/photo-03-004.png"
+    },
+    {
+      "id": "photo-03-005",
+      "chapter": 3,
+      "page": 240,
+      "name": "STEPHEN COOK",
+      "file": "images/ch03/photo-03-005.png"
+    },
+    {
+      "id": "photo-04-001",
+      "chapter": 4,
+      "page": 255,
+      "name": "KARL FRIEDRICH GAUSS (1777–1855)",
+      "file": "images/ch04/photo-04-001.png"
+    },
+    {
+      "id": "photo-04-002",
+      "chapter": 4,
+      "page": 273,
+      "name": "ERATOSTHENES (276 B.C.E.–194 B.C.E.)",
+      "file": "images/ch04/photo-04-002.png"
+    },
+    {
+      "id": "photo-04-003",
+      "chapter": 4,
+      "page": 275,
+      "name": "MARIN MERSENNE (1588–1648)",
+      "file": "images/ch04/photo-04-003.png"
+    },
+    {
+      "id": "photo-04-004",
+      "chapter": 4,
+      "page": 277,
+      "name": "CHARLES-JEAN-GUSTAVE-NICHOLAS DE LA VALL´EE-POUSSIN (1866–1962)",
+      "file": "images/ch04/photo-04-004.png"
+    },
+    {
+      "id": "photo-04-005",
+      "chapter": 4,
+      "page": 277,
+      "name": "JACQUES HADAMARD (1865–1963)",
+      "file": "images/ch04/photo-04-005.png"
+    },
+    {
+      "id": "photo-04-006",
+      "chapter": 4,
+      "page": 278,
+      "name": "TERENCE TAO",
+      "file": "images/ch04/photo-04-006.png"
+    },
+    {
+      "id": "photo-04-007",
+      "chapter": 4,
+      "page": 280,
+      "name": "YITANG ZHANG",
+      "file": "images/ch04/photo-04-007.png"
+    },
+    {
+      "id": "photo-04-008",
+      "chapter": 4,
+      "page": 283,
+      "name": "EUCLID (325 B.C.E.– 265 B.C.E.)",
+      "file": "images/ch04/photo-04-008.png"
+    },
+    {
+      "id": "photo-04-009",
+      "chapter": 4,
+      "page": 285,
+      "name": "ÉTIENNE BÉZOUT",
+      "file": "images/ch04/photo-04-009.png"
+    },
+    {
+      "id": "photo-04-010",
+      "chapter": 4,
+      "page": 298,
+      "name": "PIERRE DE FERMAT (1601–1665)",
+      "file": "images/ch04/photo-04-010.png"
+    },
+    {
+      "id": "photo-04-011",
+      "chapter": 4,
+      "page": 299,
+      "name": "ROBERT DANIEL CARMICHAEL (1879–1967) Robert Daniel Carmichael was born in Alabama. He re-",
+      "file": "images/ch04/photo-04-011.png"
+    },
+    {
+      "id": "photo-04-012",
+      "chapter": 4,
+      "page": 316,
+      "name": "CLIFFORD COCKS",
+      "file": "images/ch04/photo-04-012.png"
+    },
+    {
+      "id": "photo-04-013",
+      "chapter": 4,
+      "page": 317,
+      "name": "RONALD RIVEST",
+      "file": "images/ch04/photo-04-013.png"
+    },
+    {
+      "id": "photo-04-014",
+      "chapter": 4,
+      "page": 317,
+      "name": "ADI SHAMIR",
+      "file": "images/ch04/photo-04-014.png"
+    },
+    {
+      "id": "photo-04-015",
+      "chapter": 4,
+      "page": 317,
+      "name": "LEONARD ADLEMAN",
+      "file": "images/ch04/photo-04-015.png"
+    },
+    {
+      "id": "photo-04-016",
+      "chapter": 4,
+      "page": 321,
+      "name": "CRAIG B. GENTRY",
+      "file": "images/ch04/photo-04-016.png"
+    },
+    {
+      "id": "photo-05-001",
+      "chapter": 5,
+      "page": 369,
+      "name": "FIBONACCI (1170–1250)",
+      "file": "images/ch05/photo-05-001.png"
+    },
+    {
+      "id": "photo-05-002",
+      "chapter": 5,
+      "page": 370,
+      "name": "GABRIEL LAM´E (1795–1870)",
+      "file": "images/ch05/photo-05-002.png"
+    },
+    {
+      "id": "photo-05-003",
+      "chapter": 5,
+      "page": 395,
+      "name": "C. ANTHONY R. HOARE",
+      "file": "images/ch05/photo-05-003.png"
+    },
+    {
+      "id": "photo-05-004",
+      "chapter": 5,
+      "page": 402,
+      "name": "JOHN MCCARTHY (1927–2011)",
+      "file": "images/ch05/photo-05-004.png"
+    },
+    {
+      "id": "photo-06-001",
+      "chapter": 6,
+      "page": 421,
+      "name": "G. LEJEUNE DIRICHLET (1805–1859)",
+      "file": "images/ch06/photo-06-001.png"
+    },
+    {
+      "id": "photo-06-002",
+      "chapter": 6,
+      "page": 425,
+      "name": "FRANK PLUMPTON RAMSEY (1903–1930)",
+      "file": "images/ch06/photo-06-002.png"
+    },
+    {
+      "id": "photo-06-003",
+      "chapter": 6,
+      "page": 441,
+      "name": "BLAISE PASCAL (1623–1662)",
+      "file": "images/ch06/photo-06-003.png"
+    },
+    {
+      "id": "photo-07-001",
+      "chapter": 7,
+      "page": 470,
+      "name": "GIROLAMO CARDANO (1501–1576)",
+      "file": "images/ch07/photo-07-001.png"
+    },
+    {
+      "id": "photo-07-002",
+      "chapter": 7,
+      "page": 471,
+      "name": "PIERRE-SIMON LAPLACE (1749–1827)",
+      "file": "images/ch07/photo-07-002.png"
+    },
+    {
+      "id": "photo-07-003",
+      "chapter": 7,
+      "page": 484,
+      "name": "JAMES BERNOULLI (1654–1705)",
+      "file": "images/ch07/photo-07-003.png"
+    },
+    {
+      "id": "photo-07-004",
+      "chapter": 7,
+      "page": 498,
+      "name": "THOMAS BAYES (1702–1761)",
+      "file": "images/ch07/photo-07-004.png"
+    },
+    {
+      "id": "photo-07-005",
+      "chapter": 7,
+      "page": 515,
+      "name": "IREN´EE-JULES BIENAYM´E (1796–1878)",
+      "file": "images/ch07/photo-07-005.png"
+    },
+    {
+      "id": "photo-07-006",
+      "chapter": 7,
+      "page": 516,
+      "name": "PAFNUTY LVOVICH CHEBYSHEV (1821–1894)",
+      "file": "images/ch07/photo-07-006.png"
+    },
+    {
+      "id": "photo-08-001",
+      "chapter": 8,
+      "page": 534,
+      "name": "EUG`ENE CHARLES CATALAN (1814–1894)",
+      "file": "images/ch08/photo-08-001.png"
+    },
+    {
+      "id": "photo-08-002",
+      "chapter": 8,
+      "page": 535,
+      "name": "RICHARD BELLMAN (1920–1984)",
+      "file": "images/ch08/photo-08-002.png"
+    },
+    {
+      "id": "photo-09-001",
+      "chapter": 9,
+      "page": 636,
+      "name": "STEPHEN WARSHALL (1935–2006)",
+      "file": "images/ch09/photo-09-001.png"
+    },
+    {
+      "id": "photo-09-002",
+      "chapter": 9,
+      "page": 655,
+      "name": "HELMUT HASSE (1898–1979)",
+      "file": "images/ch09/photo-09-002.png"
+    },
+    {
+      "id": "photo-09-003",
+      "chapter": 9,
+      "page": 668,
+      "name": "PAUL ERD ˝OS (1913–1996)",
+      "file": "images/ch09/photo-09-003.png"
+    },
+    {
+      "id": "photo-10-001",
+      "chapter": 10,
+      "page": 693,
+      "name": "PHILIP HALL (1904–1982) Philip Hall grew up in London, where his mother was a dressmaker. He won a",
+      "file": "images/ch10/photo-10-001.png"
+    },
+    {
+      "id": "photo-10-002",
+      "chapter": 10,
+      "page": 730,
+      "name": "LEONHARD EULER (1707–1783) Leonhard Euler was the son of a Calvinist minister from the vicinity of",
+      "file": "images/ch10/photo-10-002.png"
+    },
+    {
+      "id": "photo-10-003",
+      "chapter": 10,
+      "page": 735,
+      "name": "WILLIAM ROWAN HAMILTON (1805–1865)",
+      "file": "images/ch10/photo-10-003.png"
+    },
+    {
+      "id": "photo-10-004",
+      "chapter": 10,
+      "page": 737,
+      "name": "GABRIEL ANDREW DIRAC (1925–1984)",
+      "file": "images/ch10/photo-10-004.png"
+    },
+    {
+      "id": "photo-10-005",
+      "chapter": 10,
+      "page": 737,
+      "name": "ØYSTEIN ORE (1899–1968)",
+      "file": "images/ch10/photo-10-005.png"
+    },
+    {
+      "id": "photo-10-006",
+      "chapter": 10,
+      "page": 742,
+      "name": "JULIUS PETER CHRISTIAN PETERSEN (1839–1910)",
+      "file": "images/ch10/photo-10-006.png"
+    },
+    {
+      "id": "photo-10-007",
+      "chapter": 10,
+      "page": 746,
+      "name": "EDSGER WYBE DIJKSTRA (1930–2002)",
+      "file": "images/ch10/photo-10-007.png"
+    },
+    {
+      "id": "photo-10-008",
+      "chapter": 10,
+      "page": 759,
+      "name": "KAZIMIERZ KURATOWSKI (1896–1980)",
+      "file": "images/ch10/photo-10-008.png"
+    },
+    {
+      "id": "photo-10-009",
+      "chapter": 10,
+      "page": 763,
+      "name": "ALFRED BRAY KEMPE (1849–1922)",
+      "file": "images/ch10/photo-10-009.png"
+    },
+    {
+      "id": "photo-11-001",
+      "chapter": 11,
+      "page": 786,
+      "name": "ARTHUR CAYLEY (1821–1895)",
+      "file": "images/ch11/photo-11-001.png"
+    },
+    {
+      "id": "photo-11-002",
+      "chapter": 11,
+      "page": 799,
+      "name": "DAVID A. HUFFMAN (1925–1999)",
+      "file": "images/ch11/photo-11-002.png"
+    },
+    {
+      "id": "photo-11-003",
+      "chapter": 11,
+      "page": 818,
+      "name": "JAN ,LUKASIEWICZ (1878–1956)",
+      "file": "images/ch11/photo-11-003.png"
+    },
+    {
+      "id": "photo-11-004",
+      "chapter": 11,
+      "page": 837,
+      "name": "ROBERT CLAY PRIM",
+      "file": "images/ch11/photo-11-004.png"
+    },
+    {
+      "id": "photo-11-005",
+      "chapter": 11,
+      "page": 837,
+      "name": "JOSEPH BERNARD KRUSKAL",
+      "file": "images/ch11/photo-11-005.png"
+    },
+    {
+      "id": "photo-12-001",
+      "chapter": 12,
+      "page": 848,
+      "name": "CLAUDE ELWOOD SHANNON (1916–2001)",
+      "file": "images/ch12/photo-12-001.png"
+    },
+    {
+      "id": "photo-12-002",
+      "chapter": 12,
+      "page": 866,
+      "name": "MAURICE KARNAUGH",
+      "file": "images/ch12/photo-12-002.png"
+    },
+    {
+      "id": "photo-12-003",
+      "chapter": 12,
+      "page": 873,
+      "name": "EDWARD J. MCCLUSKEY (1929–2016)",
+      "file": "images/ch12/photo-12-003.png"
+    },
+    {
+      "id": "photo-12-004",
+      "chapter": 12,
+      "page": 875,
+      "name": "WILLARD VAN ORMAN QUINE (1908–2000)",
+      "file": "images/ch12/photo-12-004.png"
+    },
+    {
+      "id": "photo-13-001",
+      "chapter": 13,
+      "page": 891,
+      "name": "AVRAM NOAM CHOMSKY",
+      "file": "images/ch13/photo-13-001.png"
+    },
+    {
+      "id": "photo-13-002",
+      "chapter": 13,
+      "page": 892,
+      "name": "JOHN BACKUS (1924–2007)",
+      "file": "images/ch13/photo-13-002.png"
+    },
+    {
+      "id": "photo-13-003",
+      "chapter": 13,
+      "page": 892,
+      "name": "PETER NAUR (1928–2016)",
+      "file": "images/ch13/photo-13-003.png"
+    },
+    {
+      "id": "photo-13-004",
+      "chapter": 13,
+      "page": 911,
+      "name": "GRACE BREWSTER MURRAY HOPPER (1906–1992)",
+      "file": "images/ch13/photo-13-004.png"
+    },
+    {
+      "id": "photo-13-005",
+      "chapter": 13,
+      "page": 924,
+      "name": "ALAN MATHISON TURING (1912–1954)",
+      "file": "images/ch13/photo-13-005.png"
+    },
+    {
+      "id": "photo-13-006",
+      "chapter": 13,
+      "page": 935,
+      "name": "ALONZO CHURCH (1903–1995)",
+      "file": "images/ch13/photo-13-006.png"
+    }
+  ]
+}

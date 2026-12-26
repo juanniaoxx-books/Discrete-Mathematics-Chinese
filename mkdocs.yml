@@ -1,0 +1,138 @@
+# ---------------------------------------------------------------------------
+# 离散数学及其应用（第 8 版）· 中文译注 —— MkDocs + Material
+# 章节页、目录、术语表与导航由 scripts/build_site.py 生成
+# ---------------------------------------------------------------------------
+site_name: 离散数学及其应用
+site_url: https://juanniaoxx-books.github.io/Discrete-Mathematics-Chinese/
+site_description: Discrete Mathematics and Its Applications, 8th Edition · 中文译注（含原书习题）
+site_author: Kenneth H. Rosen
+copyright: 译文仅供学习交流 · 原书版权归原作者与出版方所有
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.，。；：、！？（）《》]+'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 本页目录
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      pygments_lang_class: true
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+
+not_in_nav: |
+  /index.md
+  /contents.md
+
+# NAV:START
+nav:
+  - 第一卷　逻辑、集合与算法:
+      - 第 1 章　逻辑与证明基础: chapters/ch01.md
+      - 第 2 章　基本结构：集合、函数、序列、求和与矩阵: chapters/ch02.md
+      - 第 3 章　算法: chapters/ch03.md
+  - 第二卷　数论与归纳:
+      - 第 4 章　数论与密码学: chapters/ch04.md
+      - 第 5 章　归纳与递归: chapters/ch05.md
+  - 第三卷　计数、概率与递推:
+      - 第 6 章　计数: chapters/ch06.md
+      - 第 7 章　离散概率: chapters/ch07.md
+      - 第 8 章　高级计数技术: chapters/ch08.md
+  - 第四卷　关系与图论:
+      - 第 9 章　关系: chapters/ch09.md
+      - 第 10 章　图: chapters/ch10.md
+  - 第五卷　树、布尔代数与自动机:
+      - 第 11 章　树: chapters/ch11.md
+      - 第 12 章　布尔代数: chapters/ch12.md
+      - 第 13 章　计算建模: chapters/ch13.md
+  - 读本资料:
+      - 术语表: glossary.md
+      - 全书校核记录: audit.md
+      - 关于本书: about.md
+# NAV:END
+
+extra:
+  generator: false
+  homepage: .
+  repo: https://github.com/juanniaoxx-books/Discrete-Mathematics-Chinese
+  # BOOKNAV:START
+  booknav:
+    - text: 首页
+      link: .
+    - text: 目录
+      link: contents/
+    - text: 卷
+      children:
+        - text: 第一卷　逻辑、集合与算法
+          link: chapters/ch01/
+        - text: 第二卷　数论与归纳
+          link: chapters/ch04/
+        - text: 第三卷　计数、概率与递推
+          link: chapters/ch06/
+        - text: 第四卷　关系与图论
+          link: chapters/ch09/
+        - text: 第五卷　树、布尔代数与自动机
+          link: chapters/ch11/
+    - text: 读本资料
+      children:
+        - text: 术语表
+          link: glossary/
+        - text: 全书校核记录
+          link: audit/
+        - text: 关于本书
+          link: about/
+# BOOKNAV:END
+
+extra_css:
+  - assets/css/book.css
+
+extra_javascript:
+  - assets/js/book.js
+  - assets/js/mathjax-config.js
+  - assets/js/mathjax/tex-svg.js

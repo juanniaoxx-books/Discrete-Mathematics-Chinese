@@ -1,0 +1,221 @@
+{
+  "description": "逐节与章末各板块的编号习题数量；按原书第 8 版印刷页核对题号 1..N 的连续性，排除小题缩进编号。",
+  "total": 4830,
+  "chapters": {
+    "1": {
+      "sections": {
+        "1.1": 54,
+        "1.2": 47,
+        "1.3": 72,
+        "1.4": 64,
+        "1.5": 52,
+        "1.6": 35,
+        "1.7": 44,
+        "1.8": 52
+      },
+      "end": {
+        "review": 16,
+        "supplementary": 46,
+        "computer_projects": 6,
+        "explorations": 6,
+        "writing_projects": 15
+      }
+    },
+    "2": {
+      "sections": {
+        "2.1": 51,
+        "2.2": 75,
+        "2.3": 82,
+        "2.4": 48,
+        "2.5": 41,
+        "2.6": 35
+      },
+      "end": {
+        "review": 18,
+        "supplementary": 41,
+        "computer_projects": 12,
+        "explorations": 6,
+        "writing_projects": 6
+      }
+    },
+    "3": {
+      "sections": {
+        "3.1": 72,
+        "3.2": 77,
+        "3.3": 49
+      },
+      "end": {
+        "review": 11,
+        "supplementary": 46,
+        "computer_projects": 11,
+        "explorations": 5,
+        "writing_projects": 13
+      }
+    },
+    "4": {
+      "sections": {
+        "4.1": 53,
+        "4.2": 65,
+        "4.3": 57,
+        "4.4": 67,
+        "4.5": 35,
+        "4.6": 35
+      },
+      "end": {
+        "review": 20,
+        "supplementary": 49,
+        "computer_projects": 22,
+        "explorations": 9,
+        "writing_projects": 16
+      }
+    },
+    "5": {
+      "sections": {
+        "5.1": 85,
+        "5.2": 43,
+        "5.3": 67,
+        "5.4": 55,
+        "5.5": 13
+      },
+      "end": {
+        "review": 16,
+        "supplementary": 77,
+        "computer_projects": 15,
+        "explorations": 8,
+        "writing_projects": 8
+      }
+    },
+    "6": {
+      "sections": {
+        "6.1": 78,
+        "6.2": 49,
+        "6.3": 48,
+        "6.4": 43,
+        "6.5": 68,
+        "6.6": 17
+      },
+      "end": {
+        "review": 18,
+        "supplementary": 58,
+        "computer_projects": 10,
+        "explorations": 9,
+        "writing_projects": 10
+      }
+    },
+    "7": {
+      "sections": {
+        "7.1": 45,
+        "7.2": 41,
+        "7.3": 23,
+        "7.4": 49
+      },
+      "end": {
+        "review": 15,
+        "supplementary": 36,
+        "computer_projects": 11,
+        "explorations": 8,
+        "writing_projects": 8
+      }
+    },
+    "8": {
+      "sections": {
+        "8.1": 57,
+        "8.2": 53,
+        "8.3": 37,
+        "8.4": 62,
+        "8.5": 31,
+        "8.6": 27
+      },
+      "end": {
+        "review": 16,
+        "supplementary": 43,
+        "computer_projects": 13,
+        "explorations": 11,
+        "writing_projects": 17
+      }
+    },
+    "9": {
+      "sections": {
+        "9.1": 62,
+        "9.2": 41,
+        "9.3": 36,
+        "9.4": 36,
+        "9.5": 69,
+        "9.6": 67
+      },
+      "end": {
+        "review": 20,
+        "supplementary": 50,
+        "computer_projects": 15,
+        "explorations": 9,
+        "writing_projects": 12
+      }
+    },
+    "10": {
+      "sections": {
+        "10.1": 38,
+        "10.2": 75,
+        "10.3": 78,
+        "10.4": 66,
+        "10.5": 68,
+        "10.6": 31,
+        "10.7": 37,
+        "10.8": 46
+      },
+      "end": {
+        "review": 22,
+        "supplementary": 66,
+        "computer_projects": 20,
+        "explorations": 14,
+        "writing_projects": 25
+      }
+    },
+    "11": {
+      "sections": {
+        "11.1": 48,
+        "11.2": 44,
+        "11.3": 34,
+        "11.4": 61,
+        "11.5": 35
+      },
+      "end": {
+        "review": 19,
+        "supplementary": 47,
+        "computer_projects": 18,
+        "explorations": 8,
+        "writing_projects": 18
+      }
+    },
+    "12": {
+      "sections": {
+        "12.1": 43,
+        "12.2": 20,
+        "12.3": 20,
+        "12.4": 33
+      },
+      "end": {
+        "review": 13,
+        "supplementary": 24,
+        "computer_projects": 12,
+        "explorations": 7,
+        "writing_projects": 12
+      }
+    },
+    "13": {
+      "sections": {
+        "13.1": 42,
+        "13.2": 25,
+        "13.3": 62,
+        "13.4": 31,
+        "13.5": 32
+      },
+      "end": {
+        "review": 19,
+        "supplementary": 30,
+        "computer_projects": 13,
+        "explorations": 5,
+        "writing_projects": 18
+      }
+    }
+  }
+}
