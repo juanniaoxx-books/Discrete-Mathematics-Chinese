@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """检查站点内部链接、图片与锚点。用法：python scripts/check_links.py [site]"""
+import json
 import re
 import sys
 from html.parser import HTMLParser
@@ -43,7 +44,8 @@ def ids_of(path):
     return ids_cache[path]
 
 
-for html_file in SITE.rglob("*.html"):
+html_files = sorted(SITE.rglob("*.html"))
+for html_file in html_files:
     p = P()
     p.feed(html_file.read_text(encoding="utf-8", errors="ignore"))
     for kind, url in p.links:
@@ -71,7 +73,32 @@ for html_file in SITE.rglob("*.html"):
         if parsed.fragment and parsed.fragment not in ids_of(target):
             anchors_missing.append((str(html_file), url))
 
-print("检查链接:", checked, "缺失:", len(missing), "缺失锚点:", len(anchors_missing))
+# 整章页拆为小节页后，章首页用 JSON 映射旧锚点到新页面；这里同样验证目标页与目标锚点。
+redirect_checked = 0
+for html_file in html_files:
+    text = html_file.read_text(encoding="utf-8", errors="ignore")
+    for m in re.finditer(
+        r'<script type="application/json" id="book-chapter-anchor-map">(.*?)</script>', text, re.S
+    ):
+        try:
+            anchors = json.loads(m.group(1))
+        except json.JSONDecodeError:
+            missing.append((str(html_file), "book-chapter-anchor-map（JSON 无法解析）"))
+            continue
+        for anchor, target in anchors.items():
+            redirect_checked += 1
+            target_file = (html_file.parent / target["page"] / "index.html").resolve()
+            if not target_file.exists():
+                missing.append((str(html_file), "#%s → %s（目标页不存在）" % (anchor, target["page"])))
+            elif target["anchor"] not in ids_of(target_file):
+                anchors_missing.append(
+                    (str(html_file), "#%s → %s#%s" % (anchor, target["page"], target["anchor"]))
+                )
+
+print(
+    "检查链接:", checked, "旧锚点跳转:", redirect_checked,
+    "缺失:", len(missing), "缺失锚点:", len(anchors_missing),
+)
 for m in missing[:10]:
     print("  ", m)
 for m in anchors_missing[:10]:

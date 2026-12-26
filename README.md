@@ -24,6 +24,8 @@
 - 第 9–10 章讨论关系、偏序与图；第 11–13 章再由树与遍历走向布尔代数、自动机和图灵机。
 - 每节末的关键术语、章末复习题与写作项目可当作回看清单。
 
+**分节阅读**：全站按原书小节分页，每章先进入章首导读，再分别打开各节正文、同节习题与章末专题；页面底部提供上一页/下一页，章内目录可随时返回章首页。旧版整章链接中的小节锚点会自动跳转到对应新页面。
+
 ## 内容概览
 
 第 1–13 章正文、例题与解答、边注与人物小传、逐节习题及全部章末练习；原书前言、三个附录、答案与索引未译。
@@ -105,7 +107,7 @@
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/check_content.py   # 逐章校验结构、例题、图表、肖像、题号并写出 docs/audit.md
-.venv/bin/python scripts/build_site.py      # 生成 docs/chapters、完整目录、术语表与导航
+.venv/bin/python scripts/build_site.py      # 生成章首页、分节正文/习题页、完整目录、术语表与导航
 .venv/bin/mkdocs build --strict
 .venv/bin/python scripts/check_links.py site
 ```

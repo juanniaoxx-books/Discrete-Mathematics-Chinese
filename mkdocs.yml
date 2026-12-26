@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -75,23 +76,258 @@ not_in_nav: |
 # NAV:START
 nav:
   - 第一卷　逻辑、集合与算法:
-      - 第 1 章　逻辑与证明基础: chapters/ch01.md
-      - 第 2 章　基本结构：集合、函数、序列、求和与矩阵: chapters/ch02.md
-      - 第 3 章　算法: chapters/ch03.md
+      - 第 1 章　逻辑与证明基础:
+          - "章首与导读": chapters/ch01/index.md
+          - "1.1 命题逻辑": chapters/ch01/1-1.md
+          - "习题 1.1": chapters/ch01/1-1-exercises.md
+          - "1.2 命题逻辑的应用": chapters/ch01/1-2.md
+          - "习题 1.2": chapters/ch01/1-2-exercises.md
+          - "1.3 命题等价式": chapters/ch01/1-3.md
+          - "习题 1.3": chapters/ch01/1-3-exercises.md
+          - "1.4 谓词与量词": chapters/ch01/1-4.md
+          - "习题 1.4": chapters/ch01/1-4-exercises.md
+          - "1.5 嵌套量词": chapters/ch01/1-5.md
+          - "习题 1.5": chapters/ch01/1-5-exercises.md
+          - "1.6 推理规则": chapters/ch01/1-6.md
+          - "习题 1.6": chapters/ch01/1-6-exercises.md
+          - "1.7 证明导引": chapters/ch01/1-7.md
+          - "习题 1.7": chapters/ch01/1-7-exercises.md
+          - "1.8 证明方法与策略": chapters/ch01/1-8.md
+          - "习题 1.8": chapters/ch01/1-8-exercises.md
+          - "关键术语与结论": chapters/ch01/key-terms.md
+          - "复习题": chapters/ch01/review.md
+          - "补充练习": chapters/ch01/supplementary.md
+          - "计算机项目": chapters/ch01/computer-projects.md
+          - "计算与探究": chapters/ch01/exploration.md
+          - "写作项目": chapters/ch01/writing-projects.md
+      - 第 2 章　基本结构：集合、函数、序列、求和与矩阵:
+          - "章首与导读": chapters/ch02/index.md
+          - "2.1 集合": chapters/ch02/2-1.md
+          - "习题 2.1": chapters/ch02/2-1-exercises.md
+          - "2.2 集合运算": chapters/ch02/2-2.md
+          - "习题 2.2": chapters/ch02/2-2-exercises.md
+          - "2.3 函数": chapters/ch02/2-3.md
+          - "习题 2.3": chapters/ch02/2-3-exercises.md
+          - "2.4 序列与求和": chapters/ch02/2-4.md
+          - "习题 2.4": chapters/ch02/2-4-exercises.md
+          - "2.5 集合的基数": chapters/ch02/2-5.md
+          - "习题 2.5": chapters/ch02/2-5-exercises.md
+          - "2.6 矩阵": chapters/ch02/2-6.md
+          - "习题 2.6": chapters/ch02/2-6-exercises.md
+          - "关键术语与结论": chapters/ch02/key-terms.md
+          - "复习题": chapters/ch02/review.md
+          - "补充练习": chapters/ch02/supplementary.md
+          - "计算机项目": chapters/ch02/computer-projects.md
+          - "计算与探索": chapters/ch02/exploration.md
+          - "写作项目": chapters/ch02/writing-projects.md
+      - 第 3 章　算法:
+          - "章首与导读": chapters/ch03/index.md
+          - "3.1 算法": chapters/ch03/3-1.md
+          - "习题 3.1": chapters/ch03/3-1-exercises.md
+          - "3.2 函数的增长": chapters/ch03/3-2.md
+          - "习题 3.2": chapters/ch03/3-2-exercises.md
+          - "3.3 算法的复杂度": chapters/ch03/3-3.md
+          - "习题 3.3": chapters/ch03/3-3-exercises.md
+          - "关键术语与结论": chapters/ch03/key-terms.md
+          - "复习题": chapters/ch03/review.md
+          - "补充练习": chapters/ch03/supplementary.md
+          - "计算机项目": chapters/ch03/computer-projects.md
+          - "计算与探索": chapters/ch03/exploration.md
+          - "写作项目": chapters/ch03/writing-projects.md
   - 第二卷　数论与归纳:
-      - 第 4 章　数论与密码学: chapters/ch04.md
-      - 第 5 章　归纳与递归: chapters/ch05.md
+      - 第 4 章　数论与密码学:
+          - "章首与导读": chapters/ch04/index.md
+          - "4.1 整除性与模算术": chapters/ch04/4-1.md
+          - "习题 4.1": chapters/ch04/4-1-exercises.md
+          - "4.2 整数表示与算法": chapters/ch04/4-2.md
+          - "习题 4.2": chapters/ch04/4-2-exercises.md
+          - "4.3 素数与最大公约数": chapters/ch04/4-3.md
+          - "习题 4.3": chapters/ch04/4-3-exercises.md
+          - "4.4 求解同余方程": chapters/ch04/4-4.md
+          - "习题 4.4": chapters/ch04/4-4-exercises.md
+          - "4.5 同余的应用": chapters/ch04/4-5.md
+          - "习题 4.5": chapters/ch04/4-5-exercises.md
+          - "4.6 密码学": chapters/ch04/4-6.md
+          - "习题 4.6": chapters/ch04/4-6-exercises.md
+          - "关键术语与结论": chapters/ch04/key-terms.md
+          - "复习题": chapters/ch04/review.md
+          - "补充练习": chapters/ch04/supplementary.md
+          - "计算机项目": chapters/ch04/computer-projects.md
+          - "计算与探究": chapters/ch04/exploration.md
+          - "写作项目": chapters/ch04/writing-projects.md
+      - 第 5 章　归纳与递归:
+          - "章首与导读": chapters/ch05/index.md
+          - "5.1 数学归纳法": chapters/ch05/5-1.md
+          - "习题 5.1": chapters/ch05/5-1-exercises.md
+          - "5.2 强归纳与良序": chapters/ch05/5-2.md
+          - "习题 5.2": chapters/ch05/5-2-exercises.md
+          - "5.3 递归定义与结构归纳": chapters/ch05/5-3.md
+          - "习题 5.3": chapters/ch05/5-3-exercises.md
+          - "5.4 递归算法": chapters/ch05/5-4.md
+          - "习题 5.4": chapters/ch05/5-4-exercises.md
+          - "5.5 程序正确性": chapters/ch05/5-5.md
+          - "习题 5.5": chapters/ch05/5-5-exercises.md
+          - "关键术语与结论": chapters/ch05/key-terms.md
+          - "复习题": chapters/ch05/review.md
+          - "补充练习": chapters/ch05/supplementary.md
+          - "计算机项目": chapters/ch05/computer-projects.md
+          - "计算与探索": chapters/ch05/exploration.md
+          - "写作项目": chapters/ch05/writing-projects.md
   - 第三卷　计数、概率与递推:
-      - 第 6 章　计数: chapters/ch06.md
-      - 第 7 章　离散概率: chapters/ch07.md
-      - 第 8 章　高级计数技术: chapters/ch08.md
+      - 第 6 章　计数:
+          - "章首与导读": chapters/ch06/index.md
+          - "6.1 计数的基础": chapters/ch06/6-1.md
+          - "习题 6.1": chapters/ch06/6-1-exercises.md
+          - "6.2 鸽巢原理": chapters/ch06/6-2.md
+          - "习题 6.2": chapters/ch06/6-2-exercises.md
+          - "6.3 排列与组合": chapters/ch06/6-3.md
+          - "习题 6.3": chapters/ch06/6-3-exercises.md
+          - "6.4 二项式系数与恒等式": chapters/ch06/6-4.md
+          - "习题 6.4": chapters/ch06/6-4-exercises.md
+          - "6.5 广义排列与组合": chapters/ch06/6-5.md
+          - "习题 6.5": chapters/ch06/6-5-exercises.md
+          - "6.6 生成排列与组合": chapters/ch06/6-6.md
+          - "习题 6.6": chapters/ch06/6-6-exercises.md
+          - "关键术语和结果": chapters/ch06/key-terms.md
+          - "复习题": chapters/ch06/review.md
+          - "补充练习": chapters/ch06/supplementary.md
+          - "计算机项目": chapters/ch06/computer-projects.md
+          - "计算与探究": chapters/ch06/exploration.md
+          - "写作项目": chapters/ch06/writing-projects.md
+      - 第 7 章　离散概率:
+          - "章首与导读": chapters/ch07/index.md
+          - "7.1 离散概率导论": chapters/ch07/7-1.md
+          - "习题 7.1": chapters/ch07/7-1-exercises.md
+          - "7.2 概率论": chapters/ch07/7-2.md
+          - "习题 7.2": chapters/ch07/7-2-exercises.md
+          - "7.3 贝叶斯定理": chapters/ch07/7-3.md
+          - "习题 7.3": chapters/ch07/7-3-exercises.md
+          - "7.4 期望值与方差": chapters/ch07/7-4.md
+          - "习题 7.4": chapters/ch07/7-4-exercises.md
+          - "关键术语与结论": chapters/ch07/key-terms.md
+          - "复习题": chapters/ch07/review.md
+          - "补充习题": chapters/ch07/supplementary.md
+          - "计算机项目": chapters/ch07/computer-projects.md
+          - "计算与探索": chapters/ch07/exploration.md
+          - "写作项目": chapters/ch07/writing-projects.md
+      - 第 8 章　高级计数技术:
+          - "章首与导读": chapters/ch08/index.md
+          - "8.1 递推关系的应用": chapters/ch08/8-1.md
+          - "习题 8.1": chapters/ch08/8-1-exercises.md
+          - "8.2 求解线性递推关系": chapters/ch08/8-2.md
+          - "习题 8.2": chapters/ch08/8-2-exercises.md
+          - "8.3 分治算法与递推关系": chapters/ch08/8-3.md
+          - "习题 8.3": chapters/ch08/8-3-exercises.md
+          - "8.4 生成函数": chapters/ch08/8-4.md
+          - "习题 8.4": chapters/ch08/8-4-exercises.md
+          - "8.5 容斥": chapters/ch08/8-5.md
+          - "习题 8.5": chapters/ch08/8-5-exercises.md
+          - "8.6 容斥原理的应用": chapters/ch08/8-6.md
+          - "习题 8.6": chapters/ch08/8-6-exercises.md
+          - "关键术语与结论": chapters/ch08/key-terms.md
+          - "复习题": chapters/ch08/review.md
+          - "补充练习": chapters/ch08/supplementary.md
+          - "计算机项目": chapters/ch08/computer-projects.md
+          - "计算与探索": chapters/ch08/exploration.md
+          - "写作项目": chapters/ch08/writing-projects.md
   - 第四卷　关系与图论:
-      - 第 9 章　关系: chapters/ch09.md
-      - 第 10 章　图: chapters/ch10.md
+      - 第 9 章　关系:
+          - "章首与导读": chapters/ch09/index.md
+          - "9.1 关系及其性质": chapters/ch09/9-1.md
+          - "习题 9.1": chapters/ch09/9-1-exercises.md
+          - "9.2 n 元关系及其应用": chapters/ch09/9-2.md
+          - "习题 9.2": chapters/ch09/9-2-exercises.md
+          - "9.3 表示关系": chapters/ch09/9-3.md
+          - "习题 9.3": chapters/ch09/9-3-exercises.md
+          - "9.4 关系的闭包": chapters/ch09/9-4.md
+          - "习题 9.4": chapters/ch09/9-4-exercises.md
+          - "9.5 等价关系": chapters/ch09/9-5.md
+          - "习题 9.5": chapters/ch09/9-5-exercises.md
+          - "9.6 偏序": chapters/ch09/9-6.md
+          - "习题 9.6": chapters/ch09/9-6-exercises.md
+          - "关键术语和结论": chapters/ch09/key-terms.md
+          - "复习题": chapters/ch09/review.md
+          - "补充习题": chapters/ch09/supplementary.md
+          - "计算机项目": chapters/ch09/computer-projects.md
+          - "计算与探索": chapters/ch09/exploration.md
+          - "写作项目": chapters/ch09/writing-projects.md
+      - 第 10 章　图:
+          - "章首与导读": chapters/ch10/index.md
+          - "10.1 图与图模型": chapters/ch10/10-1.md
+          - "习题 10.1": chapters/ch10/10-1-exercises.md
+          - "10.2 图术语与特殊类型的图": chapters/ch10/10-2.md
+          - "习题 10.2": chapters/ch10/10-2-exercises.md
+          - "10.3 图的表示与图同构": chapters/ch10/10-3.md
+          - "习题 10.3": chapters/ch10/10-3-exercises.md
+          - "10.4 连通性": chapters/ch10/10-4.md
+          - "习题 10.4": chapters/ch10/10-4-exercises.md
+          - "10.5 欧拉路径与哈密顿路径": chapters/ch10/10-5.md
+          - "习题 10.5": chapters/ch10/10-5-exercises.md
+          - "10.6 最短路径问题": chapters/ch10/10-6.md
+          - "习题 10.6": chapters/ch10/10-6-exercises.md
+          - "10.7 平面图": chapters/ch10/10-7.md
+          - "习题 10.7": chapters/ch10/10-7-exercises.md
+          - "10.8 图的着色": chapters/ch10/10-8.md
+          - "习题 10.8": chapters/ch10/10-8-exercises.md
+          - "关键术语与结果": chapters/ch10/key-terms.md
+          - "复习题": chapters/ch10/review.md
+          - "补充练习": chapters/ch10/supplementary.md
+          - "计算机项目": chapters/ch10/computer-projects.md
+          - "计算与探索": chapters/ch10/exploration.md
+          - "写作项目": chapters/ch10/writing-projects.md
   - 第五卷　树、布尔代数与自动机:
-      - 第 11 章　树: chapters/ch11.md
-      - 第 12 章　布尔代数: chapters/ch12.md
-      - 第 13 章　计算建模: chapters/ch13.md
+      - 第 11 章　树:
+          - "章首与导读": chapters/ch11/index.md
+          - "11.1 树简介": chapters/ch11/11-1.md
+          - "习题 11.1": chapters/ch11/11-1-exercises.md
+          - "11.2 树的应用": chapters/ch11/11-2.md
+          - "习题 11.2": chapters/ch11/11-2-exercises.md
+          - "11.3 树的遍历": chapters/ch11/11-3.md
+          - "习题 11.3": chapters/ch11/11-3-exercises.md
+          - "11.4 生成树": chapters/ch11/11-4.md
+          - "习题 11.4": chapters/ch11/11-4-exercises.md
+          - "11.5 最小生成树": chapters/ch11/11-5.md
+          - "习题 11.5": chapters/ch11/11-5-exercises.md
+          - "关键术语与结论": chapters/ch11/key-terms.md
+          - "复习题": chapters/ch11/review.md
+          - "补充练习": chapters/ch11/supplementary.md
+          - "计算机项目": chapters/ch11/computer-projects.md
+          - "计算与探究": chapters/ch11/exploration.md
+          - "写作项目": chapters/ch11/writing-projects.md
+      - 第 12 章　布尔代数:
+          - "章首与导读": chapters/ch12/index.md
+          - "12.1 布尔函数": chapters/ch12/12-1.md
+          - "习题 12.1": chapters/ch12/12-1-exercises.md
+          - "12.2 表示布尔函数": chapters/ch12/12-2.md
+          - "习题 12.2": chapters/ch12/12-2-exercises.md
+          - "12.3 逻辑门": chapters/ch12/12-3.md
+          - "习题 12.3": chapters/ch12/12-3-exercises.md
+          - "12.4 电路的化简": chapters/ch12/12-4.md
+          - "习题 12.4": chapters/ch12/12-4-exercises.md
+          - "关键术语与结论": chapters/ch12/key-terms.md
+          - "复习题": chapters/ch12/review.md
+          - "补充练习": chapters/ch12/supplementary.md
+          - "计算机项目": chapters/ch12/computer-projects.md
+          - "计算与探究": chapters/ch12/exploration.md
+          - "写作项目": chapters/ch12/writing-projects.md
+      - 第 13 章　计算建模:
+          - "章首与导读": chapters/ch13/index.md
+          - "13.1 语言与文法": chapters/ch13/13-1.md
+          - "习题 13.1": chapters/ch13/13-1-exercises.md
+          - "13.2 带输出的有限状态机": chapters/ch13/13-2.md
+          - "习题 13.2": chapters/ch13/13-2-exercises.md
+          - "13.3 无输出的有限状态机": chapters/ch13/13-3.md
+          - "习题 13.3": chapters/ch13/13-3-exercises.md
+          - "13.4 语言识别": chapters/ch13/13-4.md
+          - "习题 13.4": chapters/ch13/13-4-exercises.md
+          - "13.5 图灵机": chapters/ch13/13-5.md
+          - "习题 13.5": chapters/ch13/13-5-exercises.md
+          - "关键术语与结论": chapters/ch13/key-terms.md
+          - "复习题": chapters/ch13/review.md
+          - "补充练习": chapters/ch13/supplementary.md
+          - "计算机项目": chapters/ch13/computer-projects.md
+          - "计算与探索": chapters/ch13/exploration.md
+          - "写作项目": chapters/ch13/writing-projects.md
   - 读本资料:
       - 术语表: glossary.md
       - 全书校核记录: audit.md
@@ -135,5 +371,6 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
   - assets/js/mathjax-config.js
   - assets/js/mathjax/tex-svg.js
