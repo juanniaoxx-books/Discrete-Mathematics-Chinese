@@ -4,7 +4,7 @@
 
 基线来自原书第 8 版：data/structure.json 是节/小节/例题/图/表计数，
 data/numbered_figures.json 是 301 张带编号插图，data/unnumbered_figures.json
-是 22 张无编号插图，data/portraits.json 是 82 张人物肖像，
+是 51 张无编号插图，data/portraits.json 是 82 张人物肖像，
 data/exercise_counts.json 是由原书逐节核对后固化的题号计数。
 
 运行：python scripts/check_content.py
@@ -79,8 +79,8 @@ def main():
 
     if len(numbered) != 301:
         bad(f"编号图清单应为 301 张，实际 {len(numbered)}")
-    if len(unnumbered) != 22:
-        bad(f"无编号图清单应为 22 张，实际 {len(unnumbered)}")
+    if len(unnumbered) != 51:
+        bad(f"无编号图清单应为 51 张，实际 {len(unnumbered)}")
     if len(portraits) != 82:
         bad(f"肖像清单应为 82 张，实际 {len(portraits)}")
 
@@ -192,6 +192,10 @@ def main():
         cat = Counter()
         ref_ids = Counter()
         for ref in refs:
+            # 有序列表项内的图片由 MkDocs 直接处理，路径相对 docs/chapters；
+            # 规范化后再与清单中的 images/chNN/... 路径比较。
+            while ref.startswith("../"):
+                ref = ref[3:]
             if ref.startswith("/") or ref.startswith("http") or not ref.startswith(f"images/ch{ci:02d}/"):
                 bad(f"第 {ci} 章：非本章相对图像引用 {ref}")
                 continue
@@ -281,7 +285,7 @@ def main():
         "tables": 82,
         "md_tables": 133,
         "numbered": 301,
-        "unnumbered": 22,
+        "unnumbered": 51,
         "portraits": 82,
         "sec_exercises": 3533,
         "end_exercises": 1297,
@@ -347,7 +351,7 @@ def main():
         "1. 从原书第 8 版的目录、印刷页与图题补齐结构基线；`structure.json` 保存每节的 PDF/印刷页区间。",
         "2. 逐个二级标题核对 72 组编号节与 72 组习题标题，逐个编号三级标题核对 364 个小节。",
         "3. 逐节读取题号，要求每节与章末各板块均为 1–N 的连续序列；`exercise_counts.json` 的每个 N 都在抽译前/校订后与原书印刷页对照。",
-        "4. 图清单由原书 301 个 FIGURE 图题、82 张人物肖像及 22 张习题内无编号插图组成。逐个比对正文引用、所属章与磁盘文件。",
+        "4. 图清单由原书 301 个 FIGURE 图题、82 张人物肖像及 51 张习题/正文无编号插图组成。逐个比对正文引用、所属章与磁盘文件。",
         "5. 例题号按节检查 1–N 连续，表题按章检查总数；再运行 `scripts/build_site.py`、`mkdocs build --strict` 与 `scripts/check_links.py` 检查站点构建、链接和锚点。",
         "",
         "> 译文仅供学习交流；原书文字、插图与商标的权利归原作者与出版方所有。",

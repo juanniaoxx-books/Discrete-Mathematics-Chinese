@@ -1,6 +1,6 @@
 {
   "description": "原书中没有编号的插图、肖像与门电路图；编号图另见基础结构文件与正文引用。",
-  "count": 22,
+  "count": 51,
   "figures": [
     {
       "id": "fig-11-u806",
@@ -177,6 +177,238 @@
       "location": "习题 13.3 第 62 题",
       "description": "用于求 k-等价类、∗-等价类及商自动机的有限状态自动机 M",
       "file": "images/ch13/fig-13-p917-ex62.png"
+    },
+    {
+      "id": "fig-01-u44",
+      "chapter": 1,
+      "source_page": 26,
+      "location": "习题 1.2 第 44 题",
+      "description": "第 44 题的两幅组合电路图：(a) 两路经反相器输入或门；(b) 一路直通、一路经反相器后与另一输入进入与门，再与第一路进入或门并经反相器。",
+      "file": "images/ch01/fig-01-u44.png"
+    },
+    {
+      "id": "fig-01-u45",
+      "chapter": 1,
+      "source_page": 26,
+      "location": "习题 1.2 第 45 题",
+      "description": "第 45 题的两幅组合电路图：(a) 三输入 p/q/r 经或门、与门、反相器链；(b) p/q 经反相器输入与门，另路 p 与经反相器的 r 进入与门，两路进入或门。",
+      "file": "images/ch01/fig-01-u45.png"
+    },
+    {
+      "id": "fig-01-u48",
+      "chapter": 1,
+      "source_page": 115,
+      "location": "习题 1.8 第 48 题提示",
+      "description": "8×8 棋盘的蓝线隔板示意图；去掉一黑一白两格后用隔板划出各块。",
+      "file": "images/ch01/fig-01-u48.png"
+    },
+    {
+      "id": "fig-09-u16",
+      "chapter": 9,
+      "source_page": 637,
+      "location": "习题 9.4 第 16 题",
+      "description": "一个有向图，顶点为 a–e",
+      "file": "images/ch09/fig-09-u16.png"
+    },
+    {
+      "id": "fig-09-u58",
+      "chapter": 9,
+      "source_page": 649,
+      "location": "习题 9.5 第 58 题",
+      "description": "三珠手链示意图，标注 Bead 1/2/3 与红/白/蓝",
+      "file": "images/ch09/fig-09-u58.png"
+    },
+    {
+      "id": "fig-09-u32",
+      "chapter": 9,
+      "source_page": 663,
+      "location": "习题 9.6 第 32 题",
+      "description": "一幅哈斯图，顶点为 a–m",
+      "file": "images/ch09/fig-09-u32.png"
+    },
+    {
+      "id": "fig-09-u43",
+      "chapter": 9,
+      "source_page": 664,
+      "location": "习题 9.6 第 43(a)–(c) 题",
+      "description": "三幅哈斯图",
+      "file": "images/ch09/fig-09-u43.png"
+    },
+    {
+      "id": "fig-09-u66",
+      "chapter": 9,
+      "source_page": 665,
+      "location": "习题 9.6 第 66 题",
+      "description": "建房任务的哈斯图",
+      "file": "images/ch09/fig-09-u66.png"
+    },
+    {
+      "id": "fig-09-u67",
+      "chapter": 9,
+      "source_page": 665,
+      "location": "习题 9.6 第 67 题",
+      "description": "软件项目任务的哈斯图",
+      "file": "images/ch09/fig-09-u67.png"
+    },
+    {
+      "id": "fig-09-supp27",
+      "chapter": 9,
+      "source_page": 669,
+      "location": "补充习题 第 27 题",
+      "description": "中餐烹饪任务的哈斯图",
+      "file": "images/ch09/fig-09-supp27.png"
+    },
+    {
+      "id": "fig-05-u21-polygons",
+      "chapter": 5,
+      "source_page": 364,
+      "location": "习题 5.2 第 21 题",
+      "description": "题 21 的两幅多边形反例图，带 a–s 顶点标注",
+      "file": "images/ch05/fig-05-u21-polygons.png"
+    },
+    {
+      "id": "fig-09-u23",
+      "chapter": 9,
+      "source_page": 627,
+      "location": "习题 9.3 第 23 题",
+      "description": "第 23 题的有向图",
+      "file": "images/ch09/fig-09-u23.png"
+    },
+    {
+      "id": "fig-09-u24",
+      "chapter": 9,
+      "source_page": 627,
+      "location": "习题 9.3 第 24 题",
+      "description": "第 24 题的有向图",
+      "file": "images/ch09/fig-09-u24.png"
+    },
+    {
+      "id": "fig-09-u25",
+      "chapter": 9,
+      "source_page": 627,
+      "location": "习题 9.3 第 25 题",
+      "description": "第 25 题的有向图",
+      "file": "images/ch09/fig-09-u25.png"
+    },
+    {
+      "id": "fig-09-u26",
+      "chapter": 9,
+      "source_page": 627,
+      "location": "习题 9.3 第 26 题",
+      "description": "第 26 题的有向图",
+      "file": "images/ch09/fig-09-u26.png"
+    },
+    {
+      "id": "fig-09-u27",
+      "chapter": 9,
+      "source_page": 627,
+      "location": "习题 9.3 第 27 题",
+      "description": "第 27 题的有向图",
+      "file": "images/ch09/fig-09-u27.png"
+    },
+    {
+      "id": "fig-09-u28",
+      "chapter": 9,
+      "source_page": 627,
+      "location": "习题 9.3 第 28 题",
+      "description": "第 28 题的有向图",
+      "file": "images/ch09/fig-09-u28.png"
+    },
+    {
+      "id": "fig-09-u5",
+      "chapter": 9,
+      "source_page": 637,
+      "location": "习题 9.4 第 5 题",
+      "description": "第 5 题的有向图",
+      "file": "images/ch09/fig-09-u5.png"
+    },
+    {
+      "id": "fig-09-u6",
+      "chapter": 9,
+      "source_page": 637,
+      "location": "习题 9.4 第 6 题",
+      "description": "第 6 题的有向图",
+      "file": "images/ch09/fig-09-u6.png"
+    },
+    {
+      "id": "fig-09-u7",
+      "chapter": 9,
+      "source_page": 637,
+      "location": "习题 9.4 第 7 题",
+      "description": "第 7 题的有向图",
+      "file": "images/ch09/fig-09-u7.png"
+    },
+    {
+      "id": "fig-09-u21",
+      "chapter": 9,
+      "source_page": 647,
+      "location": "习题 9.5 第 21 题",
+      "description": "第 21 题的有向图",
+      "file": "images/ch09/fig-09-u21.png"
+    },
+    {
+      "id": "fig-09-u22",
+      "chapter": 9,
+      "source_page": 647,
+      "location": "习题 9.5 第 22 题",
+      "description": "第 22 题的有向图",
+      "file": "images/ch09/fig-09-u22.png"
+    },
+    {
+      "id": "fig-09-u23b",
+      "chapter": 9,
+      "source_page": 647,
+      "location": "习题 9.5 第 23 题",
+      "description": "第 23 题的有向图",
+      "file": "images/ch09/fig-09-u23b.png"
+    },
+    {
+      "id": "fig-09-u9",
+      "chapter": 9,
+      "source_page": 662,
+      "location": "习题 9.6 第 9 题",
+      "description": "第 9 题的有向图",
+      "file": "images/ch09/fig-09-u9.png"
+    },
+    {
+      "id": "fig-09-u10",
+      "chapter": 9,
+      "source_page": 662,
+      "location": "习题 9.6 第 10 题",
+      "description": "第 10 题的有向图",
+      "file": "images/ch09/fig-09-u10.png"
+    },
+    {
+      "id": "fig-09-u11",
+      "chapter": 9,
+      "source_page": 662,
+      "location": "习题 9.6 第 11 题",
+      "description": "第 11 题的有向图",
+      "file": "images/ch09/fig-09-u11.png"
+    },
+    {
+      "id": "fig-09-u25b",
+      "chapter": 9,
+      "source_page": 663,
+      "location": "习题 9.6 第 25 题",
+      "description": "第 25 题的哈斯图",
+      "file": "images/ch09/fig-09-u25b.png"
+    },
+    {
+      "id": "fig-09-u26b",
+      "chapter": 9,
+      "source_page": 663,
+      "location": "习题 9.6 第 26 题",
+      "description": "第 26 题的哈斯图",
+      "file": "images/ch09/fig-09-u26b.png"
+    },
+    {
+      "id": "fig-09-u27b",
+      "chapter": 9,
+      "source_page": 663,
+      "location": "习题 9.6 第 27 题",
+      "description": "第 27 题的哈斯图",
+      "file": "images/ch09/fig-09-u27b.png"
     }
   ]
 }

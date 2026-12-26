@@ -54,6 +54,7 @@ markdown_extensions:
   - footnotes
   - md_in_html
   - tables
+  - sane_lists
   - toc:
       title: 本页目录
       permalink: true

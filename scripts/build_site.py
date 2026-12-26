@@ -60,6 +60,11 @@ def cjk_count(text):
     return len(re.findall(r"[\u4e00-\u9fff]", text))
 
 
+def caption_math_to_parens(text):
+    """图题中的公式写成 $...$，输出 HTML 前改为 MathJax 的 \\(...\\) 分隔符。"""
+    return re.sub(r"(?<!\\)\$(?!\$)(.+?)(?<!\\)\$(?!\$)", r"\\(\1\\)", text)
+
+
 def fmt_words(n):
     return "约 %.1f 万字" % (n / 10000) if n >= 10000 else "约 %d 字" % n
 
@@ -117,7 +122,7 @@ def transform_chapter(ch):
                 out.append(indent + '<figure class="book-figure">')
                 out.append(indent + '  <img class="zoomable" src="%s" alt="%s" loading="lazy" decoding="async">' % (src_path, alt))
                 if cap:
-                    out.append(indent + "  <figcaption>%s</figcaption>" % html.escape(cap))
+                    out.append(indent + "  <figcaption>%s</figcaption>" % html.escape(caption_math_to_parens(cap)))
                 out.append(indent + "</figure>")
                 i = (cap_line + 1) if cap_line is not None else i + 1
                 continue
@@ -125,7 +130,7 @@ def transform_chapter(ch):
             cm = CAPONLY_RE.match(line)
             if cm:
                 indent = cm.group("indent") or ""
-                out.append(indent + '<p class="book-caption">%s</p>' % html.escape(cm.group("cap").strip()))
+                out.append(indent + '<p class="book-caption">%s</p>' % html.escape(caption_math_to_parens(cm.group("cap").strip())))
                 i += 1
                 continue
 
