@@ -639,3 +639,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    from link_internal_refs import link_internal_refs
+    link_internal_refs()
